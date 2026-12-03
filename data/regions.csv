@@ -8,8 +8,8 @@ US-ID,아이다호,Idaho,state,US,16,주 전체. 카운티·도시·시설 통�
 US-WY,와이오밍,Wyoming,state,US,56,주 전체. 카운티·도시·시설 통계와 범위를 구분.
 US-MT,몬태나,Montana,state,US,30,주 전체. 카운티·도시·시설 통계와 범위를 구분.
 US-AK,알래스카,Alaska,state,US,02,주 전체. 카운티·도시·시설 통계와 범위를 구분.
-US-CA-NORTH,북부 캘리포니아,Northern California project region,research_region,US-CA,,과제상 권역. 기존 40개 카운티 가정의 정확 목록이 고정되지 않아 총계와 경계는 산출하지 않음. Bay9는 별도 분석 범위.
-US-CA-BAY9,샌프란시스코 베이 9개 카운티,San Francisco Bay Area 9 counties,research_region,US-CA,,MTC가 정의한 9개 카운티 합계. 북부 캘리포니아 전체의 대체값으로 사용하지 않음.
+US-CA-NORTH,북부 캘리포니아,Northern California (48 counties),research_region,US-CA,,48개 카운티 프로젝트 지리 분석 범위. Bay Area 9개 카운티 포함. Getty TGN 9227145의 48개 설명과 California Judicial Council Southern Region 10개 제외를 결합한 명시적 운영 정의. 주 전체 통계와 혼용 금지.
+US-CA-BAY9,샌프란시스코 베이 9개 카운티,San Francisco Bay Area 9 counties,subregion,US-CA-NORTH,,북부 캘리포니아 48개 카운티 내부의 Bay Area 9개 카운티. 독립 최상위 조사 권역 아님.
 US-CA-06001,Alameda 카운티,Alameda County,county,US-CA,06001,Bay Area 9개 카운티 분석에 포함
 US-CA-06013,Contra Costa 카운티,Contra Costa County,county,US-CA,06013,Bay Area 9개 카운티 분석에 포함
 US-CA-06041,Marin 카운티,Marin County,county,US-CA,06041,Bay Area 9개 카운티 분석에 포함
@@ -19,3 +19,42 @@ US-CA-06081,San Mateo 카운티,San Mateo County,county,US-CA,06081,Bay Area 9�
 US-CA-06085,Santa Clara 카운티,Santa Clara County,county,US-CA,06085,Bay Area 9개 카운티 분석에 포함
 US-CA-06095,Solano 카운티,Solano County,county,US-CA,06095,Bay Area 9개 카운티 분석에 포함
 US-CA-06097,Sonoma 카운티,Sonoma County,county,US-CA,06097,Bay Area 9개 카운티 분석에 포함
+US-CA-06003,Alpine 카운티,Alpine County,county,US-CA,06003,Northern California 48-county membership (project operational definition)
+US-CA-06005,Amador 카운티,Amador County,county,US-CA,06005,Northern California 48-county membership (project operational definition)
+US-CA-06007,Butte 카운티,Butte County,county,US-CA,06007,Northern California 48-county membership (project operational definition)
+US-CA-06009,Calaveras 카운티,Calaveras County,county,US-CA,06009,Northern California 48-county membership (project operational definition)
+US-CA-06011,Colusa 카운티,Colusa County,county,US-CA,06011,Northern California 48-county membership (project operational definition)
+US-CA-06015,Del Norte 카운티,Del Norte County,county,US-CA,06015,Northern California 48-county membership (project operational definition)
+US-CA-06017,El Dorado 카운티,El Dorado County,county,US-CA,06017,Northern California 48-county membership (project operational definition)
+US-CA-06019,Fresno 카운티,Fresno County,county,US-CA,06019,Northern California 48-county membership (project operational definition)
+US-CA-06021,Glenn 카운티,Glenn County,county,US-CA,06021,Northern California 48-county membership (project operational definition)
+US-CA-06023,Humboldt 카운티,Humboldt County,county,US-CA,06023,Northern California 48-county membership (project operational definition)
+US-CA-06027,Inyo 카운티,Inyo County,county,US-CA,06027,Northern California 48-county membership (project operational definition)
+US-CA-06031,Kings 카운티,Kings County,county,US-CA,06031,Northern California 48-county membership (project operational definition)
+US-CA-06033,Lake 카운티,Lake County,county,US-CA,06033,Northern California 48-county membership (project operational definition)
+US-CA-06035,Lassen 카운티,Lassen County,county,US-CA,06035,Northern California 48-county membership (project operational definition)
+US-CA-06039,Madera 카운티,Madera County,county,US-CA,06039,Northern California 48-county membership (project operational definition)
+US-CA-06043,Mariposa 카운티,Mariposa County,county,US-CA,06043,Northern California 48-county membership (project operational definition)
+US-CA-06045,Mendocino 카운티,Mendocino County,county,US-CA,06045,Northern California 48-county membership (project operational definition)
+US-CA-06047,Merced 카운티,Merced County,county,US-CA,06047,Northern California 48-county membership (project operational definition)
+US-CA-06049,Modoc 카운티,Modoc County,county,US-CA,06049,Northern California 48-county membership (project operational definition)
+US-CA-06051,Mono 카운티,Mono County,county,US-CA,06051,Northern California 48-county membership (project operational definition)
+US-CA-06053,Monterey 카운티,Monterey County,county,US-CA,06053,Northern California 48-county membership (project operational definition)
+US-CA-06057,Nevada 카운티,Nevada County,county,US-CA,06057,Northern California 48-county membership (project operational definition)
+US-CA-06061,Placer 카운티,Placer County,county,US-CA,06061,Northern California 48-county membership (project operational definition)
+US-CA-06063,Plumas 카운티,Plumas County,county,US-CA,06063,Northern California 48-county membership (project operational definition)
+US-CA-06067,Sacramento 카운티,Sacramento County,county,US-CA,06067,Northern California 48-county membership (project operational definition)
+US-CA-06069,San Benito 카운티,San Benito County,county,US-CA,06069,Northern California 48-county membership (project operational definition)
+US-CA-06077,San Joaquin 카운티,San Joaquin County,county,US-CA,06077,Northern California 48-county membership (project operational definition)
+US-CA-06087,Santa Cruz 카운티,Santa Cruz County,county,US-CA,06087,Northern California 48-county membership (project operational definition)
+US-CA-06089,Shasta 카운티,Shasta County,county,US-CA,06089,Northern California 48-county membership (project operational definition)
+US-CA-06091,Sierra 카운티,Sierra County,county,US-CA,06091,Northern California 48-county membership (project operational definition)
+US-CA-06093,Siskiyou 카운티,Siskiyou County,county,US-CA,06093,Northern California 48-county membership (project operational definition)
+US-CA-06099,Stanislaus 카운티,Stanislaus County,county,US-CA,06099,Northern California 48-county membership (project operational definition)
+US-CA-06101,Sutter 카운티,Sutter County,county,US-CA,06101,Northern California 48-county membership (project operational definition)
+US-CA-06103,Tehama 카운티,Tehama County,county,US-CA,06103,Northern California 48-county membership (project operational definition)
+US-CA-06105,Trinity 카운티,Trinity County,county,US-CA,06105,Northern California 48-county membership (project operational definition)
+US-CA-06107,Tulare 카운티,Tulare County,county,US-CA,06107,Northern California 48-county membership (project operational definition)
+US-CA-06109,Tuolumne 카운티,Tuolumne County,county,US-CA,06109,Northern California 48-county membership (project operational definition)
+US-CA-06113,Yolo 카운티,Yolo County,county,US-CA,06113,Northern California 48-county membership (project operational definition)
+US-CA-06115,Yuba 카운티,Yuba County,county,US-CA,06115,Northern California 48-county membership (project operational definition)

@@ -1,0 +1,21 @@
+industry_id,naics_code,description,coverage_note
+IND-SEMI,334413,Semiconductor and Related Device Manufacturing,partial
+IND-ICT,541511,Custom Computer Programming Services,partial
+IND-AERO,336411,Aircraft Manufacturing,partial
+IND-AERO,336412,Aircraft Engine and Engine Parts Manufacturing,partial
+IND-BIO,325412,Pharmaceutical Preparation Manufacturing,partial
+IND-BIO,339112,Surgical and Medical Instrument Manufacturing,partial
+IND-PHOTO,333314,Optical Instrument and Lens Manufacturing,partial
+IND-MFG,333999,All Other Miscellaneous General Purpose Machinery Manufacturing,partial
+IND-OIL,324110,Petroleum Refineries,partial
+IND-MINING,212230,Copper Nickel Lead and Zinc Mining,partial
+IND-POWER,221111,Hydroelectric Power Generation,partial
+IND-FOREST,321113,Sawmills,partial
+IND-FOOD,311411,Frozen Fruit Juice and Vegetable Manufacturing,partial
+IND-FISH,311710,Seafood Product Preparation and Packaging,partial
+IND-LOGISTICS,493110,General Warehousing and Storage,partial
+IND-SEMI,333242,Semiconductor Machinery Manufacturing,partial
+IND-AERO,336413,Other Aircraft Parts and Auxiliary Equipment Manufacturing,partial
+IND-AERO,336414,Guided Missile and Space Vehicle Manufacturing,partial
+IND-AERO,336415,Guided Missile and Space Vehicle Propulsion Unit and Propulsion Unit Parts Manufacturing,partial
+IND-AERO,336419,Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing,partial

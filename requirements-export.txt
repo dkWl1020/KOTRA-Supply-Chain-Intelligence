@@ -1,0 +1,4 @@
+# Optional PDF export dependency; core server and DOCX/HTML remain stdlib.
+reportlab==5.1.2
+pillow==13.0.0
+charset-normalizer==3.5.3

@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "SRC-RISK-001",
+      "title": "The Strike Has Ended - November 4, 2024",
+      "publisher": "IAM District 751",
+      "published_at": "2024-11-04",
+      "url": "https://www.iam751.org/index_blank.cfm?HomeID=929847&zone=%2Funionactive%2Fview_article.cfm",
+      "review_method": "official_web_content_review",
+      "id": "SRC-RISK-001",
+      "status": "verified"
+    },
+    {
+      "source_id": "SRC-RISK-002",
+      "title": "Boeing Reports Fourth Quarter Results",
+      "publisher": "Boeing",
+      "published_at": "2025-01-28",
+      "url": "https://investors.boeing.com/investors/news/press-release-details/2025/Boeing-Reports-Fourth-Quarter-Results/default.aspx",
+      "review_method": "official_web_content_review",
+      "id": "SRC-RISK-002",
+      "status": "verified"
+    },
+    {
+      "source_id": "P27-FAA-0124",
+      "title": "FAA Halts Boeing MAX Production Expansion to Improve Quality Control, Also Lays Out Extensive Inspection and Maintenance Process to Allow Boeing 737-9 MAX Aircraft to Return to Service",
+      "publisher": "FAA",
+      "published_at": "2024-01-24",
+      "url": "https://www.faa.gov/newsroom/faa-halts-boeing-max-production-expansion-improve-quality-control-also-lays-out-extensive",
+      "review_method": "official_web_content_review",
+      "id": "P27-FAA-0124",
+      "status": "verified"
+    },
+    {
+      "source_id": "SRC-RISK-004",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes — AD 2024-02-51",
+      "publisher": "FAA / Federal Register / GPO",
+      "published_at": "2024-01-18",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2024-01-18/html/2024-00993.htm",
+      "review_method": "official_web_content_review",
+      "id": "SRC-RISK-004",
+      "status": "verified"
+    },
+    {
+      "source_id": "idaho-micron-power",
+      "title": "Idaho Power and Micron Technology Partner to Advance Solar-Powered Renewable Energy in Idaho",
+      "publisher": "Micron Technology",
+      "published_at": "2022-03-22",
+      "url": "https://micron.gcs-web.com/news-releases/news-release-details/idaho-power-and-micron-technology-partner-advance-solar-powered",
+      "review_method": "official_web_content_review",
+      "id": "idaho-micron-power",
+      "status": "verified"
+    },
+    {
+      "source_id": "SRC-CORE-003",
+      "title": "Department of Commerce Awards CHIPS Incentives to Micron for Idaho and New York Projects",
+      "publisher": "NIST / Department of Commerce",
+      "published_at": "2024-12-10",
+      "url": "https://www.nist.gov/news-events/news/2024/12/department-commerce-awards-chips-incentives-micron-idaho-and-new-york",
+      "review_method": "official_web_content_review",
+      "id": "SRC-CORE-003",
+      "status": "verified"
+    },
+    {
+      "source_id": "SRC-RISK-017",
+      "title": "Biden-Harris Administration Announces Final National Security Guardrails for CHIPS for America Incentives Program",
+      "publisher": "NIST",
+      "published_at": "2023-09-22",
+      "url": "https://www.nist.gov/news-events/news/2023/09/biden-harris-administration-announces-final-national-security-guardrails",
+      "review_method": "official_web_content_review",
+      "id": "SRC-RISK-017",
+      "status": "verified"
+    },
+    {
+      "source_id": "SRC-RISK-018",
+      "title": "Frequently Asked Questions: Preventing the Improper Use of CHIPS Act Funding",
+      "publisher": "NIST",
+      "published_at": null,
+      "url": "https://www.nist.gov/chips/chips-implementation-strategies/national-security/frequently-asked-questions-preventing",
+      "review_method": "official_web_content_review",
+      "id": "SRC-RISK-018",
+      "status": "verified"
+    },
+    {
+      "source_id": "SRC-RISK-021",
+      "title": "FSMA Final Rule: Requirements for Additional Traceability Records for Certain Foods",
+      "publisher": "FDA",
+      "published_at": null,
+      "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
+      "review_method": "official_web_content_review",
+      "id": "SRC-RISK-021",
+      "status": "verified"
+    },
+    {
+      "source_id": "fda-traceability",
+      "title": "Frequently Asked Questions: FSMA Food Traceability Rule",
+      "publisher": "FDA",
+      "published_at": null,
+      "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/frequently-asked-questions-fsma-food-traceability-rule",
+      "review_method": "official_web_content_review",
+      "id": "fda-traceability",
+      "status": "verified"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-BOEING-IAM-2024",
+      "title": "보잉 IAM 파업 종료와 생산 재개",
+      "summary": "IAM은 2024년 11월 4일 보잉 근로자들의 새 계약 가결과 파업 종료를 발표했다.",
+      "status": "historical",
+      "kind": "labor",
+      "product_ids": [
+        "PRD-AIRCRAFT"
+      ],
+      "industry_ids": [
+        "IND-AERO"
+      ],
+      "company_ids": [
+        "CO-BOEING"
+      ],
+      "region_ids": [
+        "US-WA",
+        "US-OR"
+      ],
+      "facts": [
+        {
+          "fact_id": "strike-ratification",
+          "text": "IAM은 2024년 11월 4일 보잉 근로자들의 새 계약 가결과 파업 종료를 발표했다.",
+          "source_ids": [
+            "SRC-RISK-001"
+          ]
+        },
+        {
+          "fact_id": "strike-resumption",
+          "text": "보잉은 2024년 4분기에 IAM 계약을 확정하고 737·767·777/777X 생산을 재개했다고 발표했다.",
+          "source_ids": [
+            "SRC-RISK-002"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-11-04",
+          "kind": "공식 발표",
+          "title": "IAM은 2024년 11월 4일 보잉 근로자들의 새 계약 가결과 파업 종료를 발표했다.",
+          "source_ids": [
+            "SRC-RISK-001"
+          ]
+        },
+        {
+          "date": "2025-01-28",
+          "kind": "공식 발표",
+          "title": "보잉은 2024년 4분기에 IAM 계약을 확정하고 737·767·777/777X 생산을 재개했다고 발표했다.",
+          "source_ids": [
+            "SRC-RISK-002"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "text": "보잉 실적 발표에서 생산 재개와 프로그램별 경과를 비교하고 IAM 합의 원문을 함께 읽으세요.",
+          "source_ids": [
+            "SRC-RISK-001",
+            "SRC-RISK-002"
+          ]
+        }
+      ],
+      "scope_note": "2024년 파업 종료와 이후 실적 발표에 관한 과거 사례입니다. 분기 실적에는 파업 외 다른 요인도 포함됩니다.",
+      "documented_historical_impacts": [
+        {
+          "target_type": "company",
+          "target_id": "CO-BOEING",
+          "scope": "2024 commercial aircraft production; historical",
+          "text": "노동 중단과 계약이 해당 분기 실적에 영향을 주었으며 생산이 재개되었다.",
+          "source_ids": [
+            "SRC-RISK-002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ISS-FAA-7379-2024",
+      "title": "737-9 검사·시정조치와 MAX 증산 제한의 경과",
+      "summary": "2024년 1월 18일 공표된 AD는 특정 737-9에 검사와 해당 시정조치 완료 전 비행 금지를 규정했다. 긴급 AD는 1월 6일 발행되었다.",
+      "status": "historical",
+      "kind": "safety",
+      "product_ids": [
+        "PRD-AIRCRAFT"
+      ],
+      "industry_ids": [
+        "IND-AERO"
+      ],
+      "company_ids": [
+        "CO-BOEING"
+      ],
+      "region_ids": [
+        "US-OR"
+      ],
+      "facts": [
+        {
+          "fact_id": "faa-directive",
+          "text": "2024년 1월 18일 공표된 AD는 특정 737-9에 검사와 해당 시정조치 완료 전 비행 금지를 규정했다. 긴급 AD는 1월 6일 발행되었다.",
+          "source_ids": [
+            "SRC-RISK-004"
+          ]
+        },
+        {
+          "fact_id": "faa-return-process",
+          "text": "FAA는 1월 24일 당시 운항 중지된 171대의 검사·정비 절차와 기체별 복귀 조건을 발표하고 MAX 증산 승인을 제한했다.",
+          "source_ids": [
+            "P27-FAA-0124"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-01-06",
+          "kind": "공식 발표",
+          "title": "2024년 1월 18일 공표된 AD는 특정 737-9에 검사와 해당 시정조치 완료 전 비행 금지를 규정했다. 긴급 AD는 1월 6일 발행되었다.",
+          "source_ids": [
+            "SRC-RISK-004"
+          ]
+        },
+        {
+          "date": "2024-01-18",
+          "kind": "공식 발표",
+          "title": "2024년 1월 18일 공표된 AD는 특정 737-9에 검사와 해당 시정조치 완료 전 비행 금지를 규정했다. 긴급 AD는 1월 6일 발행되었다.",
+          "source_ids": [
+            "SRC-RISK-004"
+          ]
+        },
+        {
+          "date": "2024-01-24",
+          "kind": "공식 발표",
+          "title": "FAA는 1월 24일 당시 운항 중지된 171대의 검사·정비 절차와 기체별 복귀 조건을 발표하고 MAX 증산 승인을 제한했다.",
+          "source_ids": [
+            "P27-FAA-0124"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "text": "FAA 검사·정비 절차와 AD의 대상 기체·복귀 조건을 대조하세요.",
+          "source_ids": [
+            "SRC-RISK-004",
+            "P27-FAA-0124"
+          ]
+        }
+      ],
+      "scope_note": "171대는 2024년 발표 당시 대상입니다. 적용 범위는 해당 AD의 특정 737-9 기체이며 현재 운항 중지 대수를 뜻하지 않습니다.",
+      "documented_historical_impacts": [
+        {
+          "target_type": "aircraft_scope",
+          "target_label": "AD 대상 Boeing 737-9 기체",
+          "scope": "historical specified aircraft only",
+          "text": "검사 및 해당 시정조치 후 복귀하도록 요구되었다.",
+          "source_ids": [
+            "SRC-RISK-004",
+            "P27-FAA-0124"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ISS-MICRON-IDAHO-CAPACITY-ENERGY",
+      "title": "마이크론 아이다호 증설과 전력 조달 계획",
+      "summary": "2022년 발표에서 Idaho Power와 Micron은 40MW 태양광 사업 협력을 설명했으며 전력구매계약 승인을 요청했다고 밝혔다.",
+      "status": "monitoring",
+      "kind": "energy",
+      "product_ids": [
+        "PRD-DRAM",
+        "PRD-POWER"
+      ],
+      "industry_ids": [
+        "IND-SEMI"
+      ],
+      "company_ids": [
+        "CO-MICRON",
+        "CO-IDAHOPOWER"
+      ],
+      "region_ids": [
+        "US-ID"
+      ],
+      "facts": [
+        {
+          "fact_id": "micron-energy-plan",
+          "text": "2022년 발표에서 Idaho Power와 Micron은 40MW 태양광 사업 협력을 설명했으며 전력구매계약 승인을 요청했다고 밝혔다.",
+          "source_ids": [
+            "idaho-micron-power"
+          ]
+        },
+        {
+          "fact_id": "micron-chips-award",
+          "text": "상무부는 2024년 12월 10일 아이다호·뉴욕 프로젝트를 위한 최대 61억 6,500만 달러의 CHIPS 직접 지원을 발표했다. 지급은 프로젝트 마일스톤에 연계된다.",
+          "source_ids": [
+            "SRC-CORE-003"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2022-03-22",
+          "kind": "공식 발표",
+          "title": "2022년 발표에서 Idaho Power와 Micron은 40MW 태양광 사업 협력을 설명했으며 전력구매계약 승인을 요청했다고 밝혔다.",
+          "source_ids": [
+            "idaho-micron-power"
+          ]
+        },
+        {
+          "date": "2024-12-10",
+          "kind": "공식 발표",
+          "title": "상무부는 2024년 12월 10일 아이다호·뉴욕 프로젝트를 위한 최대 61억 6,500만 달러의 CHIPS 직접 지원을 발표했다. 지급은 프로젝트 마일스톤에 연계된다.",
+          "source_ids": [
+            "SRC-CORE-003"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "text": "전력 사업 발표의 승인·가동 조건과 CHIPS 지원의 프로젝트 마일스톤을 살펴보세요.",
+          "source_ids": [
+            "idaho-micron-power",
+            "SRC-CORE-003"
+          ]
+        }
+      ],
+      "scope_note": "40MW는 2022년 발표한 사업 계획 규모입니다. 가동 완료·현재 공급량은 이 발표로 확인되지 않습니다. CHIPS 지원액은 최대 약정 규모이며 지급 완료액과 다릅니다.",
+      "documented_historical_impacts": []
+    },
+    {
+      "id": "ISS-CHIPS-GUARDRAILS",
+      "title": "CHIPS 수혜자의 해외 투자·기술협력 제한",
+      "summary": "2023년 최종 가드레일 발표는 CHIPS 인센티브 수혜자의 우려국 반도체 제조 투자 및 특정 연구·기술 라이선싱 제한을 설명한다. 주요 제조 투자 제한은 지원일로부터 10년이다.",
+      "status": "monitoring",
+      "kind": "policy",
+      "product_ids": [
+        "PRD-DRAM",
+        "PRD-CPU"
+      ],
+      "industry_ids": [
+        "IND-SEMI"
+      ],
+      "company_ids": [
+        "CO-MICRON"
+      ],
+      "region_ids": [],
+      "facts": [
+        {
+          "fact_id": "chips-guardrails",
+          "text": "2023년 최종 가드레일 발표는 CHIPS 인센티브 수혜자의 우려국 반도체 제조 투자 및 특정 연구·기술 라이선싱 제한을 설명한다. 주요 제조 투자 제한은 지원일로부터 10년이다.",
+          "source_ids": [
+            "SRC-RISK-017"
+          ]
+        },
+        {
+          "fact_id": "chips-micron-context",
+          "text": "Micron의 2024년 CHIPS 지원 발표는 기업별 조사에 연결할 근거가 되지만 특정 거래의 규정 위반을 입증하지 않는다.",
+          "source_ids": [
+            "SRC-CORE-003"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2023-09-22",
+          "kind": "공식 발표",
+          "title": "2023년 최종 가드레일 발표는 CHIPS 인센티브 수혜자의 우려국 반도체 제조 투자 및 특정 연구·기술 라이선싱 제한을 설명한다. 주요 제조 투자 제한은 지원일로부터 10년이다.",
+          "source_ids": [
+            "SRC-RISK-017"
+          ]
+        },
+        {
+          "date": "2024-12-10",
+          "kind": "공식 발표",
+          "title": "Micron의 2024년 CHIPS 지원 발표는 기업별 조사에 연결할 근거가 되지만 특정 거래의 규정 위반을 입증하지 않는다.",
+          "source_ids": [
+            "SRC-CORE-003"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "text": "NIST 가드레일 원문과 FAQ에서 우려국 투자·연구·라이선싱 범위를 확인하세요.",
+          "source_ids": [
+            "SRC-RISK-017",
+            "SRC-RISK-018",
+            "SRC-CORE-003"
+          ]
+        }
+      ],
+      "scope_note": "수혜 기업의 정책 조사 맥락입니다. 특정 거래의 규정 위반이나 공급 중단을 뜻하지 않으며 계약별 적용 기간은 별도입니다.",
+      "documented_historical_impacts": []
+    },
+    {
+      "id": "ISS-FDA-FOOD-TRACEABILITY",
+      "title": "식품 추적기록 규칙과 2028년 집행 유예 기준",
+      "summary": "규칙은 Food Traceability List 대상 식품을 제조·가공·포장·보관하는 일정 주체의 중요 추적사건 및 핵심 데이터 기록을 다루며 예외가 존재한다.",
+      "status": "upcoming",
+      "kind": "food",
+      "product_ids": [
+        "PRD-SEAFOOD",
+        "PRD-SALMON"
+      ],
+      "industry_ids": [
+        "IND-FOOD",
+        "IND-FISH"
+      ],
+      "company_ids": [],
+      "region_ids": [],
+      "facts": [
+        {
+          "fact_id": "food-record-scope",
+          "text": "규칙은 Food Traceability List 대상 식품을 제조·가공·포장·보관하는 일정 주체의 중요 추적사건 및 핵심 데이터 기록을 다루며 예외가 존재한다.",
+          "source_ids": [
+            "SRC-RISK-021"
+          ]
+        },
+        {
+          "fact_id": "food-enforcement-date",
+          "text": "FDA FAQ는 준수일을 2028년 7월 20일로 연장하는 제안과, 같은 날 이전 집행을 하지 말라는 의회 지시를 구분한다. FDA는 의회 지시를 따르겠다고 설명한다.",
+          "source_ids": [
+            "fda-traceability"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2028-07-20",
+          "kind": "집행 기준",
+          "title": "FDA FAQ는 준수일을 2028년 7월 20일로 연장하는 제안과, 같은 날 이전 집행을 하지 말라는 의회 지시를 구분한다. FDA는 의회 지시를 따르겠다고 설명한다.",
+          "source_ids": [
+            "fda-traceability"
+          ]
+        }
+      ],
+      "calendar": [
+        {
+          "id": "DATE-FOOD-20280720",
+          "date": "2028-07-20",
+          "kind": "집행 금지 기준",
+          "title": "FDA 식품 추적기록 규칙: 이 날짜 이전 집행 금지 기준",
+          "scope_note": "FTL 식품·사업상 역할·예외에 따라 달라짐; 개별 회사 적용성 미판정",
+          "source_ids": [
+            "fda-traceability"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "text": "FDA의 FTL 목록·사업상 역할·예외와 FAQ의 집행 기준을 대조하세요.",
+          "source_ids": [
+            "SRC-RISK-021",
+            "fda-traceability"
+          ]
+        }
+      ],
+      "scope_note": "2028년 7월 20일은 FAQ의 의회 지시에 따른 집행 금지 기준입니다. 준수일 연장은 제안으로 설명되어 있습니다. 식품 종류·사업상 역할·예외에 따라 대상이 달라집니다.",
+      "documented_historical_impacts": []
+    }
+  ]
+}

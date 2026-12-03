@@ -1,3 +1,17 @@
+## 현재 로컬 워크스페이스
+
+공급망 중심 홈, 기업 개요·제품/조달·시설/원문, 원형 네트워크와 방향성 흐름도, 품목·리서치/보고서를 제공합니다. [최신 UI와 검증 범위](docs/supply_chain/UI_REFINEMENT_20261202.md).
+
+기존 데이터가 있는 이 작업 폴더에서:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\serve_local.ps1 -Port 8020
+```
+
+접속: http://127.0.0.1:8020/dashboard . `runtime/kotra.sqlite` 등 운영 DB·지도/교역 수집 캐시·개인 조사 자료는 Git에 포함하지 않습니다. 새 checkout은 소스와 기준 CSV만 포함하며 현재 운영 데이터 전체를 재현하지 않습니다. PDF/이미지 보고서는 `requirements-export.txt`와 한글 폰트가 필요합니다. Git push는 호스팅 배포가 아니며 이 서버는 loopback 로컬 환경입니다.
+
+---
+
 # KOTRA 자료·개발 패키지
 
 미국 서북부 7개 권역·13개 산업의 공개 조사자료를 공통 ID로 연결하고, SQLite DB와 로컬 웹 프로토타입을 함께 담았습니다. 제공해 주신 조사 원본과 54개 필요 파일 목록도 포함했습니다.

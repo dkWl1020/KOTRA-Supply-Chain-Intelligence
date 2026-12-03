@@ -1,0 +1,255 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KOTRA | Northwest Intelligence</title><style>
+:root{--ink:#24283a;--muted:#666d80;--line:#e3e5eb;--side:#d7dbe9;--accent:#5b5a9c;--bg:#f7f8fb;--paper:#fff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 'Pretendard','Noto Sans KR','Segoe UI',Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}a{color:#55588c;text-decoration:none}a:hover{text-decoration:underline}.shell{display:grid;grid-template-columns:202px minmax(0,1fr);min-height:100vh}.sidebar{background:var(--side);border-right:1px solid #c9cedd;padding:20px 13px;position:sticky;top:0;height:100vh}.brand{font-size:19px;font-weight:800;letter-spacing:-.7px;padding:0 12px 20px}.brand span{font-size:11px;font-weight:500;display:block;color:#565e76;letter-spacing:0;margin-top:1px}.navlabel{font-size:11px;font-weight:700;color:#6c7186;padding:18px 12px 7px;letter-spacing:.05em}.nav a{display:flex;align-items:center;gap:10px;padding:10px 12px;color:#333b51;border-radius:6px;font-weight:550;margin:2px 0}.nav a.active{background:#f8f9fd;color:#34345e;box-shadow:0 1px 2px #9299b522}.nav svg{width:17px;height:17px;stroke-width:1.8}.sidebar-bottom{position:absolute;bottom:20px;left:25px;font-size:12px;color:#6b7287}.main{min-width:0}.topbar{height:57px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;gap:16px}.crumb{font-size:13px;color:#74798a}.topactions{display:flex;align-items:center;gap:12px}.search{width:280px;border:1px solid #d8dce6;background:#f9fafd;border-radius:5px;padding:8px 11px}.smallbtn{border:1px solid #d7dae3;background:#fff;border-radius:5px;padding:8px 12px;color:#44495b}.content{padding:24px 30px 60px;max-width:1740px;margin:auto}.headline{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:19px}.headline h1{font-size:21px;line-height:1.3;letter-spacing:-.5px;margin:0 0 4px;font-weight:700}.sub{font-size:13px;color:var(--muted)}.controls{display:flex;gap:8px;align-items:center}.controls select{background:#fff;border:1px solid #d8dce6;border-radius:5px;padding:8px 12px;color:#3b4254}.metricbar{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:7px;margin-bottom:16px}.metric{padding:14px 19px;border-right:1px solid var(--line)}.metric:last-child{border:0}.metric .label{color:#676e7e;font-size:13px}.metric .value{font-size:24px;line-height:1.3;font-weight:680;letter-spacing:-.7px;margin:3px 0}.metric .note{font-size:12px;color:#8a8e9b}.dashboard-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px}.panel{background:#fff;border:1px solid var(--line);border-radius:7px;min-width:0;overflow:hidden}.panel-head{padding:15px 18px 11px;display:flex;align-items:center;justify-content:space-between;gap:12px}.panel-head h2{font-size:16px;margin:0;font-weight:680;letter-spacing:-.2px}.panel-head small{font-size:12px;color:#858a98}.panel-body{padding:0 18px 18px}.panel-sub{font-size:12px;color:#7a8090;margin:0 0 14px}.chartrow{display:grid;grid-template-columns:150px minmax(0,1fr) 68px;gap:11px;align-items:center;margin:11px 0;font-size:13px}.bartrack{height:10px;border-radius:3px;background:#f0f1f6;overflow:hidden}.bar{height:100%;background:#7876b2;border-radius:2px}.chartrow strong{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.chartrow:nth-child(3) .bar{background:#9a9bc5}.chartrow:nth-child(4) .bar{background:#aaa9cb}.chartrow:nth-child(5) .bar{background:#bab9d5}.chartrow:nth-child(6) .bar{background:#c8c8df}.regionlist{display:grid;grid-template-columns:repeat(2,1fr);gap:9px 20px}.region{display:flex;align-items:center;gap:8px;font-size:13px}.region b{margin-left:auto;font-weight:650}.dot{width:9px;height:9px;background:#7774a7;border-radius:2px;flex:none}.region:nth-child(2) .dot{background:#9c99c1}.region:nth-child(3) .dot{background:#b2afce}.region:nth-child(4) .dot{background:#8d8bac}.region:nth-child(5) .dot{background:#c1bfd7}.region:nth-child(6) .dot{background:#aaa9c9}.region:nth-child(7) .dot{background:#d0cee2}.mapview{position:relative;height:182px;background:#f0f2f6;overflow:hidden;border:1px solid #e5e8ed;margin-bottom:12px}.mapview svg{width:100%;height:100%}.maplegend{position:absolute;bottom:9px;left:11px;background:#ffffffd9;padding:4px 8px;font-size:11px;color:#666e80}.tablepanel{grid-column:1/-1}.tabletools{display:flex;gap:7px;align-items:center}.tabletools input{width:230px;border:1px solid #dadde5;padding:7px 9px;border-radius:4px}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:13px}th{font-size:12px;color:#656b7b;font-weight:650;background:#f7f8fb;border-top:1px solid #eceef2;border-bottom:1px solid #e8eaf0;padding:10px 16px;white-space:nowrap}td{border-bottom:1px solid #eff0f4;padding:11px 16px;vertical-align:middle}tr:last-child td{border-bottom:0}tbody tr:hover{background:#fafafe}.company{font-weight:650;color:#373d63}.source{font-size:12px;white-space:nowrap}.status{color:#687185;font-size:12px}.bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.event{display:grid;grid-template-columns:76px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid #eff0f3;font-size:13px}.event:last-child{border-bottom:0}.date{color:#7e8493}.event b{font-weight:650}.event p{margin:3px 0;color:#777d8d;font-size:12px}.relationship{display:grid;grid-template-columns:1fr 26px 1fr;gap:10px;align-items:center;border-bottom:1px solid #eff0f3;padding:11px 0;font-size:13px}.relationship:last-child{border:0}.arrow{text-align:center;color:#8c8ba5}.footnote{margin-top:16px;color:#777d8a;font-size:12px;line-height:1.6}.empty{padding:24px;color:#777d8a;text-align:center}.tag{font-size:11px;color:#636887;background:#eff0f8;padding:3px 6px;border-radius:3px}.linkbtn{background:#5a5b91;color:white;border:0;padding:8px 13px;border-radius:5px}.linkbtn:hover{background:#48497b}.nav a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #7776b0;outline-offset:2px}@media(max-width:1200px){.dashboard-grid{grid-template-columns:1fr}.metricbar{grid-template-columns:repeat(2,1fr)}.metric:nth-child(2){border-right:0}.metric:nth-child(-n+2){border-bottom:1px solid var(--line)}}@media(max-width:780px){.shell{grid-template-columns:1fr}.sidebar{position:static;height:auto;padding:10px}.brand{padding:5px}.nav{display:flex;overflow:auto}.navlabel,.sidebar-bottom{display:none}.nav a{white-space:nowrap}.topbar{padding:0 15px}.topactions .search{display:none}.content{padding:18px 14px}.headline{align-items:start;flex-direction:column}.metricbar{grid-template-columns:repeat(2,1fr)}.bottom-grid{grid-template-columns:1fr}.regionlist{grid-template-columns:1fr}.controls{flex-wrap:wrap}}
+
+/* P02 parity: the same visual tokens, navigation and grid on every route */
+.nav a{font-size:14px}.nav a:hover{background:#eef0f7}.dashboard-grid{align-items:start}.panel-body{min-width:0}.table-wrap{overflow-x:auto}button{cursor:pointer}.statusline{font-size:13px;color:#686e80}.toolbarline{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:12px 0 18px}.toolbarline input,.toolbarline select{padding:9px 11px;border:1px solid #d8dce6;border-radius:5px;background:#fff;color:var(--ink);font-size:14px}.toolbarline input{min-width:260px;flex:1}.toolbarline button{background:var(--accent);color:#fff;border:0;border-radius:5px;padding:10px 16px}.table-wrap td a{color:#474c8e;font-weight:600}.textlink{color:#51558f;font-weight:600}.region .dot{background:#7477b2}.detailgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:16px}.detailgrid>div{background:#f7f8fb;padding:13px;border:1px solid #e4e6ef}.detailgrid b{display:block;font-size:18px}.wide{grid-column:1/-1}.note{font-size:13px;color:#676e80}.panel-body .note{margin-top:12px}.listline{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid #eceef4}.listline:last-child{border-bottom:0}.loading{padding:28px;color:#626b7c}.error{padding:16px;color:#8a3440}.metricbar .metric{min-width:0}.content{max-width:1740px}.topbar .crumb{white-space:nowrap}@media(max-width:680px){.topactions .search{width:150px}.detailgrid{grid-template-columns:1fr}.toolbarline input{min-width:0}}.cbp-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}.cbp-controls label{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600}.cbp-controls select{padding:6px 8px;border:1px solid #d8dce6;background:#fff;border-radius:4px}.cbp-legend{color:#72788a;font-size:13px;margin-bottom:8px}.cbp-row{display:grid;grid-template-columns:minmax(110px,1.25fr) minmax(70px,1fr) 78px 72px;gap:9px;align-items:center;padding:8px 0;border-bottom:1px solid #f0f1f5;font-size:13px}.cbp-row>span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cbp-row strong,.cbp-row>span:last-child{text-align:right;font-variant-numeric:tabular-nums}.cbp-row .bar{background:#7e7cb6}@media(max-width:650px){.cbp-row{grid-template-columns:minmax(90px,1fr) minmax(50px,1fr) 65px 65px;gap:5px;font-size:12px}}
+.strategic-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:13px}.strategic-controls label{font-size:14px;display:flex;gap:8px;align-items:center}.strategic-controls select{border:1px solid #d8dce6;background:white;border-radius:4px;padding:7px}.strategic-table{width:100%;font-size:14px}.strategic-table th,.strategic-table td{padding:9px 10px}.strategic-table th{font-size:13px}.strategic-table td:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}.strategic-table td:first-child{font-weight:550}.strategic-table .minor{color:#74798a;font-size:13px}.strategic-caption{font-size:13px;color:#676e80;margin:12px 0;line-height:1.6}.strategic-region{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.strategic-region span{background:#f2f3f9;padding:5px 9px;border-radius:3px;font-size:13px}@media(max-width:720px){.strategic-table{font-size:13px}.strategic-table th,.strategic-table td{padding:8px 5px}}
+
+/* Figma region and historical event workspace */
+.risk-workspace{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(340px,.9fr);gap:16px;margin:18px 0}.risk-workspace .panel{min-width:0}.risk-map{height:300px;background:#e9edf3}.risk-regions{display:flex;flex-wrap:wrap;gap:7px;padding:12px 16px;border-top:1px solid var(--line)}.risk-regions button{border:1px solid #d6d9e5;background:#fff;color:#333b51;padding:7px 10px;border-radius:5px;font-size:13px}.risk-regions button[aria-pressed="true"]{background:#555a8d;color:white;border-color:#555a8d}.risk-events{max-height:360px;overflow:auto}.risk-event{padding:12px 16px;border-bottom:1px solid #e9eaf0}.risk-event strong{display:block;font-size:14px;line-height:1.5}.risk-event .meta{font-size:13px;color:#626a7b;margin:5px 0}.risk-event p{font-size:13px;margin:5px 0;line-height:1.5}.risk-event a{font-size:13px;text-decoration:underline}.risk-empty{padding:20px;color:#6a7080}.risk-footnote{font-size:12px;color:#6a7080;padding:9px 16px;border-top:1px solid var(--line)}
+@media(max-width:1050px){.risk-workspace{grid-template-columns:1fr}.risk-events{max-height:none}}
+/* Phase 06: risk exploration controls and readable source-linked records */
+.risk-filterbar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;padding:11px 16px;background:#fafbfe;border-bottom:1px solid var(--line)}
+.risk-filterbar input,.risk-filterbar select{min-width:0;border:1px solid #d4d8e3;background:#fff;border-radius:5px;padding:8px 10px;font-size:14px;color:var(--ink)}
+.risk-filterbar input{flex:1;min-width:145px}.risk-filterbar select{max-width:155px}
+.risk-event .risk-title{font-size:15px;font-weight:650;line-height:1.45}.risk-event .risk-source{display:inline-flex;margin-top:9px;margin-right:12px;font-size:14px}
+.risk-related{margin-top:10px;border-left:3px solid #c4c8df;background:#f6f7fb;padding:9px 12px;font-size:14px;line-height:1.5}
+.risk-related div+div{margin-top:7px}.risk-event .risk-save{font-size:13px;border:1px solid #d4d8e3;background:#fff;border-radius:4px;padding:6px 9px}
+.risk-event .risk-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
+.risk-count{padding:8px 16px;font-size:13px;color:#636b7c;border-bottom:1px solid var(--line)}
+/* Phase 05: geographic workspace */
+.risk-workspace{grid-template-columns:minmax(0,1.25fr) minmax(340px,.85fr);align-items:stretch}
+.risk-workspace .panel{display:flex;flex-direction:column}
+.risk-map{height:385px;min-height:300px}
+.risk-maptools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid var(--line)}
+.risk-maptools label{display:flex;gap:7px;align-items:center;font-size:14px}
+.risk-maptools button{padding:7px 11px;border:1px solid #d7dae3;border-radius:4px;background:#fff;color:var(--ink)}
+.risk-maptools button[aria-pressed="true"]{background:#e7e8f5;border-color:#8e8bc4}
+.risk-maptools .map-count{margin-left:auto;color:#5f6477;font-size:13px}
+.risk-maphelp{font-size:13px;color:#697084;padding:9px 16px}
+.risk-event{padding:13px 16px;border-bottom:1px solid #eceef4}
+.risk-event strong{font-size:15px;line-height:1.4}
+.risk-event .meta{font-size:13px;margin:5px 0 8px;color:#666d7c}
+.risk-event details{margin:6px 0 8px;font-size:14px;line-height:1.55}
+.risk-event summary{cursor:pointer;color:#52538a;font-weight:600}
+.risk-event a{font-size:13px}
+.risk-events{max-height:510px;overflow-y:auto}
+.risk-map .leaflet-popup-content{font-size:14px;line-height:1.5}
+@media(max-width:1050px){.risk-map{height:360px}.risk-events{max-height:none}}
+
+/* Phase 06 readability: colorful, restrained semantic accents */
+:root{--teal:#177d77;--orange:#bb7a2e;--rose:#b95465;--blue:#4c7cab}
+.nav a.active{border-left:3px solid #5c5ca6}.metricbar .metric:nth-child(1){border-top:3px solid #5b6da9}.metricbar .metric:nth-child(2){border-top:3px solid var(--teal)}.metricbar .metric:nth-child(3){border-top:3px solid var(--orange)}.metricbar .metric:nth-child(4){border-top:3px solid var(--rose)}
+.panel-head h2{font-size:16px;line-height:1.4}.panel-head small{font-size:13px}.risk-workspace{grid-template-columns:minmax(0,1.12fr) minmax(400px,.88fr);gap:18px}.risk-event{padding:15px 18px 16px;border-left:4px solid #8d95bc;background:#fff}.risk-event:nth-child(4n+2){border-left-color:#18847b}.risk-event:nth-child(4n+3){border-left-color:#cb8a37}.risk-event:nth-child(4n+4){border-left-color:#b85c69}.risk-event:hover{background:#fafbff}.risk-event .risk-title{font-size:16px;line-height:1.45;color:#25334c;font-weight:700;margin:4px 0 8px}.risk-event .meta{font-size:14px;line-height:1.5;color:#536079;margin:0 0 10px}.risk-related{background:#f4f6fb;border:1px solid #e9ecf4;border-radius:5px;padding:11px 13px;font-size:14px;line-height:1.55}.risk-related b{font-size:14px;color:#3b4965}.risk-event details{font-size:14px}.risk-event .risk-actions{gap:14px}.risk-event .risk-source{font-size:14px;color:#4d549b;font-weight:650}.risk-event .risk-save{font-size:14px;border-color:#d9ddeb;padding:7px 11px;color:#3f4a68}.risk-event .risk-save:hover{background:#f0f1fb}.risk-events{max-height:560px}.risk-maptools button{font-size:14px}.risk-maptools button[aria-pressed=true]{background:#e8e9f7;border-color:#8b8cc4}.cbp-row{font-size:14px;grid-template-columns:minmax(125px,1.2fr) minmax(65px,1fr) 85px 85px}.cbp-legend{font-size:14px}.chartrow{font-size:14px}.panel .note{font-size:14px}.table-wrap th{font-size:14px}.table-wrap td{font-size:14px}
+@media(max-width:1120px){.risk-workspace{grid-template-columns:1fr}.risk-events{max-height:none}}@media(max-width:700px){.risk-event{padding:13px}.risk-event .risk-title{font-size:15px}.cbp-row{grid-template-columns:minmax(90px,1.2fr) minmax(50px,1fr) 74px 74px;gap:5px;font-size:13px}}
+
+/* Phase 06: compact editorial event list; typography and placement convey hierarchy. */
+.risk-event,.risk-event:nth-child(4n+2),.risk-event:nth-child(4n+3),.risk-event:nth-child(4n+4){border-left:0;border-top:0;border-right:0;border-bottom:1px solid #e9ebf1;background:#fff;padding:0}
+.risk-event:hover{background:#f8f9fd}
+.risk-event[open]{background:#f7f8fd}
+.risk-event>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:65px minmax(0,1fr) 16px;gap:13px;align-items:start;padding:15px 16px;min-height:72px}
+.risk-event>summary::-webkit-details-marker{display:none}
+.risk-event .event-date{display:flex;flex-direction:column;gap:2px;padding-top:2px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.risk-event .event-date-day{font-size:12px;color:#858c9b;font-weight:500;letter-spacing:-.1px}
+.risk-event .event-date-year{font-size:11px;color:#9ca2b0}
+.risk-event .event-copy{min-width:0;display:flex;flex-direction:column;gap:5px}
+.risk-event .risk-title{font-size:15px;line-height:1.43;font-weight:700;color:#222c42;margin:0;overflow-wrap:anywhere}
+.risk-event .event-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:#697386;line-height:1.4}
+.risk-event .event-meta .event-place{font-weight:600;color:#596476}
+.risk-event .event-meta .event-sep{color:#b3b8c4}
+.risk-event .event-chevron{font-size:17px;color:#9299a8;line-height:1.2;transition:transform .15s}
+.risk-event[open] .event-chevron{transform:rotate(90deg)}
+.risk-event .event-detail{padding:0 17px 16px 94px;display:grid;gap:10px}
+.risk-event .risk-related{margin:0;padding:10px 12px;border:0;background:#edeff6;border-radius:5px;font-size:13px;line-height:1.5}
+.risk-event .risk-related b{font-size:12px;color:#596378}
+.risk-event .risk-description{font-size:13px;line-height:1.6;color:#3e4758;margin:0}
+.risk-event .risk-actions{margin:0;gap:12px}
+.risk-event .risk-source{font-size:12px;margin:0;font-weight:600}
+.risk-event .risk-save{font-size:12px;padding:6px 9px}
+.risk-event>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+@media(max-width:550px){.risk-event>summary{grid-template-columns:58px minmax(0,1fr) 12px;gap:9px;padding:12px}.risk-event .event-detail{padding:0 12px 14px 79px}.risk-event .risk-title{font-size:14px}}
+
+/* Phase 07: editorial news feed, without category colors or decorative stripes */
+.risk-events{max-height:650px;overflow-y:auto;background:#fff}
+.risk-event.news-item{border:0;border-bottom:1px solid #e7eaf0;padding:18px 19px 19px;background:#fff}
+.risk-event.news-item:hover{background:#fafbfe}
+.news-title{font-size:17px;font-weight:700;line-height:1.42;letter-spacing:-.25px;color:#273149;margin:0 0 8px}
+.news-summary{font-size:14px;line-height:1.55;color:#505b6e;margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.news-byline{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:#838b9b;margin-bottom:9px}
+.news-links{display:flex;align-items:center;flex-wrap:wrap;gap:13px;font-size:13px}
+.news-links a{font-size:13px;font-weight:600}
+.news-links button{border:0;background:none;color:#535a8c;font-weight:600;padding:0;font-size:13px}
+.news-item details{margin:12px 0 0;border-top:1px solid #edf0f5;padding-top:10px}
+.news-item details summary{font-size:13px;font-weight:600;cursor:pointer;color:#515783}
+.news-item .risk-related{margin-top:10px;padding:10px 12px;background:#f7f8fb}
+.news-item .news-detail-text{font-size:14px;line-height:1.6;color:#465064}
+@media(max-width:680px){.risk-event.news-item{padding:15px}.news-title{font-size:16px}}
+</style><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script></head><body><div class="shell"><aside class="sidebar"><div class="brand">KOTRA<span>NORTHWEST INTELLIGENCE</span></div><div class="navlabel">WORKSPACE</div><nav class="nav" id="nav"></nav><div class="sidebar-bottom">미국 서북부 7개 권역<br>데이터 기반 조사 도구</div></aside><main class="main"><header class="topbar"><span class="crumb" id="crumb">Workspace / Overview</span><div class="topactions"><input class="search" id="globalSearch" aria-label="기업 검색" placeholder="기업·시설·산업 검색"><button class="smallbtn" id="searchBtn">검색</button></div></header><div class="content" id="content"><div class="loading">데이터를 불러오는 중…</div></div></main></div><script>
+const menu=[['/dashboard','종합 현황','▦'],['/discovery','기업·산업 탐색','⌕'],['/supply-chain','공급망 분석','◇'],['/research','리서치','▤']];
+const page=location.pathname==='/'||location.pathname==='/index.html'?'/dashboard':location.pathname.replace(/\/$/,'');
+const el=id=>document.getElementById(id), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=v=>typeof v==='number'?v.toLocaleString('ko-KR'):'—';
+const link=(url,label)=>`<a class="textlink" href="${url}">${label}</a>`;
+const panel=(title,body,extra='')=>`<section class="panel"><div class="panel-head"><h2>${title}</h2><small>${extra}</small></div><div class="panel-body">${body}</div></section>`;
+const heading=(title,sub,controls='')=>`<div class="headline"><div><h1>${title}</h1><div class="sub">${sub}</div></div>${controls}</div>`;
+const metrics=items=>`<div class="metricbar">${items.map(([label,value,note])=>`<div class="metric"><div class="label">${label}</div><div class="value">${fmt(value)}</div><div class="note">${note}</div></div>`).join('')}</div>`;
+const grid=items=>`<div class="dashboard-grid">${items.join('')}</div>`;
+const table=(head,rows)=>`<div class="table-wrap"><table><thead><tr>${head.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+async function get(url){const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json()}
+function fail(e){el('content').innerHTML=`<div class="error">데이터를 불러올 수 없습니다: ${esc(e.message)}. 서버와 DB를 확인하세요.</div>`}
+const regionName={'US-WA':'워싱턴','US-OR':'오리건','US-ID':'아이다호','US-WY':'와이오밍','US-MT':'몬태나','US-AK':'알래스카','US-CA-NORTH':'북부 캘리포니아'};
+function regionRows(regions){return regions.map(r=>({name:regionName[r.region_id]||r.region_id,code:r.region_id,value:Number(r.candidates)||0})).sort((a,b)=>b.value-a.value)}
+function cbpIndustryPanel(d){
+ if(d.status!=='ok')return `<div class="empty">CBP 산업 데이터가 없습니다. 산업 분석 데이터 적재를 확인하세요.</div>`;
+ const rows=d.sectors.slice(0,8),max=Math.max(1,...rows.map(x=>x.employment));
+ const options=d.years.map(y=>`<option value="${y}" ${y===d.year?'selected':''}>${y}</option>`).join('');
+ const labels={'US-WA':'워싱턴','US-OR':'오리건','US-ID':'아이다호','US-WY':'와이오밍','US-MT':'몬태나','US-AK':'알래스카','US-CA-NORTH':'북부 캘리포니아'};
+ return `<div class="cbp-controls"><label>연도 <select id="cbpYear">${options}</select></label><label>권역 <select id="cbpRegion"><option value="">전체</option>${Object.entries(labels).map(([k,v])=>`<option value="${k}" ${d.region===k?'selected':''}>${v}</option>`).join('')}</select></label></div><div class="cbp-legend">NAICS 2자리 산업 · 고용 기준 정렬</div>${rows.map(r=>`<div class="cbp-row"><span title="${esc(r.name)}">${esc(r.name)}</span><div class="bartrack"><div class="bar" style="width:${Math.round(100*r.employment/max)}%"></div></div><strong>${fmt(r.employment)}</strong><span>${fmt(r.establishments)}개</span></div>`).join('')}<div class="note">고용(명) · 사업체(개). 비공개/누락 값은 합계에서 제외됩니다. ${link('/industry','산업 상세')}</div>`;
+}
+async function updateIndustry(){
+ const target=el('industryRegionBody');if(!target)return;
+ const year=el('cbpYear')?.value||'',region=el('cbpRegion')?.value||'';
+ target.innerHTML='<div class="loading">CBP 데이터를 불러오는 중…</div>';
+ try{const d=await get('/api/platform/industry-region?'+new URLSearchParams({year,region}));target.innerHTML=cbpIndustryPanel(d);
+ ['cbpYear','cbpRegion'].forEach(id=>{if(el(id))el(id).onchange=updateIndustry});}
+ catch(e){target.innerHTML=`<div class="error">${esc(e.message)}</div>`}
+}
+function strategicPanel(d){
+ if(d.status!=='ok')return `<div class="empty">전략 산업 데이터가 없습니다 (${esc(d.status)}).</div>`;
+ const regionOptions=Object.entries(regionName).map(([k,v])=>`<option value="${k}" ${d.region===k?'selected':''}>${v}</option>`).join('');
+ const yearOptions=d.years.map(y=>`<option value="${y}" ${d.year===y?'selected':''}>${y}</option>`).join('');
+ const rows=d.industries.map(r=>`<tr><td>${esc(r.name)} <span class="minor">(${r.mapped_codes}개 세부코드)</span></td><td>${r.establishments==null?'—':fmt(r.establishments)}</td><td>${r.employment==null?'—':fmt(r.employment)}</td><td>${r.employment_change_pct==null?'—':(r.employment_change_pct>0?'+':'')+r.employment_change_pct+'%'}</td></tr>`).join('');
+ const regions=d.region?'':`<div class="strategic-region">${d.regions.map(r=>`<span>${esc(regionName[r.region_id]||r.region_id)} · ${fmt(r.employment)}명</span>`).join('')}</div>`;
+ return `<div class="strategic-controls"><label>연도 <select id="strategicYear">${yearOptions}</select></label><label>권역 <select id="strategicRegion"><option value="">전체 7개 권역</option>${regionOptions}</select></label></div><div class="tablewrap"><table class="strategic-table"><thead><tr><th>전략 산업</th><th>사업체</th><th>고용</th><th>전년 대비 고용</th></tr></thead><tbody>${rows}</tbody></table></div>${regions}<p class="strategic-caption">선정된 NAICS 2017 세부코드의 부분 집계입니다. 13개 산업 전체 규모가 아니며, 누락·비공개 값은 합산하지 않습니다. 출처: U.S. Census CBP. <a href="/industry">산업 상세 보기</a></p>`;
+}
+async function updateStrategic(){
+ const target=el('strategicBody');if(!target)return;
+ const year=el('strategicYear')?.value||'',region=el('strategicRegion')?.value||'';
+ target.innerHTML='<div class="loading">전략 산업 데이터 조회 중…</div>';
+ try{const d=await get('/api/platform/strategic-industries?'+new URLSearchParams({year,region}));target.innerHTML=strategicPanel(d);['strategicYear','strategicRegion'].forEach(id=>{if(el(id))el(id).onchange=updateStrategic});}
+ catch(e){target.innerHTML=`<div class="error">${esc(e.message)}</div>`}
+}
+async function dashboard(){
+ const [d,c]=await Promise.all([get('/api/platform/overview'),get('/api/companies/search?limit=8')]);
+ const regions=regionRows(d.facilities.regions||[]),max=Math.max(1,...regions.map(x=>x.value));
+ const bars=`<div id="regionBars">${regions.map(r=>`<div class="chartrow"><span>${esc(r.name)}</span><div class="bartrack"><div class="bar" style="width:${Math.round(100*r.value/max)}%"></div></div><strong>${fmt(r.value)}</strong></div>`).join('')}</div><div class="note">EPA 등록시설 후보 · ${link('/discovery','시설 탐색')}</div>`;
+ const cr=(c.rows||[]).slice(0,8).map(r=>`<tr><td><a href="/companies?group_id=${encodeURIComponent(r.group_id)}">${esc(r.name)}</a></td><td>${fmt(r.facilities??r.facility_count)}</td><td>${esc(Array.isArray(r.states)?r.states.join(', '):(r.states||r.state||'—'))}</td></tr>`);
+ const stats=[['EPA 등록시설 후보',d.facilities.total,'EPA FRS'],['FRS 조직명 그룹',c.total,'조직 검색 카탈로그'],['공급망 관계 기록',d.tables.relationships,'KOTRA DB'],['사건·규제 기록',(d.tables.events||0)+(d.tables.regulations||0),'KOTRA DB']];
+ el('content').innerHTML=heading('미국 서북부 공급망 현황','산업·지역·기업·시설 정보를 연결해 탐색합니다.',`<div class="controls">${link('/discovery','기업·산업 탐색')}</div>`)+metrics(stats)+grid([
+ panel('권역별 등록시설 분포',bars,'EPA FRS'),
+ panel('산업별 사업체·고용',`<div id="industryRegionBody" class="loading">CBP 데이터 조회 중…</div>`,'Census CBP'),
+ panel('주요 기업·조직',table(['조직명','관련 시설','지역'],cr)+`<div class="note">${link('/discovery','전체 기업 검색')}</div>`,'FRS'),
+ panel('공급망·위험 현황',table(['자료','기록 수'],[['공급망 관계',d.tables.relationships],['물류 경로',d.tables.routes],['사건',d.tables.events],['규제',d.tables.regulations]].map(([k,v])=>`<tr><td>${k}</td><td>${fmt(v)}</td></tr>`))+`<div class="note">${link('/supply-chain','공급망 분석으로 이동')}</div>`,'KOTRA DB'),
+ panel('13개 전략 산업 · 세부 업종 비교',`<div id="strategicBody" class="loading">전략 산업 데이터 조회 중…</div>`,'Census CBP'),
+ panel('지역·시설 데이터',table(['권역','시설 후보'],regions.map(r=>`<tr><td>${esc(r.name)}</td><td>${fmt(r.value)}</td></tr>`))+`<div class="note">${link('/explore','시설 위치 지도 열기')}</div>`,'EPA'),
+ panel('리서치',`<div class="listline"><span>저장된 보고서</span><strong>${fmt(d.tables.reports)}</strong></div><div class="listline"><span>EPA FRS 원본</span><a target="_blank" rel="noopener noreferrer" href="https://www.epa.gov/frs">EPA 사이트 ↗</a></div><div class="note">${link('/research','리서치 자료 보기')}</div>`,'자료 탐색')
+ ])+`<p class="note">출처: U.S. EPA FRS 및 KOTRA 로컬 데이터. 조직명 그룹과 등록시설 수는 서로 다른 법적 기업 수나 실제 공급 거래 수를 의미하지 않습니다.</p>`;
+ await initRiskWorkspace(regions);
+ await Promise.all([updateIndustry(),updateStrategic()]);
+}
+let offset=0,term='',state='';
+async function discover(){
+ el('content').innerHTML=heading('기업·산업 탐색','기업·조직·시설·산업을 한곳에서 검색합니다.')+`<div class="toolbarline"><input id="term" placeholder="기업명 또는 조직명" aria-label="기업명 또는 조직명"><select id="state" aria-label="지역"><option value="">전체 지역</option>${['WA','OR','ID','WY','MT','AK','CA'].map(x=>`<option>${x}</option>`).join('')}</select><button id="runSearch">검색</button></div><div id="searchResults" class="panel"><div class="loading">검색 중…</div></div>`+grid([panel('시설 검색·지도',`<div class="listline"><span>시설 위치와 상세 원본</span>${link('/explore','지도 열기')}</div><div class="note">EPA FRS 등록시설 20,340건을 검색할 수 있습니다.</div>`),panel('산업 통계',`<div class="listline"><span>사업체·고용·지역 비교</span>${link('/industry','산업 분석')}</div><div class="note">Census CBP와 BLS 기반 분석 화면으로 연결합니다.</div>`) ]);
+ el('term').value=new URLSearchParams(location.search).get('q')||'';el('runSearch').onclick=()=>{offset=0;loadCompanies()};el('term').onkeydown=e=>{if(e.key==='Enter')loadCompanies()};el('state').onchange=()=>{offset=0;loadCompanies()};await loadCompanies();
+}
+async function loadCompanies(){term=el('term').value;state=el('state').value;const out=el('searchResults');out.innerHTML='<div class="loading">검색 중…</div>';try{const d=await get('/api/companies/search?'+new URLSearchParams({q:term,state,offset:String(offset),limit:'30'}));const rows=(d.rows||[]).map(r=>`<tr><td><a href="/companies?group_id=${encodeURIComponent(r.group_id)}">${esc(r.name)}</a></td><td>${fmt(r.facilities??r.facility_count)}</td><td>${esc(Array.isArray(r.states)?r.states.join(', '):(r.states||r.state||'—'))}</td><td><a href="/companies?group_id=${encodeURIComponent(r.group_id)}">상세 보기</a></td></tr>`);out.innerHTML=`<div class="panel-head"><h2>기업·조직 검색 결과</h2><small>${fmt(d.total)}건</small></div>${table(['조직명','관련 시설','지역',''],rows)}<div class="panel-body" style="display:flex;gap:12px;align-items:center;justify-content:flex-end"><button class="smallbtn" id="prev" ${offset===0?'disabled':''}>이전</button><span>${fmt(d.total?offset+1:0)}–${fmt(Math.min(offset+30,d.total))} / ${fmt(d.total)}</span><button class="smallbtn" id="next" ${offset+30>=d.total?'disabled':''}>다음</button></div>`;el('prev').onclick=()=>{offset=Math.max(0,offset-30);loadCompanies()};el('next').onclick=()=>{offset+=30;loadCompanies()}}catch(e){out.innerHTML=`<div class="error">${esc(e.message)}</div>`}}
+async function supply(){const d=await get('/api/platform/overview');el('content').innerHTML=heading('공급망 분석','기업 관계·물류·위험 자료를 연계해 탐색합니다.')+metrics([['관계 기록',d.tables.relationships,'KOTRA DB'],['물류 경로',d.tables.routes,'KOTRA DB'],['사건',d.tables.events,'KOTRA DB'],['규제',d.tables.regulations,'KOTRA DB']])+grid([panel('관련 기업·시설 탐색',`<div class="listline"><span>기업·조직 관계와 시설</span>${link('/discovery','기업 검색')}</div><div class="note">FRS 등록 관계는 실제 공급·납품 거래와 구별합니다.</div>`),panel('위험·물류 자료',table(['항목','보유 기록'],[['물류 경로',d.tables.routes],['사건',d.tables.events],['규제',d.tables.regulations],['알림',d.tables.alerts]].map(([n,v])=>`<tr><td>${n}</td><td>${fmt(v)}</td></tr>`)),'보유 데이터')]);}
+async function research(){const d=await get('/api/platform/overview');el('content').innerHTML=heading('리서치','산업·기업·시설 원문과 보고서 자료를 탐색합니다.')+metrics([['저장 보고서',d.tables.reports,'KOTRA DB'],['등록시설',d.facilities.total,'EPA FRS'],['기업 데이터',d.tables.companies,'KOTRA DB'],['규제 기록',d.tables.regulations,'KOTRA DB']])+grid([panel('자료 탐색',`<div class="listline">${link('/discovery','기업·조직 검색')}</div><div class="listline">${link('/explore','EPA 시설 원본')}</div><div class="listline">${link('/industry','산업별 사업체·고용')}</div><div class="listline"><a target="_blank" rel="noopener noreferrer" href="https://www.epa.gov/frs">EPA FRS 공식 사이트 ↗</a></div>`),panel('보고서',`<div class="listline"><span>기존 보고서</span><strong>${fmt(d.tables.reports)}건</strong></div><p class="note">보고서 편집과 내보내기는 기존 서비스 연동이 필요한 후속 작업입니다.</p>`)]);el('content').insertAdjacentHTML('beforeend',panel('저장한 위험 사건','<div id="savedRiskEvents"></div>','이 브라우저에만 저장'));showSavedRiskEvents();}
+
+// Saved historical events are browser-local, not server-side report records.
+function showSavedRiskEvents(){
+ const root=el('savedRiskEvents');if(!root)return;
+ try{const rows=JSON.parse(localStorage.getItem('kotra-research-events-v1')||'[]');
+ root.innerHTML=rows.length?rows.map(r=>`<div class="listline"><span>${esc(r.title)} · ${esc(r.date||'')}</span><button class="smallbtn" data-remove="${esc(r.id)}">제거</button></div>`).join(''):'<div class="empty">저장한 사건이 없습니다. 종합 현황에서 사건을 저장할 수 있습니다.</div>';
+ root.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{const next=rows.filter(r=>r.id!==b.dataset.remove);localStorage.setItem('kotra-research-events-v1',JSON.stringify(next));showSavedRiskEvents()});
+ }catch(e){root.textContent='브라우저 저장 목록을 읽을 수 없습니다.'}
+}
+const riskCenters={'US-WA':[47.5,-120.7],'US-OR':[44.1,-120.5],'US-ID':[44.3,-114.5],'US-WY':[43.0,-107.5],'US-MT':[46.8,-110.4],'US-AK':[62.2,-149.5],'US-CA-NORTH':[39.5,-121.2]};
+async function initRiskWorkspace(regions){
+ const host=document.createElement('div');host.className='risk-workspace';
+ host.innerHTML=`<section class="panel"><div class="panel-head"><h2>지역·시설 지도</h2><small>EPA FRS 등록 좌표</small></div><div class="risk-maptools"><button type="button" id="riskReset">전체 보기</button><button type="button" id="riskFacilityToggle" aria-pressed="true">시설 위치</button><button type="button" id="riskCenterToggle" aria-pressed="true">권역 대표점</button><span id="riskMapCount" class="map-count">지도 준비 중…</span></div><div id="riskMap" class="risk-map" aria-label="미국 서북부 시설 위치 지도"></div><div id="riskRegions" class="risk-regions"></div><div class="risk-maphelp">지도에서 휠·드래그·더블클릭·핀치로 확대하거나 이동할 수 있습니다. 시설 위치는 EPA 등록 좌표이며, 사건 위치나 실제 공급망 경로가 아닙니다.</div></section><section class="panel"><div class="panel-head"><h2>지역별 사건·동향</h2><small>과거 사례 · 출처 연결</small></div><div class="risk-filterbar"><input id="riskQuery" type="search" placeholder="사건명·내용 검색" aria-label="위험 사건 검색"><select id="riskType" aria-label="사건 유형"><option value="">모든 유형</option></select></div><div id="riskEventCount" class="risk-count">사건을 불러오는 중…</div><div id="riskEvents" class="risk-events" aria-live="polite"></div><div class="risk-footnote">과거 사건 자료이며 실시간 경보나 기업별 위험 점수가 아닙니다.</div></section>`;
+ const metric=el('content').querySelector('.metricbar');if(metric)metric.after(host);else el('content').prepend(host);
+ const valid=new Set(Object.keys(riskCenters));let selected=new URLSearchParams(location.search).get('region')||'';if(!valid.has(selected))selected='';
+ const choices=[{code:'',name:'전체'},...regions.filter(r=>valid.has(r.code))];
+ const controls=el('riskRegions');controls.innerHTML=choices.map(r=>`<button type="button" data-region="${esc(r.code)}" aria-pressed="false">${esc(r.name)}</button>`).join('');
+ let map=null,centerLayer=null,facilityLayer=null,facilityRows=[],facilityVisible=true,centerVisible=true,canvasRenderer=null;
+ const count=el('riskMapCount');let eventTypes=[];let riskRequest=0;
+ function drawFacilities(){
+  if(!map||!facilityLayer)return;
+  facilityLayer.clearLayers();
+  if(!facilityVisible){count.textContent='시설 레이어 숨김';return;}
+  const bounds=map.getBounds(),zoom=map.getZoom(),cellSize=zoom>=9?18:zoom>=6?30:44;
+  const groups=new Map();let matching=0;
+  for(const r of facilityRows){
+   if(selected&&r.region_id!==selected)continue;
+   const lat=Number(r.latitude),lng=Number(r.longitude);
+   if(!Number.isFinite(lat)||!Number.isFinite(lng)||!bounds.contains([lat,lng]))continue;
+   matching++;
+   const p=map.project([lat,lng],zoom),key=Math.floor(p.x/cellSize)+','+Math.floor(p.y/cellSize);
+   let g=groups.get(key);if(!g){g={lat:0,lng:0,n:0,first:r};groups.set(key,g)}
+   g.lat+=lat;g.lng+=lng;g.n++;
+  }
+  for(const g of groups.values()){
+   const lat=g.lat/g.n,lng=g.lng/g.n;
+   const marker=L.circleMarker([lat,lng],{renderer:canvasRenderer,radius:g.n===1?4:Math.min(18,6+Math.log2(g.n)*2),color:'#56568f',weight:1,fillColor:'#7776b6',fillOpacity:.68});
+   if(g.n===1){const r=g.first;marker.bindPopup(`<strong>${esc(r.name)}</strong><div>${esc(regionName[r.region_id]||r.region_id)}</div><a href="/explore?q=${encodeURIComponent(r.name||'')}">시설 검색에서 보기</a>`)}
+   else{marker.bindTooltip(`${fmt(g.n)}개 시설 위치`);marker.on('click',()=>map.setView([lat,lng],Math.min(map.getZoom()+2,12)))}
+   marker.addTo(facilityLayer);
+  }
+  count.textContent=`현재 화면 ${fmt(matching)}개 시설 · ${fmt(groups.size)}개 묶음${facilityRows.length>=25000?' · 조회 상한 25,000건':''}`;
+ }
+ if(window.L){
+  map=L.map('riskMap',{scrollWheelZoom:true,doubleClickZoom:true,touchZoom:true,preferCanvas:true}).setView([53,-134],3);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:13,attribution:'© OpenStreetMap contributors'}).addTo(map);
+  canvasRenderer=L.canvas({padding:.25});centerLayer=L.layerGroup().addTo(map);facilityLayer=L.layerGroup().addTo(map);
+  for(const r of choices){if(!r.code)continue;const marker=L.circleMarker(riskCenters[r.code],{radius:7,color:'#4c527e',fillColor:'#777da8',fillOpacity:.9}).addTo(centerLayer);marker.bindTooltip(r.name+' · 권역 대표점');marker.on('click',()=>choose(r.code));}
+  map.on('moveend zoomend',drawFacilities);
+  try{
+   const d=await get('/api/epa/map-points');facilityRows=(d.rows||[]).filter(r=>Number.isFinite(Number(r.latitude))&&Number.isFinite(Number(r.longitude)));
+   if(d.truncated)count.textContent='좌표 조회 일부만 표시';drawFacilities();
+  }catch(e){count.textContent='시설 좌표를 불러오지 못했습니다';}
+ }else{el('riskMap').innerHTML='<div class="risk-empty">지도 타일을 불러오지 못했습니다. 아래 지역 버튼으로 탐색할 수 있습니다.</div>';count.textContent='지도 사용 불가';}
+ function toggle(id,visible){el(id).setAttribute('aria-pressed',String(visible))}
+ el('riskFacilityToggle').onclick=()=>{facilityVisible=!facilityVisible;toggle('riskFacilityToggle',facilityVisible);drawFacilities()};
+ el('riskCenterToggle').onclick=()=>{centerVisible=!centerVisible;toggle('riskCenterToggle',centerVisible);if(map){if(centerVisible)centerLayer.addTo(map);else map.removeLayer(centerLayer)}};
+ el('riskReset').onclick=()=>choose('');
+ async function choose(code){
+  selected=code;const url=new URL(location.href);if(code)url.searchParams.set('region',code);else url.searchParams.delete('region');history.replaceState(null,'',url);
+  controls.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.region===code)));
+  if(map){map.flyTo(code?riskCenters[code]:[53,-134],code?6:3,{duration:.6});drawFacilities()}
+  await refreshRiskEvents();
+ }
+ const riskTypeLabel=t=>({'labor_dispute':'노동 분쟁','aviation_safety':'항공 안전','coastal_storm':'연안 폭풍','wildfire':'산불','earthquake':'지진','regulation':'규제','port_disruption':'항만 운영','supply_disruption':'공급 차질'}[t]||String(t||'기타').replaceAll('_',' '));
+async function refreshRiskEvents(){
+  const token=++riskRequest,list=el('riskEvents');list.textContent='사건을 불러오는 중…';
+  try{
+   const params=new URLSearchParams({region:selected,limit:'200',q:el('riskQuery').value,type:el('riskType').value});
+   const data=await get('/api/platform/events?'+params);if(token!==riskRequest)return;
+   el('riskEventCount').textContent=`${fmt(data.total)}개 사건 · 과거 기록`;
+   if(!eventTypes.length){const all=await get('/api/platform/events?limit=200');eventTypes=[...new Set(all.rows.map(r=>r.type).filter(Boolean))].sort();const value=el('riskType').value;el('riskType').innerHTML='<option value="">모든 유형</option>'+eventTypes.map(t=>`<option value="${esc(t)}">${esc(riskTypeLabel(t))}</option>`).join('');el('riskType').value=value;}
+   list.innerHTML=data.rows.length?data.rows.map(r=>{
+    const related=(r.related||[]).filter(x=>x.type&&x.id);
+    const refs=related.length?`<div class="risk-related"><b>원자료에 연결된 대상</b>${related.map(x=>`<div>${esc(x.type)} · ${esc(x.id)}${x.description?' — '+esc(x.description):''}</div>`).join('')}</div>`:'';
+    const byline=[r.date||'날짜 미상',regionName[r.region]||r.region||'지역 미상',riskTypeLabel(r.type)];
+    const sources=(r.sources||[]).filter(a=>/^https?:\/\//.test(a.url||''));
+    return `<article class="risk-event news-item"><h3 class="news-title">${esc(r.title||'제목 없음')}</h3><p class="news-summary">${esc(r.description||'요약은 원문에서 확인할 수 있습니다.')}</p><div class="news-byline">${byline.map(v=>`<span>${esc(v)}</span>`).join('')}</div><div class="news-links">${sources.map(a=>`<a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.label||'출처')} 원문 ↗</a>`).join('')}<button data-save-event="${esc(r.id)}" type="button">리서치에 저장</button></div><details><summary>관련 대상·상세 내용</summary>${refs}<p class="news-detail-text">${esc(r.description||'상세 설명이 없습니다.')}</p></details></article>`;
+   }).join(''):'<div class="risk-empty">현재 조건에 해당하는 사건이 없습니다.</div>';
+   list.querySelectorAll('[data-save-event]').forEach(b=>b.onclick=()=>{
+    const r=data.rows.find(x=>x.id===b.dataset.saveEvent);if(!r)return;
+    try{const key='kotra-research-events-v1';const items=JSON.parse(localStorage.getItem(key)||'[]');if(!items.some(x=>x.id===r.id))items.push({id:r.id,title:r.title,date:r.date,region:r.region,sources:r.sources});localStorage.setItem(key,JSON.stringify(items));b.textContent='저장됨';}catch(e){b.textContent='저장 실패';}
+   });
+  }catch(e){if(token===riskRequest){list.innerHTML=`<div class="risk-empty">사건 조회 실패: ${esc(e.message)}</div>`;el('riskEventCount').textContent='조회 실패';}}
+ }
+ el('riskQuery').addEventListener('input',refreshRiskEvents);
+ el('riskType').addEventListener('change',refreshRiskEvents);
+ controls.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.region)));
+ await choose(selected);if(map)setTimeout(()=>map.invalidateSize(),0);
+}
+
+const active=menu.some(x=>x[0]===page)?page:'/dashboard';
+el('nav').innerHTML=menu.map(([url,name,icon])=>`<a href="${url}" class="${url===active?'active':''}"><span aria-hidden="true">${icon}</span> ${name}</a>`).join('');
+el('crumb').textContent='Workspace / '+menu.find(x=>x[0]===active)[1];
+el('searchBtn').onclick=()=>{location.href='/discovery?q='+encodeURIComponent(el('globalSearch').value)};
+el('globalSearch').onkeydown=e=>{if(e.key==='Enter')el('searchBtn').click()};
+({ '/dashboard':dashboard,'/discovery':discover,'/supply-chain':supply,'/research':research}[active])().catch(fail);
+</script></body></html>
