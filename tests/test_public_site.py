@@ -88,10 +88,10 @@ assert.throws(()=>publicCompany(catalog,'private-canary'));console.log('OK');
     def test_public_docx_is_valid_zip_xml_with_escaped_citations(self):
         script = (ROOT / 'web/public-runtime.js').read_text(encoding='utf8')
         # Test the pure export functions without browser/network initialization.
-        script = script[script.index('function publicDocx'):script.index('function publicStart')]
+        script = script[script.index('async function publicDocx'):script.index('function publicStart')]
         script += """
 const doc={title:'기업 & 공급망',sections:[{heading:'관계',text:'공급 < 고객'}],tables:[],citations:[{title:'공식 원문',url:'https://example.org/?a=1&b=2'}],limitations:['공개자료']};
-publicDocx(doc).arrayBuffer().then(b=>console.log(Buffer.from(b).toString('base64')));
+publicDocx(doc).then(blob=>blob.arrayBuffer()).then(b=>console.log(Buffer.from(b).toString('base64')));
 """
         raw = base64.b64decode(self.node(script))
         with zipfile.ZipFile(io.BytesIO(raw)) as z:

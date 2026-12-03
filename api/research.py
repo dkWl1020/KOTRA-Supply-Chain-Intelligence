@@ -69,6 +69,9 @@ def snapshot_item(facility_db, core_db, kind, entity_id):
         if len(rows)!=len(set(selected)):raise ValueError('비교 자료 없음')
         title=f'{year} NAICS {code} 지역 비교';item={'rows':rows,'metric':metric,'naics':code,'year':int(year),'regions':selected}
         urls=[r['source_url']for r in rows]
+    elif kind=='sc_issue':
+        from .investigation import detail as issue_detail
+        item=issue_detail(entity_id);title=item['title'];urls=[s['url'] for s in item['articles']]
     elif kind in ('sc_company','sc_relationship','sc_product','sc_network','sc_ecosystem'):
         from .supply_chain_data import catalog,company
         data=catalog(core_db)
@@ -195,7 +198,12 @@ def create_report(path, data):
                 body+='\n\n보고 사업 분류\n'+str(snap.get('profile',{}).get('sic_description') or '미확인')
                 for candidate in snap.get('business',[])[:1]:
                     body+='\n\n공시 사업 원문 발췌 (추출 검토 중)\n'+candidate['excerpt'][:1800]
-            if row['kind'].startswith('sc_'):
+            if row['kind']=='sc_issue':
+                body+='\n\n원문에서 확인한 사실\n'+'\n'.join(f['text'] for f in snap['facts'])
+                body+='\n\n시간·적용 범위\n'+snap['scope_note']
+                tables.append({'heading':row['title']+' 시간 흐름','columns':['날짜','구분','공식 기록'],
+                               'rows':[[t['date'],t['kind'],t['title']] for t in snap['timeline']]})
+            if row['kind'].startswith('sc_') and row['kind']!='sc_issue':
                 edges=snap.get('relationships',[]) if row['kind']!='sc_relationship' else [snap]
                 names=snap.get('company_names',{})
                 body+='\n\n공식 공개자료의 기업 관계를 조사한 스냅샷입니다. 동일 제품·물량의 연속 이동을 뜻하지 않습니다.'

@@ -91,10 +91,10 @@ class Handler(BaseHTTPRequestHandler):
             if not path.startswith('/api/'):
                 if method!='GET':return self.send({'error':'경로 오류'},404)
                 workspace_routes={'/','/dashboard','/discovery','/companies','/facilities',
-                                  '/industries','/regions','/map','/supply-chain','/research','/events','/admin'}
+                                  '/industries','/regions','/map','/supply-chain','/research','/events','/issues','/admin'}
                 normalized=path.rstrip('/') or '/'
                 is_detail=any(normalized.startswith(prefix) and len(normalized.split('/'))==3
-                              for prefix in ('/companies/','/facilities/','/issuers/','/events/'))
+                              for prefix in ('/companies/','/facilities/','/issuers/','/events/','/issues/'))
                 rel=('workspace.html' if normalized in workspace_routes or is_detail
                      else urllib.parse.unquote(path.lstrip('/')))
                 if rel=='company_candidates_template.csv':
@@ -121,6 +121,9 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(summary(db_path(),params))
             if method=='GET' and path.startswith('/api/supply-chain/'):
                 from . import supply_chain_data as sc
+                if path=='/api/supply-chain/investigation':
+                    from .investigation import load
+                    return self.send(load())
                 if path=='/api/supply-chain/activity':
                     from .supply_chain_events import activity
                     return self.send(activity(db_path(),params.get('region',''),params.get('company','')))

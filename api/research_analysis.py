@@ -15,6 +15,8 @@ def analyze(path,data):
  for row in rows:
   snap=json.loads(row['snapshot_json']);edges=[snap]if row['kind']=='sc_relationship'else snap.get('relationships',[])
   names=snap.get('company_names',{});facts=[]
+  if row['kind']=='sc_issue':
+   facts=[{'text':fact['text'],'citations':fact['sources']} for fact in snap.get('facts',[])]
   for edge in edges:
    facts.append({'text':names.get(edge['from'],edge['from'])+' → '+names.get(edge['to'],edge['to'])+' · '+edge.get('type_name',edge.get('type',''))+' · '+edge.get('product',''),'citations':edge.get('evidence',[])})
   if not facts:

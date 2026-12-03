@@ -13,6 +13,8 @@ from api.industry_scope import catalog as industry_catalog
 from api.supply_chain_data import catalog, company_profile, reference
 from api.supply_chain_events import activity, calendar, detail
 from api.workspace_geography import boundary
+from api.investigation import load as investigation
+from api.product_intelligence import trade, HS
 
 ROOT = Path(__file__).resolve().parents[1]
 REGIONS = ('US-CA-NORTH', 'US-WA', 'US-OR', 'US-ID', 'US-WY', 'US-MT', 'US-AK')
@@ -24,7 +26,7 @@ def public_product(data, item):
     return dict(item, relationships=edges,
         companies=[n for n in data['entities'] if n['id'] in peers],
         source_links=[s for e in edges for s in e['evidence']],
-        trade={'ready': False, 'rows': []}, scope_note='공식 원문으로 확인한 기업·제품 관계입니다.')
+        trade={'ready': False, 'rows': []}, scope_note='공식 기업 관계와 국가 교역은 별도 자료입니다. HS 통계 품목은 조사 제품보다 넓을 수 있으며 국가 수출을 개별 기업의 납품으로 해석하지 않습니다.')
 
 
 def clean(value):
@@ -66,12 +68,16 @@ def build(destination, base_path='/KOTRA-Supply-Chain-Intelligence/', api_origin
     public_products = {}
     for item in data['products']:
         public_products[item['product_id']] = public_product(data, item)
+        if item['product_id'] in HS:
+            observed = trade(ROOT, HS[item['product_id']])
+            observed.pop('query_url', None)
+            public_products[item['product_id']]['trade'] = observed
     event_ids = public_ids('events.csv', 'event_id')
     regulation_ids = public_ids('regulations.csv', 'regulation_id')
     calendar_ids = regulation_ids | {r['id'] for r in ref.get('calendar', [])}
     public_calendar = calendar(db)
     public_calendar['rows'] = [r for r in public_calendar['rows'] if r['id'].split(':')[0] in calendar_ids]
-    dataset = {'catalog': data, 'products': public_products,
+    dataset = {'investigation': investigation(), 'catalog': data, 'products': public_products,
                'calendar': public_calendar, 'activity': [], 'events': {}, 'boundaries': {}, 'maps': {}, 'facilities': {},
                'industryScopes': industry_catalog(), 'scope': 'reviewed_public_reference'}
     for region in REGIONS:
