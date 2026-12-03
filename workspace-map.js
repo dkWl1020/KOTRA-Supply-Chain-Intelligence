@@ -1,0 +1,34 @@
+'use strict';
+let workspaceMap=null;
+function disposeMap(){if(workspaceMap){workspaceMap.remove();workspaceMap=null;}}
+async function renderMap(token){
+ title('시설 지도','같은 검색 조건으로 지도와 시설 목록을 함께 살펴보세요.');
+ const p=query();$('view').innerHTML=tabs('map')+`<form id="map-filter" class="filterbar"><div class="field grow"><label for="map-q">시설·관련 조직명</label><input id="map-q" name="q" maxlength="160" value="${esc(p.get('q')||'')}" placeholder="예: Intel"></div><div class="field"><label for="map-state">활동 주</label><select id="map-state" name="state"><option value="">전체 주</option>${['CA','WA','OR','ID','WY','MT','AK'].map(s=>`<option ${s===p.get('state')?'selected':''}>${s}</option>`).join('')}</select></div><div class="field"><label for="map-naics">NAICS</label><input id="map-naics" name="naics" value="${esc(p.get('naics')||'')}" maxlength="6" pattern="[0-9]{2,6}"></div><div class="field"><label for="map-region">조사 경계·목록 범위</label><select id="map-region" name="region"><option value="">선택 안 함</option>${Object.entries({...regions,'US-CA-BAY9':'Bay9 (9카운티)','US-CA':'CA 전체'}).map(([id,name])=>`<option value="${id}">${esc(name)}</option>`).join('')}</select></div><button class="primary">지도 검색</button><button type="button" id="map-reset">전체 범위</button></form><p class="note">좌표가 있는 등록 시설만 표시합니다. 숫자 마커는 화면 집계이며 개별 시설이 아닙니다. 지도를 이동하면 목록도 갱신됩니다.</p><div class="map-workspace"><section class="panel"><div id="workspace-map" aria-label="등록 시설 지도"></div><p id="map-status" class="note panel-pad" role="status">시설 위치를 불러옵니다…</p></section><section class="panel"><div class="panel-heading"><h2>현재 지도 안의 시설</h2><span id="map-count"></span></div><div id="map-results" class="map-results"></div><div class="pagination"><button id="map-prev" disabled>이전</button><span id="map-page"></span><button id="map-next" disabled>다음</button></div></section></div>`;
+ if(!window.L){$('map-status').textContent='지도 라이브러리를 불러오지 못했습니다. 목록 탐색을 이용하세요.';return;}
+ const alaska=p.get('region')==='US-AK'||p.get('state')==='AK';const displayLongitude=lon=>alaska&&lon>0?lon-360:lon;const point=r=>[r.latitude,displayLongitude(r.longitude)];let tileUnavailable=false;
+ const map=workspaceMap=L.map('workspace-map',{minZoom:2,maxZoom:18,worldCopyJump:!alaska,maxBounds:[[-85,alaska?-200:-180],[85,180]],maxBoundsViscosity:1}).setView([44,-120],4);
+ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors',maxZoom:18}).on('tileerror',()=>{tileUnavailable=true;if($('map-status'))$('map-status').textContent='배경 타일을 불러오지 못했습니다. 저장 좌표와 목록은 계속 확인할 수 있습니다.';}).addTo(map);
+ $('map-region').value=p.get('region')||'';
+ const area=p.get('region');if(area){try{const boundary=await get('/api/workspace/boundaries?region='+encodeURIComponent(area));if(token!==generation)return;if(boundary.ready){const overlay=L.geoJSON(boundary,{coordsToLatLng:c=>L.latLng(c[1],displayLongitude(c[0])),style:{color:'#6d46a1',weight:2,fillOpacity:.04},onEachFeature:(f,l)=>l.bindTooltip(esc(f.properties.NAME||''))}).addTo(map);if(!p.has('lat'))map.fitBounds(overlay.getBounds());const note=document.createElement('p');note.className='note';note.textContent='Census 2024 일반화 경계 · CA 48/Bay9는 프로젝트 운영 선택. 시설 범위는 EPA에 보고된 주·카운티명과 정확히 일치하는 기록으로 제한합니다.';document.getElementById('map-filter').after(note);}}catch(e){notice(e.message,true);}}
+ const markers=L.layerGroup().addTo(map);let sequence=0,currentOffset=0,total=0;
+ async function refresh(offset=0){
+  const seq=++sequence;currentOffset=offset;const b=map.getBounds();const wrap=v=>((v+180)%360+360)%360-180;const fullWorld=b.getEast()-b.getWest()>=360;const west=fullWorld?-180:wrap(b.getWest()),east=fullWorld?180:wrap(b.getEast()),south=Math.max(-85,b.getSouth()),north=Math.min(85,b.getNorth());
+  const params=new URLSearchParams({region:p.get('region')||'',q:p.get('q')||'',state:p.get('state')||'',naics:p.get('naics')||'',zoom:map.getZoom(),bbox:[west,south,east,north].join(','),offset});
+  try{const d=await get('/api/workspace/map?'+params);if(token!==generation||seq!==sequence)return;total=d.total;markers.clearLayers();
+   const single={};for(const r of d.markers){
+    if(r.count>1){L.marker(point(r),{icon:L.divIcon({className:'cluster-marker',html:`<span>${fmt(r.count)}</span>`,iconSize:[44,44]})}).on('click',()=>map.setView(point(r),Math.min(18,map.getZoom()+2))).addTo(markers);}
+    else{const marker=L.circleMarker(point(r),{radius:7,color:'#245ad5',fillOpacity:.85});marker.bindPopup(`<strong>${esc(r.name)}</strong><p>${link('/facilities/'+r.registry_id,'시설 상세')}</p>`).on('click',()=>document.querySelectorAll('[data-map-id]').forEach(el=>el.classList.toggle('selected',el.dataset.mapId===r.registry_id))).addTo(markers);single[r.registry_id]=marker;}
+   }
+   const n=new URLSearchParams(p);n.set('lat',map.getCenter().lat.toFixed(5));n.set('lng',map.getCenter().lng.toFixed(5));n.set('zoom',map.getZoom());history.replaceState({},'','/map?'+n);
+   $('map-count').textContent=fmt(total)+'개';$('map-page').textContent=(Math.floor(offset/30)+1)+' 페이지';$('map-prev').disabled=!offset;$('map-next').disabled=offset+30>=total;
+   $('map-results').innerHTML=d.rows.map(r=>`<article class="event" data-map-id="${r.registry_id}"><button class="map-select" data-id="${r.registry_id}">${esc(r.name)}</button><p class="note">${esc([r.city,r.state].filter(Boolean).join(', '))}</p>${link('/facilities/'+r.registry_id+'?return='+encodeURIComponent(publicPath()+publicSearch()),'시설 상세 →')}</article>`).join('')||empty('현재 범위에 조건과 좌표가 일치하는 시설이 없습니다.');
+   document.querySelectorAll('.map-select').forEach(button=>button.onclick=()=>{const r=d.rows.find(row=>row.registry_id===button.dataset.id);if(!r)return;if(single[r.registry_id])single[r.registry_id].openPopup();else L.popup().setLatLng(point(r)).setContent(`<strong>${esc(r.name)}</strong><p>${link('/facilities/'+r.registry_id,'시설 상세')}</p>`).openOn(map);});
+   $('map-status').textContent=`현재 범위 ${fmt(total)}개 · ${d.truncated?'집계 표시 한도 도달: 확대해 주세요.':'지도를 확대하면 개별 시설이 표시됩니다.'}${tileUnavailable?' 배경 타일 일부를 불러오지 못했습니다. 저장 좌표와 목록을 이용하세요.':''}`;
+
+  }catch(e){if(token===generation&&seq===sequence)$('map-status').textContent='지도 자료 오류: '+e.message;}
+ }
+ const lat=Number(p.get('lat')),lng=Number(p.get('lng')),zoom=Number(p.get('zoom'));if(p.has('lat')&&Number.isFinite(lat)&&Number.isFinite(lng)&&lat>=-85&&lat<=85&&lng>=(alaska?-200:-180)&&lng<=180)map.setView([lat,lng],Math.max(2,Math.min(18,zoom||4)));
+ else if(p.get('state')==='AK')map.fitBounds([[50,-179],[72,-129]]);
+ map.on('moveend',()=>refresh());$('map-prev').onclick=()=>refresh(Math.max(0,currentOffset-30));$('map-next').onclick=()=>refresh(currentOffset+30);
+ $('map-filter').onsubmit=e=>{e.preventDefault();navigate('/map?'+new URLSearchParams(new FormData(e.target)));};$('map-reset').onclick=()=>map.fitBounds([[19,-179],[72,-104]]);await refresh();
+}

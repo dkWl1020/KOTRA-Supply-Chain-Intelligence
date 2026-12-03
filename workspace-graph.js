@@ -1,0 +1,7 @@
+'use strict';
+function graphDiagram(graph){
+ if(!graph.edges.length)return '';
+ const groups=[0,1,2,3].map(h=>graph.nodes.filter(n=>n.hop===h)),height=Math.max(220,...groups.map(g=>g.length*64+50));
+ const positions=Object.fromEntries(groups.flatMap((g,h)=>g.map((n,i)=>[n.id,{x:110+h*235,y:40+i*64}])));
+ return `<details open><summary>방향성 관계도 · 노드를 선택해 중심 변경</summary><div class="table-scroll"><svg class="network-chart" viewBox="0 0 950 ${height}" role="img" aria-label="원문 근거가 있는 방향성 관계도. 아래 목록에 동일한 관계와 출처가 있습니다."><defs><marker id="edge-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#697b94"/></marker></defs>${graph.edges.map(e=>{const a=positions[e.from_company_id],b=positions[e.to_company_id];return `<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="#697b94" stroke-width="2" marker-end="url(#edge-arrow)"/>`;}).join('')}${graph.nodes.map(n=>{const p=positions[n.id],params=new URLSearchParams(query());params.set('company',n.id);return `<a href="/supply-chain?${esc(params)}" aria-label="${esc(n.name)} 중심으로 탐색"><rect x="${p.x-95}" y="${p.y-20}" width="190" height="40" rx="7" fill="${n.hop?'#edf2fb':'#dbe7ff'}" stroke="#1649a8"/><text x="${p.x}" y="${p.y+5}" text-anchor="middle" font-size="14" fill="#142b4d"><title>${esc(n.name)}</title>${esc(n.name.length>18?n.name.slice(0,17)+'…':n.name)}</text></a>`;}).join('')}</svg></div></details>`;
+}
