@@ -12,7 +12,7 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
-SUPPORTED = {'.csv', '.json', '.jsonl', '.txt', '.md'}
+SUPPORTED = {'.csv', '.json', '.jsonl', '.txt', '.md', '.zip'}
 DEFAULT_LIMIT = 100 * 1024 * 1024
 
 

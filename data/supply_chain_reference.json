@@ -1,0 +1,3350 @@
+{
+  "schema_version": 1,
+  "batch_id": "sc-20261202-official-02",
+  "scope": "공식 공개자료에 보고된 기업 관계. 제품별 동일 물량의 연속 이동·현재 계약 잔량·기업 피해를 의미하지 않음.",
+  "entities": [
+    {
+      "id": "CO-MICRON",
+      "name": "마이크론",
+      "name_en": "Micron Technology",
+      "country": "US",
+      "role": "메모리 제조",
+      "industries": [
+        "IND-SEMI"
+      ],
+      "products": [
+        "HBM3E",
+        "DRAM"
+      ],
+      "official_url": "https://www.micron.com/",
+      "source_ids": [
+        "micron-hbm",
+        "sc25-micron-profile",
+        "sc25-micron-datacenter"
+      ],
+      "official_link_label": "공식 홈페이지",
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "메모리와 스토리지 반도체를 설계·개발·제조하는 기업. DRAM·NAND·NOR 제품을 공급하며, HBM 제품은 AI 가속기와 데이터센터에 사용된다.",
+        "headquarters": "Boise, Idaho, 미국",
+        "source_ids": [
+          "sc25-micron-profile",
+          "sc25-micron-datacenter"
+        ],
+        "portfolio": [
+          {
+            "name": "HBM3E",
+            "description": "AI 가속기용 고대역폭 메모리. 24GB 8단 HBM3E는 NVIDIA H200에 탑재된다.",
+            "url": "https://www.micron.com/products/memory/data-center-memory"
+          },
+          {
+            "name": "DRAM",
+            "description": "컴퓨팅에 사용하는 휘발성 메모리 제품군.",
+            "url": "https://www.micron.com/about/company/corporate-profile"
+          },
+          {
+            "name": "NAND·NOR",
+            "description": "데이터 저장용 비휘발성 메모리 제품군.",
+            "url": "https://www.micron.com/about/company/corporate-profile"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CO-NVIDIA",
+      "name": "엔비디아",
+      "name_en": "NVIDIA",
+      "country": "US",
+      "role": "GPU·가속 컴퓨팅",
+      "industries": [
+        "IND-SEMI",
+        "IND-ICT"
+      ],
+      "products": [
+        "H200 GPU",
+        "GH200"
+      ],
+      "official_url": "https://www.nvidia.com/",
+      "source_ids": [
+        "micron-hbm",
+        "hpe-h200"
+      ]
+    },
+    {
+      "id": "CO-HPE",
+      "name": "HPE",
+      "name_en": "Hewlett Packard Enterprise",
+      "country": "US",
+      "role": "AI 서버·슈퍼컴퓨터",
+      "industries": [
+        "IND-ICT"
+      ],
+      "products": [
+        "AI 서버",
+        "Cray EX"
+      ],
+      "official_url": "https://www.hpe.com/",
+      "source_ids": [
+        "hpe-h200",
+        "bristol-ai"
+      ]
+    },
+    {
+      "id": "CO-BRISTOL",
+      "name": "브리스톨대학교",
+      "name_en": "University of Bristol",
+      "country": "GB",
+      "entity_type": "research_organization",
+      "role": "AI 연구 인프라 운영",
+      "industries": [
+        "IND-ICT"
+      ],
+      "products": [
+        "Isambard-AI"
+      ],
+      "official_url": "https://www.bristol.ac.uk/",
+      "source_ids": [
+        "bristol-ai"
+      ]
+    },
+    {
+      "id": "CO-BOEING",
+      "name": "보잉",
+      "name_en": "The Boeing Company",
+      "country": "US",
+      "role": "항공기 제조",
+      "industries": [
+        "IND-AERO"
+      ],
+      "products": [
+        "787",
+        "777"
+      ],
+      "official_url": "https://www.boeing.com/",
+      "source_ids": [
+        "boeing-kal"
+      ]
+    },
+    {
+      "id": "CO-KOREANAIR",
+      "name": "대한항공",
+      "name_en": "Korean Air",
+      "country": "KR",
+      "role": "항공 운송",
+      "industries": [
+        "IND-AERO",
+        "IND-LOGISTICS"
+      ],
+      "products": [
+        "항공 운송"
+      ],
+      "official_url": "https://www.koreanair.com/",
+      "source_ids": [
+        "boeing-kal"
+      ]
+    },
+    {
+      "id": "CO-ROCHE",
+      "name": "로슈",
+      "name_en": "Roche",
+      "country": "CH",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-roche"
+      ],
+      "official_url": "https://www.roche.com/"
+    },
+    {
+      "id": "CO-GENENTECH",
+      "name": "제넨텍",
+      "name_en": "Genentech",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-genentech"
+      ],
+      "official_url": "https://www.gene.com/"
+    },
+    {
+      "id": "CO-SKHYNIX",
+      "name": "SK하이닉스",
+      "name_en": "SK hynix",
+      "country": "KR",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-skhynix"
+      ],
+      "official_url": "https://www.skhynix.com/"
+    },
+    {
+      "id": "CO-SAMSUNG",
+      "name": "삼성전자",
+      "name_en": "Samsung Electronics",
+      "country": "KR",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-samsung"
+      ],
+      "official_url": "https://www.samsung.com/us/"
+    },
+    {
+      "id": "CO-AMAZON",
+      "name": "아마존",
+      "name_en": "Amazon",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-amazon"
+      ],
+      "official_url": "https://www.aboutamazon.com/"
+    },
+    {
+      "id": "CO-UEC",
+      "name": "우마틸라 전력협동조합",
+      "name_en": "Umatilla Electric Cooperative",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-uec"
+      ],
+      "official_url": "https://www.umatillaelectric.com/"
+    },
+    {
+      "id": "CO-LH",
+      "name": "L&H 인더스트리얼",
+      "name_en": "L&H Industrial",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-lh"
+      ],
+      "official_url": "https://www.lnh.net/"
+    },
+    {
+      "id": "CO-RESONON",
+      "name": "레조논",
+      "name_en": "Resonon",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-resonon"
+      ],
+      "official_url": "https://resonon.com/"
+    },
+    {
+      "id": "CO-BRIDGER",
+      "name": "브리저 포토닉스",
+      "name_en": "Bridger Photonics",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-bridger"
+      ],
+      "official_url": "https://www.bridgerphotonics.com/"
+    },
+    {
+      "id": "CO-AIDEA",
+      "name": "알래스카 산업개발수출청",
+      "name_en": "Alaska Industrial Development and Export Authority",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-aidea"
+      ],
+      "official_url": "https://www.aidea.org/"
+    },
+    {
+      "id": "CO-LAMBWESTON",
+      "name": "램웨스턴",
+      "name_en": "Lamb Weston",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-lambweston"
+      ],
+      "official_url": "https://www.lambweston.com/"
+    },
+    {
+      "id": "CO-TRIDENT",
+      "name": "트라이던트 시푸드",
+      "name_en": "Trident Seafoods",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-trident"
+      ],
+      "official_url": "https://tridentseafoods.com/"
+    },
+    {
+      "id": "CO-SILVERBAY",
+      "name": "실버베이 시푸드",
+      "name_en": "Silver Bay Seafoods",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-silverbay"
+      ],
+      "official_url": "https://www.silverbayseafoods.com/"
+    },
+    {
+      "id": "CO-ECPHILLIPS",
+      "name": "E.C.필립스",
+      "name_en": "E.C. Phillips & Son",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-ecphillips"
+      ],
+      "official_url": "https://ecphillipsalaska.com/"
+    },
+    {
+      "id": "CO-CALPINE",
+      "name": "칼파인",
+      "name_en": "Calpine",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-calpine"
+      ],
+      "official_url": "https://www.calpine.com/"
+    },
+    {
+      "id": "CO-IDAHOPOWER",
+      "name": "아이다호 파워",
+      "name_en": "Idaho Power",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-idahopower"
+      ],
+      "official_url": "https://www.idahopower.com/"
+    },
+    {
+      "id": "CO-NWSA",
+      "name": "노스웨스트 시포트 얼라이언스",
+      "name_en": "Northwest Seaport Alliance",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-nwsa"
+      ],
+      "official_url": "https://www.nwseaportalliance.com/"
+    },
+    {
+      "id": "CO-CONOCO",
+      "name": "코노코필립스",
+      "name_en": "ConocoPhillips",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-conoco"
+      ],
+      "official_url": "https://www.conocophillips.com/"
+    },
+    {
+      "id": "CO-WEYER",
+      "name": "웨이어하우저",
+      "name_en": "Weyerhaeuser",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-weyer"
+      ],
+      "official_url": "https://www.weyerhaeuser.com/"
+    },
+    {
+      "id": "CO-SPI",
+      "name": "시에라 퍼시픽",
+      "name_en": "Sierra Pacific Industries",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-spi"
+      ],
+      "official_url": "https://www.spi-ind.com/"
+    },
+    {
+      "id": "CO-PORTOAKLAND",
+      "name": "오클랜드항",
+      "name_en": "Port of Oakland",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-portoakland"
+      ],
+      "official_url": "https://www.portofoakland.com/"
+    },
+    {
+      "id": "CO-RISK-TOTE",
+      "name": "토트 마리타임 알래스카",
+      "name_en": "TOTE Maritime Alaska",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-risk-tote"
+      ],
+      "official_url": "https://www.totemaritime.com/"
+    },
+    {
+      "id": "CO-RISK-AKRR",
+      "name": "알래스카 철도",
+      "name_en": "Alaska Railroad",
+      "country": "US",
+      "industries": [],
+      "products": [],
+      "source_ids": [
+        "site-co-risk-akrr"
+      ],
+      "official_url": "https://www.alaskarailroad.com/"
+    },
+    {
+      "id": "CO-EXXONMOBIL",
+      "name": "엑슨모빌",
+      "name_en": "ExxonMobil",
+      "country": "US",
+      "role": "에너지·자원",
+      "industries": [
+        "IND-OIL"
+      ],
+      "products": [
+        "메탄 배출 모니터링"
+      ],
+      "source_ids": [
+        "bridger-exxon",
+        "sc24-site-exxon"
+      ],
+      "official_url": "https://corporate.exxonmobil.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage",
+      "website_verification": "official_publication_review"
+    },
+    {
+      "id": "CO-UNIPER",
+      "name": "유니퍼",
+      "name_en": "Uniper",
+      "country": "DE",
+      "role": "에너지 조달",
+      "industries": [
+        "IND-OIL",
+        "IND-POWER"
+      ],
+      "products": [
+        "천연가스"
+      ],
+      "source_ids": [
+        "conoco-uniper",
+        "sc24-uniper-gas-html"
+      ],
+      "official_url": "https://www.uniper.energy/news/uniper-and-conocophillips-extend-long-term-gas-supply-partnership-in-northwest-europe",
+      "official_link_label": "공식 계약 발표",
+      "official_link_role": "official_company_page"
+    },
+    {
+      "id": "CO-INTEL",
+      "source_ids": [
+        "sc24-site-intel"
+      ],
+      "official_url": "https://www.intel.com/content/www/us/en/newsroom.html",
+      "official_link_label": "공식 뉴스룸",
+      "official_link_role": "official_company_page",
+      "website_verification": "official_publication_review",
+      "name": "인텔"
+    },
+    {
+      "id": "CO-LONZA",
+      "source_ids": [
+        "sc24-lonza-casgevy"
+      ],
+      "official_url": "https://www.lonza.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage",
+      "website_verification": "official_publication_review",
+      "name": "론자"
+    },
+    {
+      "id": "CO-SKHYNIXAMERICA",
+      "source_ids": [
+        "sc24-site-sk-us"
+      ],
+      "official_url": "https://eng.sk.com/companies/info/sk-hynix",
+      "official_link_label": "그룹·미국법인 안내",
+      "official_link_role": "group_directory",
+      "website_verification": "official_publication_review",
+      "name": "SK하이닉스 아메리카"
+    },
+    {
+      "id": "CO-KAI",
+      "source_ids": [
+        "sc24-site-kai"
+      ],
+      "official_url": "https://www.koreaaero.com/EN/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage",
+      "website_verification": "official_publication_review",
+      "name": "한국항공우주산업"
+    },
+    {
+      "id": "CO-MICROSOFT",
+      "source_ids": [
+        "sc24-ms-facts"
+      ],
+      "official_url": "https://news.microsoft.com/facts-about-microsoft/",
+      "official_link_label": "공식 회사 안내",
+      "official_link_role": "official_company_page",
+      "website_verification": "official_publication_review",
+      "name": "마이크로소프트"
+    },
+    {
+      "id": "CO-JAG",
+      "source_ids": [
+        "sc24-site-jag"
+      ],
+      "official_url": "https://jagketchikan.com/contact-us/",
+      "official_link_label": "공식 사업장 사이트",
+      "official_link_role": "official_company_page",
+      "website_verification": "official_publication_review",
+      "name": "JAG 케치칸"
+    },
+    {
+      "id": "CO-SIBANYE",
+      "source_ids": [
+        "sc24-site-sibanye"
+      ],
+      "official_url": "https://www.sibanyestillwater.com/about-us/history/",
+      "official_link_label": "공식 회사 안내",
+      "official_link_role": "official_company_page",
+      "website_verification": "official_publication_review",
+      "name": "시반예 스틸워터"
+    },
+    {
+      "id": "CO-RDO",
+      "source_ids": [
+        "sc24-site-rdo-filing"
+      ],
+      "official_url": "https://investors.lambweston.com/static-files/52b6bc0c-1e2f-4264-84c2-7a05b04df1f5",
+      "official_link_label": "공식 공동사업 공시",
+      "official_link_role": "joint_venture_filing",
+      "website_verification": "official_publication_review",
+      "name": "RDO 프로즌"
+    },
+    {
+      "id": "CO-PACIFIC",
+      "source_ids": [
+        "sc24-site-pacific"
+      ],
+      "official_url": "https://www.pacificseafood.com/about-us/",
+      "official_link_label": "공식 회사 안내",
+      "official_link_role": "official_company_page",
+      "website_verification": "official_publication_review",
+      "name": "퍼시픽 시푸드"
+    },
+    {
+      "id": "CO-HEADWATERS",
+      "source_ids": [
+        "sc24-site-headwaters-home"
+      ],
+      "official_url": "https://headwaterstechhub.com/",
+      "official_link_label": "공식 허브 사이트",
+      "official_link_role": "organization_homepage",
+      "website_verification": "official_publication_review",
+      "name": "헤드워터스 허브"
+    },
+    {
+      "id": "CO-RISK-MATSON",
+      "source_ids": [
+        "sc24-site-matson"
+      ],
+      "official_url": "https://www.matson.com/corporate/about_us/index.html",
+      "official_link_label": "공식 회사 안내",
+      "official_link_role": "official_company_page",
+      "website_verification": "official_publication_review",
+      "name": "매트슨"
+    },
+    {
+      "id": "CO-TSMC",
+      "name": "TSMC",
+      "name_en": "Taiwan Semiconductor Manufacturing Company",
+      "country": "TW",
+      "industries": [
+        "IND-SEMI"
+      ],
+      "role": "웨이퍼 제조",
+      "products": [],
+      "source_ids": [
+        "sc24-tsmc-blackwell",
+        "sc24-nvidia-suppliers",
+        "sc24-new-home-tsmc"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.tsmc.com/english/aboutTSMC",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-AMKOR",
+      "name": "앰코",
+      "name_en": "Amkor Technology",
+      "country": "US",
+      "industries": [
+        "IND-SEMI"
+      ],
+      "role": "첨단 패키징",
+      "products": [],
+      "source_ids": [
+        "sc24-nvidia-suppliers",
+        "sc24-new-home-amkor"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://amkor.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-FOXCONN",
+      "name": "폭스콘",
+      "name_en": "Hon Hai Technology Group / Foxconn",
+      "country": "TW",
+      "industries": [
+        "IND-MFG",
+        "IND-ICT"
+      ],
+      "role": "시스템 위탁생산",
+      "products": [],
+      "source_ids": [
+        "sc24-nvidia-suppliers",
+        "sc24-new-home-foxconn"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.foxconn.com/en-us?level=1",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-KINSUS",
+      "name": "킨서스",
+      "name_en": "Kinsus Interconnect Technology",
+      "country": "TW",
+      "industries": [
+        "IND-SEMI"
+      ],
+      "role": "패키지 기판",
+      "products": [],
+      "source_ids": [
+        "sc24-nvidia-suppliers",
+        "sc24-new-home-kinsus"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.kinsus.com.tw/en",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-SAMSUNGSEM",
+      "name": "삼성전기",
+      "name_en": "Samsung Electro-Mechanics",
+      "country": "KR",
+      "industries": [
+        "IND-SEMI",
+        "IND-MFG"
+      ],
+      "role": "반도체 패키지 기판",
+      "products": [],
+      "source_ids": [
+        "sc24-nvidia-suppliers",
+        "sc24-new-home-samsungsem-fixed"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.samsungsem.com/global/about-us/company/overview.do",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-SPIL",
+      "name": "SPIL",
+      "name_en": "Siliconware Precision Industries",
+      "country": "TW",
+      "industries": [
+        "IND-SEMI"
+      ],
+      "role": "반도체 패키징·테스트",
+      "products": [],
+      "source_ids": [
+        "sc24-nvidia-suppliers",
+        "sc24-new-home-spil"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://spil.com.tw/About/Overview",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-IBIDEN",
+      "name": "이비덴",
+      "name_en": "IBIDEN",
+      "country": "JP",
+      "industries": [
+        "IND-SEMI"
+      ],
+      "role": "IC 패키지 기판",
+      "products": [],
+      "source_ids": [
+        "sc24-nvidia-suppliers",
+        "sc24-new-home-ibiden"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.ibiden.com/company/profile/info/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-KYEC",
+      "name": "KYEC",
+      "name_en": "King Yuan Electronics",
+      "country": "TW",
+      "industries": [
+        "IND-SEMI"
+      ],
+      "role": "반도체 테스트",
+      "products": [],
+      "source_ids": [
+        "sc24-nvidia-suppliers",
+        "sc24-new-home-kyec"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://kyec.com.tw/en/About/company-profile",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-DELL",
+      "name": "델 테크놀로지스",
+      "name_en": "Dell Technologies",
+      "country": "US",
+      "industries": [
+        "IND-ICT",
+        "IND-MFG"
+      ],
+      "role": "AI 서버·시스템",
+      "products": [],
+      "source_ids": [
+        "sc24-dell-components",
+        "sc24-dell-alternative"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.dell.com/en-us/infohub/articles/scale-ai-training-and-fine-tuning-with-dell-powerscale-and-poweredge-servers-1",
+      "official_link_label": "공식 시스템 안내",
+      "official_link_role": "official_product_page"
+    },
+    {
+      "id": "CO-AMD",
+      "name": "AMD",
+      "name_en": "Advanced Micro Devices",
+      "country": "US",
+      "industries": [
+        "IND-SEMI"
+      ],
+      "role": "AI 가속기",
+      "products": [],
+      "source_ids": [
+        "sc24-dell-components",
+        "sc24-new-home-amd"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.amd.com/en/corporate.html",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-AWS",
+      "name": "AWS",
+      "name_en": "Amazon Web Services",
+      "country": "US",
+      "industries": [
+        "IND-ICT"
+      ],
+      "role": "클라우드 서비스 사업",
+      "products": [],
+      "source_ids": [
+        "sc24-aws-anthropic",
+        "sc24-ec2-h100",
+        "sc24-ec2-h200"
+      ],
+      "entity_type": "business_unit",
+      "identity_basis": "officially_named_AWS_service_business",
+      "legal_identity_verified": false,
+      "official_url": "https://aws.amazon.com/ec2/instance-types/p5/",
+      "official_link_label": "공식 서비스 안내",
+      "official_link_role": "official_product_page"
+    },
+    {
+      "id": "CO-ANTHROPIC",
+      "name": "앤트로픽",
+      "name_en": "Anthropic",
+      "country": "US",
+      "industries": [
+        "IND-ICT"
+      ],
+      "role": "AI 모델·서비스",
+      "products": [],
+      "source_ids": [
+        "sc24-aws-anthropic",
+        "sc24-new-home-anthropic"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.anthropic.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-VERTEX",
+      "name": "버텍스",
+      "name_en": "Vertex Pharmaceuticals",
+      "country": "US",
+      "industries": [
+        "IND-BIO"
+      ],
+      "role": "세포·유전자 치료제",
+      "products": [],
+      "source_ids": [
+        "sc24-lonza-casgevy",
+        "sc24-vertex-alternative"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://news.vrtx.com/node/33061",
+      "official_link_label": "공식 회사 발표",
+      "official_link_role": "official_company_page"
+    },
+    {
+      "id": "CO-NASA",
+      "name": "NASA",
+      "name_en": "National Aeronautics and Space Administration",
+      "country": "US",
+      "industries": [],
+      "role": "우주 연구기관",
+      "products": [],
+      "source_ids": [
+        "sc24-arcstone",
+        "sc24-new-home-nasa"
+      ],
+      "entity_type": "institution",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.nasa.gov/",
+      "official_link_label": "공식 기관 안내",
+      "official_link_role": "organization_homepage"
+    },
+    {
+      "id": "CO-JM",
+      "name": "존슨 매티",
+      "name_en": "Johnson Matthey",
+      "country": "GB",
+      "industries": [
+        "IND-MFG"
+      ],
+      "role": "PGM 소재·정련",
+      "products": [],
+      "source_ids": [
+        "sc24-pgm-supply",
+        "sc24-new-home-jm"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://matthey.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-WOODTONE",
+      "name": "우드톤",
+      "name_en": "Woodtone",
+      "country": "CA",
+      "industries": [
+        "IND-FOREST"
+      ],
+      "role": "목재 건축자재",
+      "products": [],
+      "source_ids": [
+        "sc24-woodtone-distribution",
+        "sc24-new-home-woodtone"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://woodtone.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-JAMESHARDIE",
+      "name": "제임스 하디",
+      "name_en": "James Hardie",
+      "country": "IE",
+      "industries": [
+        "IND-MFG"
+      ],
+      "role": "외장 건축자재",
+      "products": [],
+      "source_ids": [
+        "sc24-hardie-boise"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://ir.jameshardie.com/news/news-details/2026/Boise-Cascade-and-James-Hardie-Expand-U-S--Nationwide-Distribution-Partnership/default.aspx",
+      "official_link_label": "공식 유통 계약 발표",
+      "official_link_role": "official_company_page"
+    },
+    {
+      "id": "CO-BOISE",
+      "name": "보이시 캐스케이드",
+      "name_en": "Boise Cascade",
+      "country": "US",
+      "industries": [
+        "IND-FOREST",
+        "IND-LOGISTICS"
+      ],
+      "role": "목재·건축자재 유통",
+      "products": [],
+      "source_ids": [
+        "sc24-hardie-boise",
+        "sc24-new-home-boise"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.bc.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-ARCELOR",
+      "name": "아르셀로미탈",
+      "name_en": "ArcelorMittal",
+      "country": "LU",
+      "industries": [
+        "IND-MFG"
+      ],
+      "role": "풍력타워용 강재",
+      "products": [],
+      "source_ids": [
+        "sc24-vestas-steel"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://corporate.arcelormittal.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-VESTAS",
+      "name": "베스타스",
+      "name_en": "Vestas",
+      "country": "DK",
+      "industries": [
+        "IND-POWER",
+        "IND-MFG"
+      ],
+      "role": "풍력터빈 제조",
+      "products": [],
+      "source_ids": [
+        "sc24-vestas-steel",
+        "sc24-vestas-nordlicht",
+        "sc24-new-home-vestas"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.vestas.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-VATTENFALL",
+      "name": "바텐폴",
+      "name_en": "Vattenfall",
+      "country": "SE",
+      "industries": [
+        "IND-POWER"
+      ],
+      "role": "발전·전력",
+      "products": [],
+      "source_ids": [
+        "sc24-vestas-nordlicht"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://group.vattenfall.com/press-and-media/newsroom/2024/vattenfall-and-basf-partner-with-vestas-for-low-emission-steel-wind-turbines-in-germany",
+      "official_link_label": "공식 프로젝트 발표",
+      "official_link_role": "official_company_page"
+    },
+    {
+      "id": "CO-MCDONALDS",
+      "name": "맥도날드",
+      "name_en": "McDonalds",
+      "country": "US",
+      "industries": [
+        "IND-FOOD"
+      ],
+      "role": "외식·식품 수요",
+      "products": [],
+      "source_ids": [
+        "sc24-mcd-farms"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.mcdonalds.com/us/en-us/about-our-food/meet-our-suppliers/100-circle-farms.html",
+      "official_link_label": "공식 공급사 소개",
+      "official_link_role": "official_company_page"
+    },
+    {
+      "id": "CO-COSTCO",
+      "name": "코스트코",
+      "name_en": "Costco Wholesale",
+      "country": "US",
+      "industries": [
+        "IND-LOGISTICS"
+      ],
+      "role": "식품·소매 유통",
+      "products": [],
+      "source_ids": [
+        "sc24-costco-trident",
+        "sc24-costco-salmon"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://sameday.costco.com/store/costco/products/32769-trident-seafoods-alaskan-salmon-burgers-12-ct",
+      "official_link_label": "공식 판매 목록",
+      "official_link_role": "official_product_page"
+    },
+    {
+      "id": "CO-MAERSK",
+      "name": "머스크",
+      "name_en": "A.P. Moller Maersk",
+      "country": "DK",
+      "industries": [
+        "IND-LOGISTICS"
+      ],
+      "role": "복합 물류·창고",
+      "products": [],
+      "source_ids": [
+        "sc24-maersk-starbucks",
+        "sc24-new-home-maersk"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.maersk.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-STARBUCKS",
+      "name": "스타벅스",
+      "name_en": "Starbucks",
+      "country": "US",
+      "industries": [
+        "IND-FOOD"
+      ],
+      "role": "커피·외식",
+      "products": [],
+      "source_ids": [
+        "sc24-maersk-starbucks"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://about.starbucks.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-AIRBUS",
+      "name": "에어버스",
+      "name_en": "Airbus",
+      "country": "NL",
+      "industries": [
+        "IND-AERO"
+      ],
+      "role": "상용항공기 제조",
+      "products": [],
+      "source_ids": [
+        "sc24-kai-filing"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.airbus.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-GEAERO",
+      "name": "GE 에어로스페이스",
+      "name_en": "GE Aerospace",
+      "country": "US",
+      "industries": [
+        "IND-AERO"
+      ],
+      "role": "항공기 엔진",
+      "products": [],
+      "source_ids": [
+        "sc24-ge-jal",
+        "sc24-new-home-ge"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.geaerospace.com/",
+      "official_link_label": "공식 사이트",
+      "official_link_role": "company_homepage"
+    },
+    {
+      "id": "CO-JAL",
+      "name": "일본항공",
+      "name_en": "Japan Airlines",
+      "country": "JP",
+      "industries": [
+        "IND-LOGISTICS"
+      ],
+      "role": "항공 운송",
+      "products": [],
+      "source_ids": [
+        "sc24-ge-jal"
+      ],
+      "entity_type": "company",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.jal.com/en/",
+      "official_link_label": "공식 회사 안내",
+      "official_link_role": "official_company_page"
+    },
+    {
+      "id": "CO-NOAA",
+      "name": "NOAA",
+      "name_en": "National Oceanic and Atmospheric Administration",
+      "country": "US",
+      "industries": [],
+      "role": "해양·대기 연구기관",
+      "products": [],
+      "source_ids": [
+        "sc24-jag-noaa"
+      ],
+      "entity_type": "institution",
+      "identity_basis": "named_counterparty_official_publication",
+      "legal_identity_verified": false,
+      "official_url": "https://www.noaa.gov/",
+      "official_link_label": "공식 기관 사이트",
+      "official_link_role": "organization_homepage"
+    }
+  ],
+  "sources": [
+    {
+      "id": "micron-hbm",
+      "publisher": "Micron Technology",
+      "title": "HBM3E product information",
+      "url": "https://www.micron.com/products/memory/hbm/hbm3e",
+      "published_at": null,
+      "observation_scope": "제품 페이지가 H200에 탑재되는 Micron HBM3E를 설명",
+      "status": "reported",
+      "summary": "Micron은 HBM3E 제품의 NVIDIA H200 탑재를 설명한다.",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "e3aa891c72caceb0c1063ea1932fc2759724904e38450591fbef65b2a9af15f9",
+      "review_method": "official_page_live_review",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "id": "micron-release",
+      "publisher": "Micron Technology",
+      "title": "HBM3E volume production announcement",
+      "url": "https://micron.gcs-web.com/news-releases/news-release-details/micron-commences-volume-production-industry-leading-hbm3e",
+      "published_at": "2024-02-26",
+      "status": "reported",
+      "summary": "Micron은 H200에 사용할 HBM3E 양산을 발표했다.",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "c900d8b8e5988c4b54c64082897f734654717f95a4dc4c0dd30335d3f6df44cb",
+      "review_method": "official_page_live_review",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "id": "hpe-h200",
+      "publisher": "Hewlett Packard Enterprise",
+      "title": "HPE expands supercomputing and AI systems",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2024/11/hpe-expands-direct-liquid-cooled-supercomputing-solutions-introduces-two-ai-systems-for-service-providers-and-large-enterprises.html",
+      "published_at": "2024-11-13",
+      "status": "reported",
+      "summary": "HPE는 NVIDIA H200 및 Blackwell 기반 서버 제품 계획을 발표했다.",
+      "snapshot_status": "failed",
+      "raw_sha256": null,
+      "review_method": "official_page_live_review",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "id": "bristol-ai",
+      "publisher": "University of Bristol",
+      "title": "Ground-breaking moment for science as supercomputer comes online",
+      "url": "https://www.bristol.ac.uk/news/2024/may/ground-breaking-moment-for-science.html",
+      "published_at": "2024-05-13",
+      "status": "reported",
+      "summary": "브리스톨대학교는 HPE Cray와 NVIDIA GH200 기반 Isambard-AI 1단계 도입을 발표했다.",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "16bea86b40305d2a90add9a67bd63e55c222ad0cebe68f3d8192d50dada3d34b",
+      "review_method": "official_page_live_review",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "id": "boeing-kal",
+      "publisher": "Boeing",
+      "title": "Korean Air commits to up to 50 Boeing widebodies",
+      "url": "https://boeing.mediaroom.com/2024-07-22-Korean-Air-Commits-to-Up-to-50-Boeing-Widebodies-to-Strengthen-Future-Long-Haul-Fleet",
+      "published_at": "2024-07-22",
+      "status": "reported",
+      "summary": "Boeing과 대한항공이 광동체 항공기 구매 의향을 발표했다. 의향을 실제 인도 완료로 해석하지 않는다.",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "017a61bf1b521867d0e48fc35992914bb8f9663643013d464af71af58691153b",
+      "review_method": "official_page_live_review",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "id": "site-co-roche",
+      "publisher": "Roche",
+      "title": "Roche 공식 사이트",
+      "url": "https://www.roche.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "6544f2baaf101a8769069bf775d3525c247b8c318a4ffa2be0d1c6a0f22211cf",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-genentech",
+      "publisher": "Genentech",
+      "title": "Genentech 공식 사이트",
+      "url": "https://www.gene.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "8b6a47b39384d2cf416b76787d2407693014065a6e4f355f1330d2a912c17f6d",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-skhynix",
+      "publisher": "SK hynix",
+      "title": "SK hynix 공식 사이트",
+      "url": "https://www.skhynix.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "e926c7246123e1a903a912ddd8ed1d8b89d8b57a9345290616fbd13c4c9e3b94",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-samsung",
+      "publisher": "Samsung Electronics",
+      "title": "Samsung Electronics 공식 사이트",
+      "url": "https://www.samsung.com/us/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "756382a7ada28ef906e0e6cc51c179620a0ff55077bba9be8464e9458840e6fe",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-amazon",
+      "publisher": "Amazon",
+      "title": "Amazon 공식 사이트",
+      "url": "https://www.aboutamazon.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "b256712aa08c3ba96cfa839c0a43009fa043511c15cef8723fb43ada7eeb9aa9",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-uec",
+      "publisher": "Umatilla Electric Cooperative",
+      "title": "Umatilla Electric Cooperative 공식 사이트",
+      "url": "https://www.umatillaelectric.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "da26c550b8550a1419b6239244239e1bf3cfd29bfccc1daf1642d0de5767135a",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-lh",
+      "publisher": "L&H Industrial",
+      "title": "L&H Industrial 공식 사이트",
+      "url": "https://www.lnh.net/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "fd3030eb981007b2ccc72ad7ad2dee8110992efb7417c5adc9da5f0df30af1d2",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-resonon",
+      "publisher": "Resonon",
+      "title": "Resonon 공식 사이트",
+      "url": "https://resonon.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "a0e6a395cce3ea3cc68422ddba8bc6b2a222c751d14f7f62055a1560bca1a2e1",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-bridger",
+      "publisher": "Bridger Photonics",
+      "title": "Bridger Photonics 공식 사이트",
+      "url": "https://www.bridgerphotonics.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "8a30750a8bd4b0b5f87edf0b262d68eb985e9d15f4eacb7d01df8ed33a69b440",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-aidea",
+      "publisher": "Alaska Industrial Development and Export Authority",
+      "title": "Alaska Industrial Development and Export Authority 공식 사이트",
+      "url": "https://www.aidea.org/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "7a827c7d5be882c4af8b986e45da2fd3de3a82a2efd63cbcaaba174e9bd42a29",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-lambweston",
+      "publisher": "Lamb Weston",
+      "title": "Lamb Weston 공식 사이트",
+      "url": "https://www.lambweston.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "40462c8089935b1c590b580c641906a4df094d97a7d17ed1af4c7eb057e07953",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-trident",
+      "publisher": "Trident Seafoods",
+      "title": "Trident Seafoods 공식 사이트",
+      "url": "https://tridentseafoods.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "b5178cb8abf9a1f6db6d10fb78afef2b6d928eacf3e90fbf6eb29c386079666f",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-silverbay",
+      "publisher": "Silver Bay Seafoods",
+      "title": "Silver Bay Seafoods 공식 사이트",
+      "url": "https://www.silverbayseafoods.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "08a038d284db1e23b2de01ca1cf96b8953217a54a832749af005afbfe8b96b11",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-ecphillips",
+      "publisher": "E.C. Phillips & Son",
+      "title": "E.C. Phillips & Son 공식 사이트",
+      "url": "https://ecphillipsalaska.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "e7395a7bca629c590677d6710abde0c7576c136aa4b06d30c61a8bbbfbb81f2a",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-calpine",
+      "publisher": "Calpine",
+      "title": "Calpine 공식 사이트",
+      "url": "https://www.calpine.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "5b9814e0209a6dacc8a76baf47b5011b629d35a15687e6b3dd694151ab6554f0",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-idahopower",
+      "publisher": "Idaho Power",
+      "title": "Idaho Power 공식 사이트",
+      "url": "https://www.idahopower.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "a325fc523ad6fd39e9301c8440a2a3591bb5a8e101780abda4fdb81e734e252e",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-nwsa",
+      "publisher": "Northwest Seaport Alliance",
+      "title": "Northwest Seaport Alliance 공식 사이트",
+      "url": "https://www.nwseaportalliance.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "58d05b302a7afc75b38ccbb18deef9a573b74d764c740d45333c89708b287319",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-conoco",
+      "publisher": "ConocoPhillips",
+      "title": "ConocoPhillips 공식 사이트",
+      "url": "https://www.conocophillips.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "cb639865a953c36d50eaf94de47ac4d9b6677e27f630ff01a2e5d4b821fd138e",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-weyer",
+      "publisher": "Weyerhaeuser",
+      "title": "Weyerhaeuser 공식 사이트",
+      "url": "https://www.weyerhaeuser.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "dd43c4d574ee14d9f82115400095ac96abfc2d3703446ddc91eee7fdb5c785ad",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-spi",
+      "publisher": "Sierra Pacific Industries",
+      "title": "Sierra Pacific Industries 공식 사이트",
+      "url": "https://www.spi-ind.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "739dc2afa96f675fae05dd60350cfe0705e3d32a099cdcf60869cdf238de99cc",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-portoakland",
+      "publisher": "Port of Oakland",
+      "title": "Port of Oakland 공식 사이트",
+      "url": "https://www.portofoakland.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "6186377af025177bd0d03a8b3e32b8a3c3ee5f808c5d73d86ebc72e0d4402191",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-risk-tote",
+      "publisher": "TOTE Maritime Alaska",
+      "title": "TOTE Maritime Alaska 공식 사이트",
+      "url": "https://www.totemaritime.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "05eb660efcbc29178a02edf19da1ce41f7414b10a2c72d299760c00d2792c4f5",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "site-co-risk-akrr",
+      "publisher": "Alaska Railroad",
+      "title": "Alaska Railroad 공식 사이트",
+      "url": "https://www.alaskarailroad.com/",
+      "status": "reported",
+      "published_at": null,
+      "raw_sha256": "5985bb7f40d37075871e2c9298976028c03f27234b13743ffc076b1292c109b9",
+      "snapshot_status": "downloaded",
+      "review_method": "curated_brand_page_check",
+      "legal_identity_verified": false,
+      "summary": "해당 브랜드의 공식 사이트. 시설·계열사의 법인 동일성 연결과는 별도."
+    },
+    {
+      "id": "fda-traceability",
+      "publisher": "FDA",
+      "title": "FSMA Food Traceability Rule — official FAQ",
+      "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/frequently-asked-questions-fsma-food-traceability-rule",
+      "published_at": null,
+      "status": "reported",
+      "summary": "FDA는 2028년 7월 20일 이전 집행을 하지 않도록 한 의회 지시를 설명한다. 준수일 연장 제안과 구분하며 특정 기업 적용성을 확정하지 않는다.",
+      "review_method": "official_page_live_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "d99867c03844d1137eb5f9bdcbcb06a7949b65107182a6a96a3bc244d35605d1"
+    },
+    {
+      "id": "bridger-exxon",
+      "publisher": "Bridger Photonics",
+      "title": "ExxonMobil aerial methane detection case study",
+      "url": "https://www.bridgerphotonics.com/how-exxonmobil-gained-basin-wide-methane-visibility-with-aerial-lidar-technology",
+      "published_at": null,
+      "summary": "공식 사례는 ExxonMobil이 Bridger GML 기술을 사용한 항공 메탄 탐지를 도입했다고 설명한다.",
+      "status": "reported",
+      "review_method": "official_page_live_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "d3b3ebcad26aee43ec392d551246095388acac8d3ddb8cf4de1ef33b2119144c"
+    },
+    {
+      "id": "idaho-micron-power",
+      "publisher": "Micron Technology",
+      "title": "Idaho Power and Micron renewable energy agreement",
+      "url": "https://micron.gcs-web.com/news-releases/news-release-details/idaho-power-and-micron-technology-partner-advance-solar-powered",
+      "published_at": null,
+      "summary": "Micron과 Idaho Power의 전력 서비스·재생에너지 조달 협약 발표. 제안 발전소의 실제 가동이나 특정 전력량 공급 완료를 뜻하지 않는다.",
+      "status": "reported",
+      "review_method": "official_page_live_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "80932d0f354dd94f41e67caa5d7f0fa5da59e3e77430e6d0854915354ea70325"
+    },
+    {
+      "id": "conoco-uniper",
+      "publisher": "Uniper",
+      "title": "Long-term gas supply partnership with ConocoPhillips",
+      "url": "https://www.uniper.energy/news/download/f0bebd09-4cd7-4c1f-b6ae-8e29bb0b5588/20240918-uniper-pr-uniperandconocophillipsextendlong-termgassupplypartnership-en.pdf",
+      "published_at": "2024-09-18",
+      "summary": "ConocoPhillips가 Uniper에 북서유럽 천연가스를 공급하는 장기 협약을 발표했다. 알래스카산 가스·특정 운송 경로로 해석하지 않는다.",
+      "status": "unverified",
+      "review_method": "official_search_result_only",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "http_error",
+      "http_status": 403,
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-uniper-gas-html",
+      "publisher": "Uniper",
+      "title": "Uniper·ConocoPhillips 천연가스 공급계약",
+      "url": "https://www.uniper.energy/news/uniper-and-conocophillips-extend-long-term-gas-supply-partnership-in-northwest-europe",
+      "published_at": "2024-09-19",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "코노코필립스가 Uniper에 북서유럽 천연가스를 공급하는 10년 연장 협약.",
+      "reviewed_on": "2026-12-02",
+      "locator": "19 September 2024 / agreement paragraph",
+      "snapshot_status": "http_error",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-lonza-casgevy",
+      "publisher": "Lonza",
+      "title": "Lonza·Vertex CASGEVY 상업생산 계약",
+      "url": "https://www.lonza.com/news/2024-09-24-14-00",
+      "published_at": "2024-09-24",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "http_error",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-lonza-vertex-2023",
+      "publisher": "Lonza",
+      "title": "Vertex 세포치료제 제조시설 협력",
+      "url": "https://www.lonza.com/media-advisories/2023-08-30-21-43",
+      "published_at": "2023-08-30",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "Vertex의 시험 단계 T1D 세포치료제 생산시설을 공동 구축하는 협력. 완제품 상업 공급 완료와 구분.",
+      "reviewed_on": "2026-12-02",
+      "locator": "30 August 2023 / manufacturing collaboration",
+      "snapshot_status": "host_blocked",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-vertex-filing",
+      "publisher": "Vertex Pharmaceuticals",
+      "title": "Vertex 2025 Form10-K",
+      "url": "https://investors.vrtx.com/static-files/ee741e5e-ad45-499b-9e61-e239f34ec3b7",
+      "published_at": "2026-02-13",
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-pgm-supply",
+      "publisher": "Johnson Matthey",
+      "title": "Sibanye·Johnson Matthey PGM 공급·정련 협약",
+      "url": "https://matthey.com/news/2021/sibanye-stillwater",
+      "published_at": "2021-03-19",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Sibanye-Stillwater와 Johnson Matthey가 기존 PGM 공급·정련 계약을 연장했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "19 March 2021 / partnership focus item3",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "fe04cba5ae155c9e6ffeaeb0b0e38c9d3d7475206cf8506f19c1eabba8441c32"
+    },
+    {
+      "id": "sc24-woodtone-distribution",
+      "publisher": "Weyerhaeuser",
+      "title": "Woodtone 제품 유통 확대",
+      "url": "https://www.weyerhaeuser.com/blog/weyerhaeuser-distribution-extends-woodtone-trim-posts-wall-ceiling-and-siding-products-to-its-texas-facilities/",
+      "published_at": "2018-05-22",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Woodtone 건축용 목재 제품을 Weyerhaeuser가 유통하는 관계.",
+      "reviewed_on": "2026-12-02",
+      "locator": "22 May 2018 / Dallas and Houston distribution",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "920134f6f3ccd1a0a57d49794306bdfac694a4dd24aa6041ca2b6934f0360d9c"
+    },
+    {
+      "id": "sc24-wood-linecard",
+      "publisher": "Weyerhaeuser",
+      "title": "Albany 유통 제품표 2026년4월",
+      "url": "https://www.weyerhaeuser.com/application/files/1017/7730/8062/WEY_Linecard_Albany.pdf",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-hardie-boise",
+      "publisher": "James Hardie",
+      "title": "Boise Cascade 유통 계약 확대",
+      "url": "https://ir.jameshardie.com/news/news-details/2026/Boise-Cascade-and-James-Hardie-Expand-U-S--Nationwide-Distribution-Partnership/default.aspx",
+      "published_at": "2026-08-03",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Boise Cascade가 James Hardie 제품군의 전국 유통 파트너로 확대됐다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "3 August 2026 / agreement effective31 July2026",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "1bdff7babdcafd0e6acb3b20d5cfdaf411266f20fb4cc20f2b73a8345e17791d"
+    },
+    {
+      "id": "sc24-lh-aws",
+      "publisher": "L&H Industrial",
+      "title": "L&H OpsIQ AWS 이용 사례",
+      "url": "https://www.lnh.net/wp-content/uploads/2026/01/LH_AWS_CaseStudy_MonitoringControls_OpsIQ.pdf",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-arcstone",
+      "publisher": "Resonon",
+      "title": "ARCSTONE 우주용 초분광 장비 납품",
+      "url": "https://resonon.com/blog-arcstone-instrument",
+      "published_at": "2024-02-22",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Resonon이 NASA Langley에 ARCSTONE 초분광 장비를 인도했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "22 February 2024 / instrument delivered January2024",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "2bd504b6cb5a7b220528f25de611427bc4686a0778ab12f858f784da4d2bd542"
+    },
+    {
+      "id": "sc24-vestas-steel",
+      "publisher": "Vestas",
+      "title": "풍력타워용 저배출 강재 공급",
+      "url": "https://www.vestas.com/en/media/company-news/2024/vestas-introduces-low-emission-steel-offering-for-wind--c3909530",
+      "published_at": "2024-01-16",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "ArcelorMittal이 풍력타워용 저배출 강재를 공급하는 Vestas 협력.",
+      "reviewed_on": "2026-12-02",
+      "locator": "16 January2024 / steel slabs and heavy plates",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "dedaa43e3eca11770289ef78c64bbaf41945b7a5f6e85726f3b8af1eed2d77d2"
+    },
+    {
+      "id": "sc24-vestas-nordlicht",
+      "publisher": "Vattenfall",
+      "title": "Nordlicht 풍력터빈 공급·서비스 계약",
+      "url": "https://group.vattenfall.com/press-and-media/newsroom/2024/vattenfall-and-basf-partner-with-vestas-for-low-emission-steel-wind-turbines-in-germany",
+      "published_at": "2024-06-24",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Vattenfall·BASF가 Nordlicht용 Vestas 터빈 공급·서비스 계약을 체결했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "24 June2024 / supply and service contracts",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "f3e220ae017b71b8baaa10ae2a0084199163174b05af7659331c38dd4ddbef32"
+    },
+    {
+      "id": "sc24-aws-anthropic",
+      "publisher": "Amazon",
+      "title": "AWS·Anthropic 훈련·클라우드 계약",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-invests-additional-4-billion-anthropic-ai",
+      "published_at": "2024-11-22",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Anthropic이 AWS를 주요 클라우드·훈련 파트너로 선정해 Trainium을 이용한다. Amazon의 지분투자와 구분.",
+      "reviewed_on": "2026-12-02",
+      "locator": "22 November2024 / primary cloud and training partner",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "0946fc98cdc00ee2b1eae51af673921bafcd61eb013ce44143648c5e63c7a66c"
+    },
+    {
+      "id": "sc24-intel-ms",
+      "publisher": "Intel",
+      "title": "Microsoft Intel18A 설계 계획",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/foundry-news-roadmaps-updates.html",
+      "published_at": "2024-02-21",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "Microsoft가 Intel18A 공정으로 생산할 칩 설계를 선정했다는 발표. 실제 양산 납품 확인과 구분.",
+      "reviewed_on": "2026-12-02",
+      "locator": "21 February2024 / design win",
+      "snapshot_status": "failed",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-nvidia-suppliers",
+      "publisher": "NVIDIA",
+      "title": "NVIDIA 공급망 생산능력 협약",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
+      "published_at": "2026-11-17",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "패키지기판·첨단 패키징·웨이퍼·위탁생산에 대한 공급 협력과 향후 증설 발표.",
+      "reviewed_on": "2026-12-02",
+      "locator": "17 November2026 / supplier-specific paragraphs",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "d553f2e92ace5487a162d0b4cafaed9b16b86b804f39f870c70bfd4e44751d08"
+    },
+    {
+      "id": "sc24-tsmc-blackwell",
+      "publisher": "NVIDIA",
+      "title": "TSMC Arizona Blackwell 양산",
+      "url": "https://blogs.nvidia.com/blog/tsmc-blackwell-manufacturing/",
+      "published_at": "2025-10-17",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "TSMC Arizona에서 NVIDIA Blackwell 웨이퍼 양산을 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "17 October2025 / volume production",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "95a83c7a8b5a991c36914a32367bdfcb40f8c821da7d0fd82abce5fcab4879a7"
+    },
+    {
+      "id": "sc24-ec2-h100",
+      "publisher": "AWS",
+      "title": "EC2 P5 H100 일반 제공",
+      "url": "https://aws.amazon.com/blogs/aws/new-amazon-ec2-p5-instances-powered-by-nvidia-h100-tensor-core-gpus-for-accelerating-generative-ai-and-hpc-applications/",
+      "published_at": "2023-07-26",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "NVIDIA H100을 탑재한 AWS EC2 P5의 일반 제공을 발표했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "26 July2023 / introducing EC2 P5",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "8f03f7de530b8b6a7006b05e8e4d315a59937d9cf918414906b52d219c7c6e33"
+    },
+    {
+      "id": "sc24-dell-components",
+      "publisher": "Dell Technologies",
+      "title": "PowerEdge XE 시리즈 구성 명세",
+      "url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-xe-ai-spec-sheet.pdf",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "XE9680의 NVIDIA H100/H200, AMD MI300X, Intel Gaudi3 선택 구성을 명시한다. 한 시스템에 모두 동시 탑재한다는 뜻은 아니다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "PowerEdge XE series spec sheet / page7 / GPU options",
+      "snapshot_status": "http_error",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-maersk-starbucks",
+      "publisher": "Maersk",
+      "title": "Starbucks Rotterdam CrossDock 고객 사례",
+      "url": "https://www.maersk.com/zh-tw/news/articles/2024/05/14/maersk-speeds-up-supply-chains-in-europe-with-new-cross-dock-facility",
+      "published_at": "2024-05-14",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Maersk Rotterdam CrossDock의 첫 고객이 Starbucks임을 발표했다. 미국 항만 경유로 추정하지 않는다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "14 May2024 / first customer",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "7352e311ba67917b78220e16af016cf5af91b6ddb5107fb7ca4611d7f97616fa"
+    },
+    {
+      "id": "sc24-mcd-lamb",
+      "publisher": "McDonalds",
+      "title": "McDonalds 2023–2024 PurposeImpact 공급사",
+      "url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/McDonalds_PurposeImpact_ProgressReport_2023_2024.pdf",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-costco-trident",
+      "publisher": "Costco",
+      "title": "Trident 수산 제품 개발·공급 사례",
+      "url": "https://gdx-assets.costco.com/adobe/assets/urn%3Aaaid%3Aaem%3A39cbd727-df03-4f33-b82e-54e985edf455/original/as/costco-sustainability-commitment-2018",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "Costco와 Trident가 연어 필렛·연어버거·통조림 등의 상품을 함께 개발한 과거 공급·유통 사례.",
+      "reviewed_on": "2026-12-02",
+      "locator": "2018 Sustainability Commitment / seafood",
+      "snapshot_status": "failed",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-costco-salmon",
+      "publisher": "Costco",
+      "title": "Trident Seafoods 알래스카 연어버거 판매",
+      "url": "https://sameday.costco.com/store/costco/products/32769-trident-seafoods-alaskan-salmon-burgers-12-ct",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Costco 판매 목록의 Trident Seafoods 알래스카 연어버거. 직접 조달계약이나 현지 재고 확인이 아니다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "product title / Trident Seafoods Alaskan Salmon Burgers",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "0d6d775e537190a2aa5e6760f25a366c550d9e7a188aecba4ef9db62afa75ce1"
+    },
+    {
+      "id": "sc24-ge-jal",
+      "publisher": "GE Aerospace",
+      "title": "Japan Airlines GEnx 엔진 주문",
+      "url": "https://www.geaerospace.com/news/press-releases/japan-airlines-signs-deal-genx-power-new-787s",
+      "published_at": "2024-07-22",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Japan Airlines가 신규787용 GEnx-1B 엔진을 GE Aerospace에 주문했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "22 July2024 / airline engine order",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "258b11997e977f4d52f7109718ffbeac30386ee8ea3f294b25df30cace443015"
+    },
+    {
+      "id": "sc24-kai-filing",
+      "publisher": "Korea Exchange / KAI",
+      "title": "KAI 공식 공시·기체구조물 제작 납품",
+      "url": "https://kind.krx.co.kr/external/2026/01/15/000624/20260115001572/10002.htm",
+      "published_at": "2026-01-15",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "KAI 공식 공시가 Boeing·Airbus 기체부품 제작·납품 사업을 명시한다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "사업의 내용 / 주요 고객 Boeing·Airbus",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "8e74a453a038444dbfe9eba3746c359b5c7d612071dc27151c0aa065ddc080e4"
+    },
+    {
+      "id": "sc24-hpe-recovery",
+      "publisher": "HPE",
+      "title": "HPE H200 시스템 발표",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2024/11/hpe-expands-direct-liquid-cooled-supercomputing-solutions-introduces-two-ai-systems-for-service-providers-and-large-enterprises.html",
+      "published_at": "2024-11-13",
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-site-intel",
+      "publisher": "Intel",
+      "title": "Intel 공식 뉴스룸",
+      "url": "https://www.intel.com/content/www/us/en/newsroom.html",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "failed",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-site-kai",
+      "publisher": "KAI",
+      "title": "KAI 공식 홈페이지",
+      "url": "https://www.koreaaero.com/EN/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "2e201ee3f70ee8ab88be72440ea21a74edae5c1005084d80e227d9d52a3a289e"
+    },
+    {
+      "id": "sc24-site-ms",
+      "publisher": "Microsoft",
+      "title": "Microsoft 회사 안내",
+      "url": "https://www.microsoft.com/en-us/sitemap/",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-site-jag",
+      "publisher": "JAG Marine Group",
+      "title": "JAG Ketchikan 공식 연락처",
+      "url": "https://jagketchikan.com/contact-us/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "860a48caf444f6b88be1503967297364e2fa615d940f592fd7b5eea07f7516f5"
+    },
+    {
+      "id": "sc24-site-jag-group",
+      "publisher": "JAG Marine Group",
+      "title": "JAG Marine Group 공식 홈페이지",
+      "url": "https://jagmarinegroup.com/",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-site-sibanye",
+      "publisher": "Sibanye-Stillwater",
+      "title": "Sibanye-Stillwater 공식 연혁",
+      "url": "https://www.sibanyestillwater.com/about-us/history/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "blocked_content",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-site-pacific",
+      "publisher": "Pacific Seafood",
+      "title": "Pacific Seafood 회사 안내",
+      "url": "https://www.pacificseafood.com/about-us/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "failed",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-site-headwaters",
+      "publisher": "EDA",
+      "title": "Headwaters 공식 조직 링크",
+      "url": "https://www.eda.gov/funding/programs/regional-technology-and-innovation-hubs/2023/Headwaters-Hub",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-site-headwaters-home",
+      "publisher": "Headwaters Tech Hub",
+      "title": "Headwaters TechHub 공식 홈페이지",
+      "url": "https://headwaterstechhub.com/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "a9887c20465854b316e9e1921150d930d9520953e96113c102f263a2a70207a4"
+    },
+    {
+      "id": "sc24-site-sk-us",
+      "publisher": "SK",
+      "title": "SK hynix 미국 법인·본사 안내",
+      "url": "https://eng.sk.com/companies/info/sk-hynix",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "aaf5d0aea1fc0dce076f24aac861623cd9f792e4ff4e4f95e1d518fe9dd2d0c8"
+    },
+    {
+      "id": "sc24-site-sk-network",
+      "publisher": "SK hynix",
+      "title": "SK hynix 공식 글로벌 네트워크",
+      "url": "https://product.skhynix.com/support/contact/global.go",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-site-rdo-filing",
+      "publisher": "Lamb Weston",
+      "title": "RDO 공동사업 공식 공시",
+      "url": "https://investors.lambweston.com/static-files/52b6bc0c-1e2f-4264-84c2-7a05b04df1f5",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "http_error",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-site-matson",
+      "publisher": "Matson",
+      "title": "Matson 회사 안내",
+      "url": "https://www.matson.com/corporate/about_us/index.html",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "http_error",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-site-exxon",
+      "publisher": "ExxonMobil",
+      "title": "ExxonMobil 회사 안내",
+      "url": "https://corporate.exxonmobil.com/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "http_error",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-vertex-alternative",
+      "publisher": "Vertex Pharmaceuticals",
+      "title": "Vertex 공식 CASGEVY 생산 파트너 발표",
+      "url": "https://news.vrtx.com/node/33061",
+      "published_at": "2024-12-08",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "Vertex가 CASGEVY 제조 파트너 Lonza와 세 번째 생산시설 승인을 발표했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "8 December 2024 / Progress in bringing CASGEVY to patients",
+      "snapshot_status": "http_error",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-mcd-farms",
+      "publisher": "McDonalds",
+      "title": "100 Circle Farms·Lamb Weston 감자 가공 공급",
+      "url": "https://www.mcdonalds.com/us/en-us/about-our-food/meet-our-suppliers/100-circle-farms.html",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "summary": "McDonalds 공식 공급사 소개에서 Lamb Weston이 감자를 프렌치프라이로 가공한다고 설명한다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "100 Circle Farms Story / trusted processor",
+      "snapshot_status": "http_error",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-ms-facts",
+      "publisher": "Microsoft",
+      "title": "Microsoft 공식 회사 정보",
+      "url": "https://news.microsoft.com/facts-about-microsoft/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "공식 기업·기관 자료에서 브랜드 또는 명시된 사업 주체와 웹 주소를 대조했다. 법인 동일성·시설 소유·공급 계약 검증과는 별개다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "81aeabb05e84a8ee693267d945b1175733d45154fd879e96806375c4d86551dc"
+    },
+    {
+      "id": "sc24-jag-noaa",
+      "publisher": "AIDEA",
+      "title": "JAG Ketchikan NOAA 선박 현대화 계약",
+      "url": "https://www.aidea.org/LinkClick.aspx?fileticket=gp80-VJUd68%3D&portalid=0",
+      "published_at": "2026-06-29",
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "NOAA가 JAG Ketchikan에 Henry B. Bigelow 선박 현대화 계약을 부여했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "29 June2026 / p1 contract award and dates",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "43de883859695ebb388d50a8afa2ca7127f9df534aa0c2340d82c9079d2f6a90"
+    },
+    {
+      "id": "sc24-dell-alternative",
+      "publisher": "Dell Technologies",
+      "title": "Dell XE9680 NVIDIA H100 시스템",
+      "url": "https://www.dell.com/en-us/infohub/articles/scale-ai-training-and-fine-tuning-with-dell-powerscale-and-poweredge-servers-1",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Dell이 NVIDIA H100 8개를 탑재한 PowerEdge XE9680 출하를 설명한다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "PowerEdge XE9680 / NVIDIA H100",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "7bdfd6e6089748024b8bf372cd4bd8e7ff22d54200caf57a33aaf9150edd3001"
+    },
+    {
+      "id": "sc24-ec2-h200",
+      "publisher": "AWS",
+      "title": "EC2 P5 H100·H200 플랫폼",
+      "url": "https://aws.amazon.com/ec2/instance-types/p5/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "AWS P5e/P5en이 NVIDIA H200 GPU를 탑재한다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "Features / NVIDIA H100 and H200",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "18cd70b5619d2ccd219c373b7d13d22957351ed6ee2974daeb50589837da1c95"
+    },
+    {
+      "id": "sc24-pgm-partner-2026",
+      "publisher": "Johnson Matthey",
+      "title": "FuturePGMs 공동 연구 프로그램",
+      "url": "https://matthey.com/media/2026/future-pgms-partnership",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "Johnson Matthey·Sibanye-Stillwater·Valterra가 PGM 기술 연구 프로그램을 발표했다. 개별 제품 구매계약과 구분.",
+      "reviewed_on": "2026-12-02",
+      "locator": "Future PGMs programme",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "43909f69c6b15e58ce2dd6c9f252564aa53f7796694ee88be8389ee79e31922c"
+    },
+    {
+      "id": "sc24-new-home-anthropic",
+      "publisher": "Anthropic",
+      "title": "Anthropic 공식 홈페이지",
+      "url": "https://www.anthropic.com/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "aa572989b973ca684a4c8c218b3a66cff7fa5c59bcfb1eddd665aae7cea607b1"
+    },
+    {
+      "id": "sc24-new-home-tsmc",
+      "publisher": "TSMC",
+      "title": "TSMC 회사 소개",
+      "url": "https://www.tsmc.com/english/aboutTSMC",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "dd96c2b251109720f0c34b3c76496ee0bd63038c17153dc5f8db0566f3ef1b8e"
+    },
+    {
+      "id": "sc24-new-home-amkor",
+      "publisher": "Amkor",
+      "title": "Amkor 공식 홈페이지",
+      "url": "https://amkor.com/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "139431f6f4a0a0675e1e5c147fb9f3b112f517d5ae6bceaa9e020bb5d6315634"
+    },
+    {
+      "id": "sc24-new-home-samsungsem",
+      "publisher": "Samsung Electro-Mechanics",
+      "title": "삼성전기 공식 홈페이지",
+      "url": "https://samsungsem.com/global/",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-new-home-woodtone",
+      "publisher": "Woodtone",
+      "title": "Woodtone 공식 홈페이지",
+      "url": "https://woodtone.com/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "dcc15f25157a97664d210408d53924b003aa01cfa3f34793cae114e6e6f23227"
+    },
+    {
+      "id": "sc24-new-home-jm",
+      "publisher": "Johnson Matthey",
+      "title": "Johnson Matthey 공식 홈페이지",
+      "url": "https://matthey.com/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "f0acbc3fdc178cf24016e59e60583a9ac3e8cac2851bc7ebdd751d54f3afece8"
+    },
+    {
+      "id": "sc24-new-home-vertex",
+      "publisher": "Vertex Pharmaceuticals",
+      "title": "Vertex 회사 소개",
+      "url": "https://www.vrtx.com/",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-new-home-noaa",
+      "publisher": "NOAA",
+      "title": "NOAA 공식 홈페이지",
+      "url": "https://www.noaa.gov/",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-new-home-nasa",
+      "publisher": "NASA",
+      "title": "NASA 공식 홈페이지",
+      "url": "https://www.nasa.gov/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "0509472acf52ad192502b2f97c929c10767593e41c953c1a7e1e888d75ac9f66"
+    },
+    {
+      "id": "sc24-new-home-vestas",
+      "publisher": "Vestas",
+      "title": "Vestas 공식 홈페이지",
+      "url": "https://www.vestas.com/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "92401cb0ce12665b496a8dd0a91d0d815b92c07330c87980a0e8035e866bb236"
+    },
+    {
+      "id": "sc24-new-home-boise",
+      "publisher": "Boise Cascade",
+      "title": "Boise Cascade 공식 홈페이지",
+      "url": "https://www.bc.com/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "79495ac287a29f6fc65e9209f924534a7b51d513558962646ab8f75cffba8159"
+    },
+    {
+      "id": "sc24-new-home-arcelor",
+      "publisher": "ArcelorMittal",
+      "title": "ArcelorMittal 공식 홈페이지",
+      "url": "https://corporate.arcelormittal.com/",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-new-home-maersk",
+      "publisher": "Maersk",
+      "title": "Maersk 공식 홈페이지",
+      "url": "https://www.maersk.com/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "e11fcef3f30aa6b79a5b957f84ebaa7afc46ebd7f00c3d11adc1593344a6a8d6"
+    },
+    {
+      "id": "sc24-new-home-starbucks",
+      "publisher": "Starbucks",
+      "title": "Starbucks 공식 회사 안내",
+      "url": "https://about.starbucks.com/",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-new-home-ge",
+      "publisher": "GE Aerospace",
+      "title": "GE Aerospace 공식 홈페이지",
+      "url": "https://www.geaerospace.com/",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "5d967b0da674d457e67c13138ffa7980a4c891544fc298dfb3a0d42ab6aa2fd5"
+    },
+    {
+      "id": "sc24-new-home-jal",
+      "publisher": "Japan Airlines",
+      "title": "Japan Airlines 공식 회사 안내",
+      "url": "https://www.jal.com/en/",
+      "published_at": null,
+      "status": "unverified",
+      "review_method": "pending_official_page_review",
+      "summary": ""
+    },
+    {
+      "id": "sc24-new-home-amd",
+      "publisher": "AMD",
+      "title": "AMD 회사 안내",
+      "url": "https://www.amd.com/en/corporate.html",
+      "published_at": null,
+      "status": "reported",
+      "review_method": "official_page_and_snapshot_review",
+      "summary": "해당 기업·기관의 공식 웹사이트 회사·제품 정보를 확인했다.",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "71382b51d56bd65530ffdc7431db7130076c0b409158ef2a884789d413a36a5b"
+    },
+    {
+      "id": "sc24-new-home-foxconn",
+      "publisher": "Foxconn",
+      "title": "Foxconn 공식 회사 안내",
+      "url": "https://www.foxconn.com/en-us?level=1",
+      "published_at": null,
+      "status": "reported",
+      "summary": "공식 회사 소개에서 브랜드와 사업을 확인했다.",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "web_review_only",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-new-home-kinsus",
+      "publisher": "Kinsus",
+      "title": "Kinsus 공식 회사 안내",
+      "url": "https://www.kinsus.com.tw/en",
+      "published_at": null,
+      "status": "reported",
+      "summary": "공식 회사 소개에서 브랜드와 사업을 확인했다.",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "web_review_only",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-new-home-spil",
+      "publisher": "SPIL",
+      "title": "SPIL 공식 회사 안내",
+      "url": "https://spil.com.tw/About/Overview",
+      "published_at": null,
+      "status": "reported",
+      "summary": "공식 회사 소개에서 브랜드와 사업을 확인했다.",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "web_review_only",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-new-home-ibiden",
+      "publisher": "IBIDEN",
+      "title": "IBIDEN 공식 회사 안내",
+      "url": "https://www.ibiden.com/company/profile/info/",
+      "published_at": null,
+      "status": "reported",
+      "summary": "공식 회사 소개에서 브랜드와 사업을 확인했다.",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "web_review_only",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-new-home-kyec",
+      "publisher": "KYEC",
+      "title": "KYEC 공식 회사 안내",
+      "url": "https://kyec.com.tw/en/About/company-profile",
+      "published_at": null,
+      "status": "reported",
+      "summary": "공식 회사 소개에서 브랜드와 사업을 확인했다.",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "web_review_only",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc24-new-home-samsungsem-fixed",
+      "publisher": "Samsung Electro-Mechanics",
+      "title": "Samsung Electro-Mechanics 공식 회사 안내",
+      "url": "https://www.samsungsem.com/global/about-us/company/overview.do",
+      "published_at": null,
+      "status": "reported",
+      "summary": "공식 회사 소개에서 브랜드와 사업을 확인했다.",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "main official publication",
+      "snapshot_status": "web_review_only",
+      "raw_sha256": null
+    },
+    {
+      "id": "sc25-micron-profile",
+      "title": "Micron 기업 소개",
+      "url": "https://www.micron.com/about/company/corporate-profile",
+      "publisher": "Micron Technology",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "published_at": null,
+      "locator": "Corporate profile / memory and storage portfolio",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "fdfb79c53769c1b44f1bf5feb64c08ad5c93ade8f1c6e4b421db71b7313bd5a5"
+    },
+    {
+      "id": "sc25-micron-datacenter",
+      "title": "Micron 데이터센터 메모리",
+      "url": "https://www.micron.com/products/memory/data-center-memory",
+      "publisher": "Micron Technology",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "published_at": null,
+      "locator": "HBM3E memory for AI workloads",
+      "snapshot_status": "downloaded",
+      "raw_sha256": "91ad502ec3dd1a4f1cb4cba513c174b426d22cb077e93574ea56ba646524d0bb"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "SC-MICRON-NVIDIA-HBM",
+      "from": "CO-MICRON",
+      "to": "CO-NVIDIA",
+      "type": "component_integration",
+      "product": "HBM3E · H200",
+      "product_id": "PRD-DRAM",
+      "valid_from": "2024-02-26",
+      "valid_to": null,
+      "status": "reported",
+      "source_ids": [
+        "micron-hbm",
+        "micron-release"
+      ],
+      "summary": "H200용 HBM3E 제품 탑재 발표"
+    },
+    {
+      "id": "SC-NVIDIA-HPE-H200",
+      "from": "CO-NVIDIA",
+      "to": "CO-HPE",
+      "type": "component_integration",
+      "product": "H200 · AI 서버",
+      "product_id": "PRD-GPU",
+      "valid_from": "2024-11-13",
+      "valid_to": null,
+      "status": "reported",
+      "source_ids": [
+        "hpe-h200"
+      ],
+      "summary": "HPE 서버의 NVIDIA 가속기 탑재 계획",
+      "realization": "announced",
+      "scope_note": "2024년 발표한 HPE H200 서버 계획. 이후 실제 제공 여부는 제품별 원문에서 확인."
+    },
+    {
+      "id": "SC-HPE-BRISTOL",
+      "from": "CO-HPE",
+      "to": "CO-BRISTOL",
+      "type": "system_delivery",
+      "product": "Cray EX · Isambard-AI",
+      "product_id": null,
+      "valid_from": "2024-05-13",
+      "valid_to": null,
+      "status": "reported",
+      "source_ids": [
+        "bristol-ai"
+      ],
+      "summary": "HPE 기반 Isambard-AI 1단계 시스템 도입"
+    },
+    {
+      "id": "SC-BOEING-KAL-INTENT",
+      "from": "CO-BOEING",
+      "to": "CO-KOREANAIR",
+      "type": "purchase_intent",
+      "product": "777-9 · 787-10",
+      "product_id": "PRD-AIRCRAFT",
+      "valid_from": "2024-07-22",
+      "valid_to": null,
+      "status": "reported",
+      "source_ids": [
+        "boeing-kal"
+      ],
+      "summary": "광동체 항공기 구매 의향 발표"
+    },
+    {
+      "id": "SC-BRIDGER-EXXON",
+      "from": "CO-BRIDGER",
+      "to": "CO-EXXONMOBIL",
+      "type": "service_supply",
+      "product": "GML 항공 메탄 탐지",
+      "product_id": "PRD-LIDAR",
+      "valid_from": null,
+      "source_ids": [
+        "bridger-exxon"
+      ],
+      "status": "reported",
+      "valid_to": null
+    },
+    {
+      "id": "SC-IDAHO-MICRON-POWER",
+      "from": "CO-IDAHOPOWER",
+      "to": "CO-MICRON",
+      "type": "supply_agreement",
+      "product": "전력 서비스·재생에너지 조달 협약",
+      "product_id": "PRD-POWER",
+      "valid_from": null,
+      "source_ids": [
+        "idaho-micron-power"
+      ],
+      "status": "reported",
+      "valid_to": null
+    },
+    {
+      "id": "SC-CONOCO-UNIPER",
+      "from": "CO-CONOCO",
+      "to": "CO-UNIPER",
+      "type": "supply_agreement",
+      "product": "북서유럽 천연가스 장기 공급 협약",
+      "product_id": "PRD-GAS",
+      "valid_from": "2024-09-18",
+      "source_ids": [
+        "conoco-uniper"
+      ],
+      "status": "unverified",
+      "valid_to": null
+    },
+    {
+      "id": "SC24-TSMC-BLACKWELL",
+      "from": "CO-TSMC",
+      "to": "CO-NVIDIA",
+      "type": "manufacturing_supply",
+      "product_id": "PRD-GPU",
+      "product": "Blackwell 웨이퍼 양산",
+      "status": "reported",
+      "valid_from": "2025-10-17",
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-tsmc-blackwell"
+      ],
+      "date_basis": "publication",
+      "scope_note": "TSMC Arizona에서 공개된 양산 관계. 다른 제품·공장의 동일 물량과 구분."
+    },
+    {
+      "id": "SC24-AMKOR-NVIDIA",
+      "from": "CO-AMKOR",
+      "to": "CO-NVIDIA",
+      "type": "supply_agreement",
+      "product_id": "PRD-GPU",
+      "product": "첨단 패키징 증설",
+      "status": "reported",
+      "valid_from": "2026-11-17",
+      "valid_to": null,
+      "realization": "planned",
+      "source_ids": [
+        "sc24-nvidia-suppliers"
+      ],
+      "date_basis": "publication",
+      "scope_note": "2026년 발표한 다년 협약. 향후 미국·한국 증설분을 현재 가동분으로 보지 않음."
+    },
+    {
+      "id": "SC24-FOXCONN-NVIDIA",
+      "from": "CO-FOXCONN",
+      "to": "CO-NVIDIA",
+      "type": "supply_agreement",
+      "product_id": "PRD-GPU",
+      "product": "GPU·네트워크 시스템 위탁생산",
+      "status": "reported",
+      "valid_from": "2026-11-17",
+      "valid_to": null,
+      "realization": "agreement",
+      "source_ids": [
+        "sc24-nvidia-suppliers"
+      ],
+      "date_basis": "publication",
+      "scope_note": "글로벌 생산 협력. 특정 지역 납품 물량은 미기재."
+    },
+    {
+      "id": "SC24-KINSUS-NVIDIA",
+      "from": "CO-KINSUS",
+      "to": "CO-NVIDIA",
+      "type": "supply_agreement",
+      "product_id": "PRD-GPU",
+      "product": "ABF 패키지 기판",
+      "status": "reported",
+      "valid_from": "2026-11-17",
+      "valid_to": null,
+      "realization": "planned",
+      "source_ids": [
+        "sc24-nvidia-suppliers"
+      ],
+      "date_basis": "publication",
+      "scope_note": "추가 생산은2027년 하반기 이후 계획. 현재 확보 능력과 구분."
+    },
+    {
+      "id": "SC24-SAMSUNGSEM-NVIDIA",
+      "from": "CO-SAMSUNGSEM",
+      "to": "CO-NVIDIA",
+      "type": "supply_agreement",
+      "product_id": "PRD-GPU",
+      "product": "반도체 패키지 기판",
+      "status": "reported",
+      "valid_from": "2026-11-17",
+      "valid_to": null,
+      "realization": "agreement",
+      "source_ids": [
+        "sc24-nvidia-suppliers"
+      ],
+      "date_basis": "publication",
+      "scope_note": "기존 공급협약의 생산능력·운영 개선. 삼성전자와 별개 기업."
+    },
+    {
+      "id": "SC24-SPIL-NVIDIA",
+      "from": "CO-SPIL",
+      "to": "CO-NVIDIA",
+      "type": "supply_agreement",
+      "product_id": "PRD-GPU",
+      "product": "첨단 패키징·조립·테스트",
+      "status": "reported",
+      "valid_from": "2026-11-17",
+      "valid_to": null,
+      "realization": "planned",
+      "source_ids": [
+        "sc24-nvidia-suppliers"
+      ],
+      "date_basis": "publication",
+      "scope_note": "전용 추가 생산능력은2029년 중반까지 확장 계획."
+    },
+    {
+      "id": "SC24-IBIDEN-NVIDIA",
+      "from": "CO-IBIDEN",
+      "to": "CO-NVIDIA",
+      "type": "supply_agreement",
+      "product_id": "PRD-GPU",
+      "product": "고성능 IC 패키지 기판",
+      "status": "reported",
+      "valid_from": "2026-11-17",
+      "valid_to": null,
+      "realization": "planned",
+      "source_ids": [
+        "sc24-nvidia-suppliers"
+      ],
+      "date_basis": "publication",
+      "scope_note": "발표된 공급망 생산능력 확장 협력."
+    },
+    {
+      "id": "SC24-KYEC-NVIDIA",
+      "from": "CO-KYEC",
+      "to": "CO-NVIDIA",
+      "type": "supply_agreement",
+      "product_id": "PRD-GPU",
+      "product": "반도체 테스트 서비스",
+      "status": "reported",
+      "valid_from": "2026-11-17",
+      "valid_to": null,
+      "realization": "planned",
+      "source_ids": [
+        "sc24-nvidia-suppliers"
+      ],
+      "date_basis": "publication",
+      "scope_note": "공개된 테스트 능력 확장 협력. 공장 개별 계약량은 미기재."
+    },
+    {
+      "id": "SC24-NVIDIA-DELL",
+      "from": "CO-NVIDIA",
+      "to": "CO-DELL",
+      "type": "component_integration",
+      "product_id": "PRD-GPU",
+      "product": "H100·H200 / PowerEdge XE9680",
+      "status": "reported",
+      "valid_from": null,
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-dell-components",
+        "sc24-dell-alternative"
+      ],
+      "date_basis": "not_stated",
+      "scope_note": "서버의 선택 GPU 구성. 거래 수량·동시 탑재·직접 계약 경로는 추정하지 않음."
+    },
+    {
+      "id": "SC24-AMD-DELL",
+      "from": "CO-AMD",
+      "to": "CO-DELL",
+      "type": "component_integration",
+      "product_id": "PRD-GPU",
+      "product": "MI300X / PowerEdge XE9680",
+      "status": "reported",
+      "valid_from": null,
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-dell-components"
+      ],
+      "date_basis": "not_stated",
+      "scope_note": "서버의 대체 선택 가속기 구성. NVIDIA 구성과 동시 탑재 의미 아님."
+    },
+    {
+      "id": "SC24-INTEL-DELL",
+      "from": "CO-INTEL",
+      "to": "CO-DELL",
+      "type": "component_integration",
+      "product_id": "PRD-GPU",
+      "product": "Gaudi3 / PowerEdge XE9680",
+      "status": "reported",
+      "valid_from": null,
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-dell-components"
+      ],
+      "date_basis": "not_stated",
+      "scope_note": "서버의 선택 가속기 구성. 별도 제품 세대·호환성 확인은 해당 명세서로 연결."
+    },
+    {
+      "id": "SC24-NVIDIA-AWS-H100",
+      "from": "CO-NVIDIA",
+      "to": "CO-AWS",
+      "type": "component_integration",
+      "product_id": "PRD-GPU",
+      "product": "H100 / EC2 P5",
+      "status": "reported",
+      "valid_from": "2023-07-26",
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-ec2-h100"
+      ],
+      "date_basis": "publication",
+      "scope_note": "AWS 서비스의 GPU 탑재·제공 사실. 개별 GPU 조달 계약·물량은 미기재."
+    },
+    {
+      "id": "SC24-NVIDIA-AWS-H200",
+      "from": "CO-NVIDIA",
+      "to": "CO-AWS",
+      "type": "component_integration",
+      "product_id": "PRD-GPU",
+      "product": "H200 / EC2 P5e·P5en",
+      "status": "reported",
+      "valid_from": null,
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-ec2-h200"
+      ],
+      "date_basis": "not_stated",
+      "scope_note": "별도 인스턴스 제품. H100 제품과 같은 물량·출시일로 합치지 않음."
+    },
+    {
+      "id": "SC24-AWS-ANTHROPIC",
+      "from": "CO-AWS",
+      "to": "CO-ANTHROPIC",
+      "type": "service_supply",
+      "product_id": "PRD-CLOUD",
+      "product": "Trainium·클라우드 훈련 서비스",
+      "status": "reported",
+      "valid_from": "2024-11-22",
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-aws-anthropic"
+      ],
+      "date_basis": "publication",
+      "scope_note": "AWS 서비스 이용 협력이며 Amazon의 지분투자와 별도."
+    },
+    {
+      "id": "SC24-AMAZON-AWS",
+      "from": "CO-AMAZON",
+      "to": "CO-AWS",
+      "type": "business_unit",
+      "product_id": "PRD-CLOUD",
+      "product": "AWS 서비스 사업",
+      "status": "reported",
+      "valid_from": "2024-11-22",
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-aws-anthropic"
+      ],
+      "date_basis": "publication",
+      "scope_note": "공개 발표의 사업부 관계. 법인 동일성·직접 납품 관계가 아님."
+    },
+    {
+      "id": "SC24-INTEL-MS",
+      "from": "CO-INTEL",
+      "to": "CO-MICROSOFT",
+      "type": "development_agreement",
+      "product_id": "PRD-CPU",
+      "product": "Intel18A 고객 칩 설계",
+      "status": "reported",
+      "valid_from": "2024-02-21",
+      "valid_to": null,
+      "realization": "announced",
+      "source_ids": [
+        "sc24-intel-ms"
+      ],
+      "date_basis": "publication",
+      "scope_note": "고객 설계 선정 발표. 실제 칩 양산·인도 완료로 승격하지 않음."
+    },
+    {
+      "id": "SC24-LONZA-VERTEX",
+      "from": "CO-LONZA",
+      "to": "CO-VERTEX",
+      "type": "manufacturing_supply",
+      "product_id": "PRD-BIO",
+      "product": "CASGEVY 위탁생산",
+      "status": "reported",
+      "valid_from": "2024-09-24",
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-lonza-casgevy",
+        "sc24-vertex-alternative"
+      ],
+      "date_basis": "publication",
+      "scope_note": "Geleen 제조·Portsmouth 확장 계획을 구분. 사업 협력이며 개별 환자 적용성 정보 아님."
+    },
+    {
+      "id": "SC24-LONZA-VERTEX-T1D",
+      "from": "CO-LONZA",
+      "to": "CO-VERTEX",
+      "type": "development_agreement",
+      "product_id": "PRD-BIO",
+      "product": "시험 단계 T1D 세포치료제 제조시설",
+      "status": "reported",
+      "valid_from": "2023-08-30",
+      "valid_to": null,
+      "realization": "planned",
+      "source_ids": [
+        "sc24-lonza-vertex-2023",
+        "sc24-vertex-filing"
+      ],
+      "date_basis": "publication",
+      "scope_note": "공동 투자·제조시설 협력. 상업 공급·품목 승인 완료가 아님."
+    },
+    {
+      "id": "SC24-RESONON-NASA",
+      "from": "CO-RESONON",
+      "to": "CO-NASA",
+      "type": "system_delivery",
+      "product_id": "PRD-HYPER",
+      "product": "ARCSTONE 초분광 장비",
+      "status": "reported",
+      "valid_from": "2024-02-22",
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-arcstone"
+      ],
+      "date_basis": "publication",
+      "scope_note": "NASA Langley로2024년1월 인도한 장비. 현재 위성 운용 상태는 별도 사실."
+    },
+    {
+      "id": "SC24-SIBANYE-JM",
+      "from": "CO-SIBANYE",
+      "to": "CO-JM",
+      "type": "supply_agreement",
+      "product_id": "PRD-PGM",
+      "product": "백금족 금속·정련 협약",
+      "status": "reported",
+      "valid_from": "2021-03-19",
+      "valid_to": null,
+      "realization": "agreement",
+      "source_ids": [
+        "sc24-pgm-supply"
+      ],
+      "date_basis": "publication",
+      "scope_note": "공개된 기존 공급·정련 협약 연장. 모든 광산의 제품이 동일 고객에게 간다는 뜻은 아님."
+    },
+    {
+      "id": "SC24-WOODTONE-WEYER",
+      "from": "CO-WOODTONE",
+      "to": "CO-WEYER",
+      "type": "distribution",
+      "product_id": "PRD-WOOD",
+      "product": "목재 트림·기둥·사이딩 유통",
+      "status": "reported",
+      "valid_from": "2018-05-22",
+      "valid_to": null,
+      "realization": "historical",
+      "source_ids": [
+        "sc24-woodtone-distribution"
+      ],
+      "date_basis": "publication",
+      "scope_note": "2018년 공개된 유통 확대 사례. 현재 계약 잔량·독점권은 미확인."
+    },
+    {
+      "id": "SC24-HARDIE-BOISE",
+      "from": "CO-JAMESHARDIE",
+      "to": "CO-BOISE",
+      "type": "distribution",
+      "product_id": "PRD-WOOD",
+      "product": "외장 건축자재 유통",
+      "status": "reported",
+      "valid_from": "2026-08-03",
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-hardie-boise"
+      ],
+      "date_basis": "publication",
+      "scope_note": "제품군에는 섬유시멘트·트림·데크가 포함됨. 전부 목재라는 뜻은 아님."
+    },
+    {
+      "id": "SC24-ARCELOR-VESTAS",
+      "from": "CO-ARCELOR",
+      "to": "CO-VESTAS",
+      "type": "supply",
+      "product_id": "PRD-WIND",
+      "product": "풍력타워용 저배출 강재",
+      "status": "reported",
+      "valid_from": "2024-01-16",
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-vestas-steel"
+      ],
+      "date_basis": "publication",
+      "scope_note": "공개된 강재·타워 생산 연결. 모든 터빈에 적용한다고 확대하지 않음."
+    },
+    {
+      "id": "SC24-VESTAS-VATTENFALL",
+      "from": "CO-VESTAS",
+      "to": "CO-VATTENFALL",
+      "type": "supply_agreement",
+      "product_id": "PRD-WIND",
+      "product": "Nordlicht 풍력터빈·서비스",
+      "status": "reported",
+      "valid_from": "2024-06-24",
+      "valid_to": null,
+      "realization": "agreement",
+      "source_ids": [
+        "sc24-vestas-nordlicht"
+      ],
+      "date_basis": "publication",
+      "scope_note": "Vattenfall·BASF 공동 계약 발표.2028년 발전 계획과 현재 발전량을 구분."
+    },
+    {
+      "id": "SC24-CONOCO-UNIPER",
+      "from": "CO-CONOCO",
+      "to": "CO-UNIPER",
+      "type": "supply_agreement",
+      "product_id": "PRD-GAS",
+      "product": "북서유럽 천연가스 공급",
+      "status": "reported",
+      "valid_from": "2024-09-19",
+      "valid_to": null,
+      "realization": "agreement",
+      "source_ids": [
+        "sc24-uniper-gas-html"
+      ],
+      "date_basis": "publication",
+      "scope_note": "10년 공급협약. 알래스카 특정 광구·항만 경유 물량으로 추정하지 않음."
+    },
+    {
+      "id": "SC24-LAMB-MCD",
+      "from": "CO-LAMBWESTON",
+      "to": "CO-MCDONALDS",
+      "type": "supply",
+      "product_id": "PRD-POTATO",
+      "product": "프렌치프라이용 감자 가공",
+      "status": "reported",
+      "valid_from": null,
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-mcd-farms"
+      ],
+      "date_basis": "not_stated",
+      "scope_note": "McDonalds 공식 공급사 소개. 국가별 전체 조달량·모든 매장 납품을 뜻하지 않음."
+    },
+    {
+      "id": "SC24-TRIDENT-COSTCO",
+      "from": "CO-TRIDENT",
+      "to": "CO-COSTCO",
+      "type": "distribution",
+      "product_id": "PRD-SEAFOOD",
+      "product": "알래스카 연어 가공제품 유통",
+      "status": "reported",
+      "valid_from": null,
+      "valid_to": null,
+      "realization": "historical",
+      "source_ids": [
+        "sc24-costco-trident"
+      ],
+      "date_basis": "not_stated",
+      "scope_note": "2018년 공식 보고서의 공동 제품개발·공급 사례. 현재 재고·직접 계약 존속은 추정하지 않음.",
+      "record_period": "2018"
+    },
+    {
+      "id": "SC24-MAERSK-STARBUCKS",
+      "from": "CO-MAERSK",
+      "to": "CO-STARBUCKS",
+      "type": "service_supply",
+      "product_id": "PRD-CONTAINER",
+      "product": "Rotterdam CrossDock 물류 서비스",
+      "status": "reported",
+      "valid_from": "2024-05-14",
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-maersk-starbucks"
+      ],
+      "date_basis": "publication",
+      "scope_note": "네덜란드 창고의 고객 관계. 미국 서북부 항만 경유를 추정하지 않음."
+    },
+    {
+      "id": "SC24-KAI-AIRBUS",
+      "from": "CO-KAI",
+      "to": "CO-AIRBUS",
+      "type": "supply",
+      "product_id": "PRD-AERO",
+      "product": "상용항공기 기체 구조물",
+      "status": "reported",
+      "valid_from": "2026-01-15",
+      "valid_to": null,
+      "realization": "reported",
+      "source_ids": [
+        "sc24-kai-filing"
+      ],
+      "date_basis": "publication",
+      "scope_note": "KAI 공시의 기체부품 제작·납품 사업. 모든 Airbus 기종을 뜻하지 않음."
+    },
+    {
+      "id": "SC24-GE-JAL",
+      "from": "CO-GEAERO",
+      "to": "CO-JAL",
+      "type": "supply_agreement",
+      "product_id": "PRD-ENGINE",
+      "product": "GEnx-1B / 신규787 엔진 주문",
+      "status": "reported",
+      "valid_from": "2024-07-22",
+      "valid_to": null,
+      "realization": "agreement",
+      "source_ids": [
+        "sc24-ge-jal"
+      ],
+      "date_basis": "publication",
+      "scope_note": "항공사의 엔진 주문. Boeing 기체 주문·엔진 인도 완료와 구분."
+    },
+    {
+      "id": "SC24-JAG-NOAA",
+      "from": "CO-JAG",
+      "to": "CO-NOAA",
+      "type": "service_supply",
+      "product_id": "PRD-SHIP",
+      "product": "Henry B. Bigelow 선박 현대화",
+      "status": "reported",
+      "valid_from": "2026-06-29",
+      "valid_to": "2029-04-14",
+      "realization": "reported",
+      "source_ids": [
+        "sc24-jag-noaa"
+      ],
+      "date_basis": "publication",
+      "scope_note": "JAG Ketchikan의 계약이며 별도 JAG Alaska 계약과 합산하지 않음.",
+      "contract_start": "2026-06-10",
+      "contract_end": "2029-04-14"
+    }
+  ],
+  "products": [
+    {
+      "product_id": "PRD-WAFER",
+      "product_name": "도핑 반도체 웨이퍼",
+      "product_group": "semiconductor_material",
+      "description": "전자용 도핑 원소·화합물 관련 조사 품목. HS381800 통계는 이 품목보다 넓을 수 있음."
+    },
+    {
+      "product_id": "PRD-GAS",
+      "product_name": "천연가스",
+      "product_group": "oil_gas",
+      "description": "공식 장기 공급 협약에서 확인한 천연가스."
+    },
+    {
+      "product_id": "PRD-SALMON",
+      "product_name": "신선·냉장 대서양연어·다뉴브연어",
+      "product_group": "seafood",
+      "description": "Census HS030214 통계 품목. 알래스카산 연어 전체와 구분."
+    },
+    {
+      "product_id": "PRD-WIND",
+      "product_name": "풍력터빈·타워용 강재",
+      "industry_id": "IND-POWER"
+    },
+    {
+      "product_id": "PRD-ENGINE",
+      "product_name": "항공기 엔진",
+      "industry_id": "IND-AERO"
+    }
+  ],
+  "calendar": [
+    {
+      "id": "FDA-TRACEABILITY-ENFORCEMENT",
+      "title": "FDA 식품추적 규칙 집행 유예 기준일",
+      "kind": "집행 유예",
+      "date": "2028-07-20",
+      "status": "announced_enforcement_floor",
+      "source_ids": [
+        "fda-traceability"
+      ],
+      "applicability": "규칙 대상 식품·면제·기업 적용 범위는 FDA 원문을 따른다."
+    }
+  ],
+  "project_industry_tags": {
+    "CO-MICRON": [
+      "IND-SEMI"
+    ],
+    "CO-INTEL": [
+      "IND-SEMI"
+    ],
+    "CO-LONZA": [
+      "IND-BIO"
+    ],
+    "CO-ROCHE": [
+      "IND-BIO"
+    ],
+    "CO-GENENTECH": [
+      "IND-BIO"
+    ],
+    "CO-NVIDIA": [
+      "IND-SEMI",
+      "IND-ICT"
+    ],
+    "CO-SKHYNIX": [
+      "IND-SEMI"
+    ],
+    "CO-SKHYNIXAMERICA": [
+      "IND-SEMI"
+    ],
+    "CO-SAMSUNG": [
+      "IND-SEMI",
+      "IND-ICT"
+    ],
+    "CO-KAI": [
+      "IND-AERO"
+    ],
+    "CO-BOEING": [
+      "IND-AERO"
+    ],
+    "CO-KOREANAIR": [
+      "IND-LOGISTICS"
+    ],
+    "CO-MICROSOFT": [
+      "IND-ICT"
+    ],
+    "CO-AMAZON": [
+      "IND-ICT",
+      "IND-LOGISTICS"
+    ],
+    "CO-UEC": [
+      "IND-POWER"
+    ],
+    "CO-LH": [
+      "IND-MFG"
+    ],
+    "CO-RESONON": [
+      "IND-PHOTO"
+    ],
+    "CO-BRIDGER": [
+      "IND-PHOTO"
+    ],
+    "CO-JAG": [
+      "IND-MFG",
+      "IND-LOGISTICS"
+    ],
+    "CO-CONOCO": [
+      "IND-OIL"
+    ],
+    "CO-SIBANYE": [
+      "IND-MINING"
+    ],
+    "CO-WEYER": [
+      "IND-FOREST"
+    ],
+    "CO-LAMBWESTON": [
+      "IND-FOOD"
+    ],
+    "CO-RDO": [
+      "IND-FOOD"
+    ],
+    "CO-PACIFIC": [
+      "IND-FISH"
+    ],
+    "CO-TRIDENT": [
+      "IND-FISH"
+    ],
+    "CO-SILVERBAY": [
+      "IND-FISH"
+    ],
+    "CO-ECPHILLIPS": [
+      "IND-FISH"
+    ],
+    "CO-CALPINE": [
+      "IND-POWER"
+    ],
+    "CO-IDAHOPOWER": [
+      "IND-POWER"
+    ],
+    "CO-SPI": [
+      "IND-FOREST"
+    ],
+    "CO-NWSA": [
+      "IND-LOGISTICS"
+    ],
+    "CO-PORTOAKLAND": [
+      "IND-LOGISTICS"
+    ],
+    "CO-HEADWATERS": [
+      "IND-PHOTO"
+    ],
+    "CO-RISK-TOTE": [
+      "IND-LOGISTICS"
+    ],
+    "CO-RISK-MATSON": [
+      "IND-LOGISTICS"
+    ],
+    "CO-RISK-AKRR": [
+      "IND-LOGISTICS"
+    ],
+    "CO-HPE": [
+      "IND-ICT"
+    ],
+    "CO-BRISTOL": [
+      "IND-ICT"
+    ]
+  },
+  "project_industry_tags_basis": "프로젝트 조사용 사업 분류. 기존 curated 기업·시설 기능 및 공식 사이트의 사업/제품 정보에 기반. NAICS 공식 대응표·시설의 실제 생산 입증·거래 관계가 아님. 항공 운송업은 항공기 제조와 분리."
+}
