@@ -51,3 +51,14 @@ python -m scripts.build_public_site --output dist --base-path /KOTRA-Supply-Chai
 작업 시작 전305파일의 bytes/hash가 `runtime/company26_20261202/before/`와 baseline.json에 있다. `patches/phase_26.patch`는 이 작업의 차이만 담는다. 이전 dirty 문서 전체를 과거 Git 버전으로 되돌리지 않는다. 운영 DB 파일 교체/보통 파일 복사는 수행하지 않았다. 새 참조 batch·이번 UI/API hunks와 새 공개 파일만 범위별 복구할 수 있다. 공개 배포는 이전 `gh-pages` artifact tree를 새 정상 commit으로 되돌려 복구하며 force push를 쓰지 않는다.
 
 실제 공개 URL·최종 소스/배포 commit과 HTTPS 검수 결과는 배포 완료 후 이 문서 끝에 추가한다.
+
+## 실제 배포 완료 기록
+
+- 공개 URL: https://dkwl1020.github.io/KOTRA-Supply-Chain-Intelligence/
+- 소스 구현 commit: `53b5f360f9a4b20472275dd02a1897ccb5c83e76` (`codex/supply-chain-workspace`), 원격 ref 대조 일치.
+- Pages artifact: `82859eabcde02a92f56527476a5d5268def203d3` (`gh-pages` root). GitHub build `built`, 오류 null, public true. 처음 설정 POST는 이미 활성화됨409를 반환했고 GET으로 실제 `gh-pages` 설정·완료 빌드를 확인했다.
+- 인증 없는 HTTPS200. `publication.json`과 공개 데이터 SHA256 `0cb4f5b951e499920758473068b87c7dfdae6b64a6c2840cda7e2439bb9c2455` 일치. 공개 파일32개 모두 원격 Git blob과 byte/hash 대조 통과.
+- 실제 공개 주소에서 기업 상세75개를 모두 열고 제목·공식 링크·탭4개를 검수: 실패0. 공개 네트워크23노드→HPE→기업 상세→HPE 중심15노드 재탐색, 리서치 초기0개 확인. 해당 live tab console errors0. 로컬 기업 상세 API75개도 모두 정상. 직접 홈페이지까지 모든 외부 사이트의 로그인/지역/접근 제한이 없다는 주장은 하지 않는다.
+- 최종 **실제 staged source** 격리 검증: validate exit0, 342 tests OK(42.763s), Python AST/JS구문 및 whitespace 통과. 중간 로컬 시험 성공과 실제 공개 화면 검증을 구분한다.
+- 운영 DB/env/개인 조사 자료 미게시, main/develop 미변경. 공식회사·제품·관계·사업장 자료는 원문 범위만 제공한다. 28개 기관/기업은 정확한 시설을 추가하지 않았으며 시설 탭에서 해당 기업 공식 근거를 제공한다. 자료 부족을 가짜 시설로 채우지 않는다.
+- Phase26 패치는 로컬 `patches/phase_26.patch`; 정/역 적용·내용 일치 로그는 `runtime/company26_20261202/patch_checks.json`. 기존 Phase25와 시작 전 dirty 파일 유지. 임시 검수 서버8030만 종료하며 사용자 로컬8020 서버는 유지한다.
