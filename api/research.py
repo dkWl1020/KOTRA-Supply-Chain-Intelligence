@@ -84,7 +84,7 @@ def snapshot_item(facility_db, core_db, kind, entity_id):
             graph=network(core_db,identifier,int(hops),direction,as_of=dates[0]if dates else None,relation=relation)
             options=dates[1:]
             names={n['id']:n['name']for n in graph['nodes']}
-            item=dict(graph,relationships=graph['edges'],facilities=[f for f in data['facilities']if f.get('owner_company_id')in names or f.get('operator_company_id')in names])
+            item=dict(graph,relationships=graph['edges'],facilities=[f for f in data['facilities']if f.get('owner_company_id')in names or f.get('operator_company_id')in names or f.get('related_company_id')in names])
             title=names[identifier]+' 공급망 '+str(hops)+'단계';edges=item['relationships']
         elif kind=='sc_company':
             item=company(core_db,entity_id);title=item['name'];edges=item['relationships']

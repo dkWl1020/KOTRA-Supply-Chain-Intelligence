@@ -68,13 +68,29 @@ def catalog(core_db,root=ROOT):
         ev=[dict(sources[s],provenance='official_page_review') for s in r['source_ids'] if s in sources]
         if r['from'] in entities and r['to'] in entities and ev and r['status'] in ('reported','verified'):
             edges.append(dict(r,evidence=ev))
+    # Official directory association does not establish ownership or operator status.
+    for row in ref.get('facilities',[]):
+        evidence_rows=[dict(sources[s],provenance='official_directory_review') for s in row.get('source_ids',[]) if s in sources]
+        if row.get('related_company_id') not in entities or not evidence_rows or row.get('status') not in ('reported','verified'):continue
+        item=dict(row,evidence=evidence_rows,coordinates=None)
+        existing=next((f for f in facilities if f['facility_id']==item['facility_id']),None)
+        if existing:
+            # Add address and directory evidence without overwriting the core entity relationship.
+            if item.get('address'):existing['address']=item['address']
+            existing['evidence']+=evidence_rows
+            existing['related_company_id']=item['related_company_id']
+        else:facilities.append(item)
     names={r['product_id']:r['product_name'] for r in products}
     for product in products:product['related_hs6']=RELATED_HS.get(product['product_id'])
     for edge in edges:
         edge['type_name']=TYPE_NAMES.get(edge['type'],edge['type']);edge['product']=edge.get('product') or names.get(edge.get('product_id'),'')
         for key in ('from','to'):
             if edge.get('product_id') and edge['product_id'] not in entities[edge[key]]['products']:entities[edge[key]]['products'].append(edge['product_id'])
-    for entity in entities.values():entity['product_labels']=list(dict.fromkeys(names.get(p,p)for p in entity['products']))
+    entity_names={key:value['name'] for key,value in entities.items()}
+    for entity in entities.values():
+        entity['product_labels']=list(dict.fromkeys(names.get(p,p)for p in entity['products']))
+        related=[e for e in edges if entity['id'] in (e['from'],e['to'])]
+        entity['profile']=company_profile(entity,related,entity_names)
     with (Path(root)/'data/industries.csv').open(encoding='utf-8-sig',newline='') as f:industries=list(csv.DictReader(f))
     return {'entities':list(entities.values()),'relationships':edges,'facilities':facilities,'products':products,'industries':industries,'reference_batch':ref.get('batch_id'),'source_snapshot_sha256':hashlib.sha256(json.dumps(ref,sort_keys=True).encode()).hexdigest()}
 
@@ -99,7 +115,29 @@ def network(core_db,company,hops=2,direction='both',as_of=None,relation='supply'
 def company(core_db,identifier,root=ROOT):
     d=catalog(core_db,root);item=next((n for n in d['entities'] if n['id']==identifier),None)
     if not item:raise ValueError('Unknown company')
-    return dict(item,facilities=[f for f in d['facilities'] if identifier in (f.get('owner_company_id'),f.get('operator_company_id'))],relationships=[e for e in d['relationships'] if identifier in (e['from'],e['to'])])
+    return dict(item,facilities=[f for f in d['facilities'] if identifier in (f.get('owner_company_id'),f.get('operator_company_id'),f.get('related_company_id'))],relationships=[e for e in d['relationships'] if identifier in (e['from'],e['to'])])
+
+
+def company_profile(entity,edges,names):
+    """Preserve reviewed company facts; derive missing cards only from attributed edges."""
+    if entity.get('profile'):
+        return dict(entity['profile'],basis=entity['profile'].get('basis','official_company_review'))
+    supply=[e for e in edges if e['type'] in SUPPLY_TYPES]
+    outputs=[e for e in supply if e['from']==entity['id']]
+    inputs=[e for e in supply if e['to']==entity['id']]
+    portfolio=[];seen=set()
+    for edge in outputs or inputs:
+        product=edge.get('product')or edge.get('type_name')
+        if not product or product in seen:continue
+        seen.add(product);outgoing=edge['from']==entity['id'];counterparty=names[edge['to']if outgoing else edge['from']]
+        portfolio.append({'name':product,'description':counterparty+'와의 '+edge.get('type_name',edge['type'])+' 기록.',
+                          'role':'output'if outgoing else'input','url':edge['evidence'][0]['url'],
+                          'relationship_id':edge['id'],'realization':edge.get('realization')})
+        if len(portfolio)==3:break
+    overview=entity.get('role','')
+    if portfolio:overview=(overview+' · 'if overview else'')+'공식 자료에 '+', '.join(p['name']for p in portfolio)+' 관련 관계가 기록되어 있다.'
+    if not overview:overview=entity['name']+'의 공식 사업·기관 자료와 관련 원문을 연결했다.'
+    return {'overview':overview,'portfolio':portfolio,'source_ids':entity.get('source_ids',[]),'basis':'attributed_relationship_summary'}
 
 
 def ecosystem(core_db,industry='',relation='supply',as_of=None,root=ROOT):

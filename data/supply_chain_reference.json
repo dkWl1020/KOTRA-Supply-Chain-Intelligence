@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "batch_id": "sc-20261202-official-02",
+  "batch_id": "sc-20261202-official-03",
   "scope": "공식 공개자료에 보고된 기업 관계. 제품별 동일 물량의 연속 이동·현재 계약 잔량·기업 피해를 의미하지 않음.",
   "entities": [
     {
@@ -67,8 +67,35 @@
       "official_url": "https://www.nvidia.com/",
       "source_ids": [
         "micron-hbm",
-        "hpe-h200"
-      ]
+        "hpe-h200",
+        "sc26-tech-nv-contact",
+        "sc24-tsmc-blackwell"
+      ],
+      "profile": {
+        "overview": "GPU와 가속 컴퓨팅 플랫폼 기업. 공개 자료에는 메모리·패키징·기판 공급 협업과 서버·클라우드 시스템 탑재가 각각 구분되어 있다.",
+        "portfolio": [
+          {
+            "name": "H200",
+            "description": "Micron HBM3E를 탑재하는 AI 가속기.",
+            "url": "https://www.micron.com/products/memory/hbm/hbm3e"
+          },
+          {
+            "name": "Blackwell",
+            "description": "TSMC의 미국 애리조나 생산이 발표된 컴퓨팅 플랫폼.",
+            "url": "https://blogs.nvidia.com/blog/tsmc-blackwell-manufacturing/"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-nv-contact",
+          "micron-hbm",
+          "sc24-tsmc-blackwell"
+        ],
+        "headquarters": "Santa Clara, California, 미국",
+        "headquarters_source_ids": [
+          "sc26-tech-nv-contact"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-HPE",
@@ -86,8 +113,40 @@
       "official_url": "https://www.hpe.com/",
       "source_ids": [
         "hpe-h200",
-        "bristol-ai"
-      ]
+        "bristol-ai",
+        "sc26-tech-hpe-contact",
+        "sc26-tech-hpe-products"
+      ],
+      "profile": {
+        "overview": "기업용 서버·스토리지·네트워킹과 하이브리드 클라우드, HPC·AI 시스템을 제공한다. HP Inc.의 PC·프린터 사업과 구분한다.",
+        "portfolio": [
+          {
+            "name": "Compute·Storage",
+            "description": "기업용 컴퓨팅·스토리지 시스템.",
+            "url": "https://www.hpe.com/int/en/about/enterprise-technology-us.html"
+          },
+          {
+            "name": "Cray EX",
+            "description": "브리스톨대학교 Isambard-AI에 도입된 슈퍼컴퓨팅 시스템.",
+            "url": "https://www.bristol.ac.uk/news/2024/may/ground-breaking-moment-for-science.html"
+          },
+          {
+            "name": "Hybrid Cloud·Networking",
+            "description": "하이브리드 클라우드와 네트워킹 서비스.",
+            "url": "https://www.hpe.com/int/en/about/enterprise-technology-us.html"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-hpe-contact",
+          "sc26-tech-hpe-products",
+          "bristol-ai"
+        ],
+        "headquarters": "Spring, Texas, 미국",
+        "headquarters_source_ids": [
+          "sc26-tech-hpe-contact"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-BRISTOL",
@@ -122,8 +181,42 @@
       ],
       "official_url": "https://www.boeing.com/",
       "source_ids": [
-        "boeing-kal"
-      ]
+        "boeing-kal",
+        "sc26-i-profile-04"
+      ],
+      "profile": {
+        "portfolio": [
+          {
+            "name": "상업용 항공기",
+            "url": "https://www.boeing.com/company",
+            "source_ids": [
+              "sc26-i-profile-04"
+            ],
+            "description": ""
+          },
+          {
+            "name": "방산·우주 시스템",
+            "url": "https://www.boeing.com/company",
+            "source_ids": [
+              "sc26-i-profile-04"
+            ],
+            "description": ""
+          },
+          {
+            "name": "항공 서비스",
+            "url": "https://www.boeing.com/company",
+            "source_ids": [
+              "sc26-i-profile-04"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "상업용 항공기, 방산·우주 시스템과 항공 서비스를 제공한다.",
+        "source_ids": [
+          "sc26-i-profile-04"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-KOREANAIR",
@@ -151,9 +244,35 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-roche"
+        "site-co-roche",
+        "sc26-i-profile-02"
       ],
-      "official_url": "https://www.roche.com/"
+      "official_url": "https://www.roche.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "처방의약품",
+            "url": "https://www.roche.com/about",
+            "source_ids": [
+              "sc26-i-profile-02"
+            ],
+            "description": ""
+          },
+          {
+            "name": "진단 솔루션",
+            "url": "https://www.roche.com/about",
+            "source_ids": [
+              "sc26-i-profile-02"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "의약품과 진단 사업을 운영한다.",
+        "source_ids": [
+          "sc26-i-profile-02"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-GENENTECH",
@@ -163,9 +282,43 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-genentech"
+        "site-co-genentech",
+        "sc26-i-profile-03"
       ],
-      "official_url": "https://www.gene.com/"
+      "official_url": "https://www.gene.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "종양·혈액질환 의약품",
+            "url": "https://www.gene.com/download/pdf/Genentech-Fact-Sheet_April-2026.pdf",
+            "source_ids": [
+              "sc26-i-profile-03"
+            ],
+            "description": ""
+          },
+          {
+            "name": "신경계 의약품",
+            "url": "https://www.gene.com/download/pdf/Genentech-Fact-Sheet_April-2026.pdf",
+            "source_ids": [
+              "sc26-i-profile-03"
+            ],
+            "description": ""
+          },
+          {
+            "name": "면역·안과 의약품",
+            "url": "https://www.gene.com/download/pdf/Genentech-Fact-Sheet_April-2026.pdf",
+            "source_ids": [
+              "sc26-i-profile-03"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "중증 질환 치료를 위한 바이오의약품을 연구·개발한다.",
+        "source_ids": [
+          "sc26-i-profile-03"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-SKHYNIX",
@@ -175,9 +328,35 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-skhynix"
+        "site-co-skhynix",
+        "sc26-tech-sk-products"
       ],
-      "official_url": "https://www.skhynix.com/"
+      "official_url": "https://www.skhynix.com/",
+      "profile": {
+        "overview": "DRAM과 NAND 기반 메모리·스토리지 제품을 제공한다. HBM·DDR·LPDDR·GDDR와 기업용·클라이언트 SSD를 제품별로 구분한다.",
+        "portfolio": [
+          {
+            "name": "DRAM·HBM",
+            "description": "서버·모바일·그래픽·AI용 메모리 제품군.",
+            "url": "https://product.skhynix.com/home.go"
+          },
+          {
+            "name": "NAND·SSD",
+            "description": "기업용 및 클라이언트 스토리지 제품군.",
+            "url": "https://product.skhynix.com/home.go"
+          },
+          {
+            "name": "CMM",
+            "description": "메모리 확장용 제품군.",
+            "url": "https://product.skhynix.com/home.go"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-sk-products",
+          "site-co-skhynix"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-SAMSUNG",
@@ -187,9 +366,40 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-samsung"
+        "site-co-samsung",
+        "sc26-tech-samsung-products",
+        "sc26-tech-samsung-suppliers"
       ],
-      "official_url": "https://www.samsung.com/us/"
+      "official_url": "https://www.samsung.com/us/",
+      "profile": {
+        "overview": "완제품 DX 사업과 반도체 DS 사업을 운영한다. 반도체 제품군과 스마트폰·TV·가전 제품을 서로 다른 사업 맥락으로 구분한다.",
+        "portfolio": [
+          {
+            "name": "메모리",
+            "description": "DRAM·NAND Flash 제품군.",
+            "url": "https://www.samsung.com/global/sustainability/focus/products/sustainability-in-our-products/"
+          },
+          {
+            "name": "Foundry·System LSI",
+            "description": "반도체 위탁생산과 시스템 반도체 사업.",
+            "url": "https://www.samsung.com/global/sustainability/focus/products/sustainability-in-our-products/"
+          },
+          {
+            "name": "DX 완제품",
+            "description": "스마트폰·TV·가전·네트워크 시스템.",
+            "url": "https://www.samsung.com/global/sustainability/focus/products/sustainability-in-our-products/"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-samsung-products",
+          "sc26-tech-samsung-suppliers"
+        ],
+        "headquarters": "수원, 대한민국",
+        "headquarters_source_ids": [
+          "sc26-tech-samsung-hq"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-AMAZON",
@@ -199,9 +409,34 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-amazon"
+        "site-co-amazon",
+        "sc26-tech-amazon-business"
       ],
-      "official_url": "https://www.aboutamazon.com/"
+      "official_url": "https://www.aboutamazon.com/",
+      "profile": {
+        "overview": "온라인·오프라인 유통, 클라우드·AI, 자체 칩과 물류 운영 등 여러 사업을 운영한다. AWS는 별도 독립 법인으로 단정하지 않고 서비스 사업부로 구분한다.",
+        "portfolio": [
+          {
+            "name": "Stores",
+            "description": "온·오프라인 쇼핑 사업.",
+            "url": "https://www.aboutamazon.com/what-we-do"
+          },
+          {
+            "name": "AWS·AI",
+            "description": "클라우드와 AI 기반 서비스 사업.",
+            "url": "https://www.aboutamazon.com/what-we-do"
+          },
+          {
+            "name": "Trainium·Graviton",
+            "description": "AI 및 범용 클라우드 워크로드용 자체 칩.",
+            "url": "https://www.aboutamazon.com/what-we-do"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-amazon-business"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-UEC",
@@ -235,9 +470,35 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-resonon"
+        "site-co-resonon",
+        "sc26-i-profile-05"
       ],
-      "official_url": "https://resonon.com/"
+      "official_url": "https://resonon.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "초분광 카메라",
+            "url": "https://resonon.com/",
+            "source_ids": [
+              "sc26-i-profile-05"
+            ],
+            "description": ""
+          },
+          {
+            "name": "초분광 이미징 시스템",
+            "url": "https://resonon.com/",
+            "source_ids": [
+              "sc26-i-profile-05"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "초분광 이미징 장비와 촬영 시스템을 설계·제작한다.",
+        "source_ids": [
+          "sc26-i-profile-05"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-BRIDGER",
@@ -247,9 +508,35 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-bridger"
+        "site-co-bridger",
+        "sc26-i-profile-06"
       ],
-      "official_url": "https://www.bridgerphotonics.com/"
+      "official_url": "https://www.bridgerphotonics.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "Gas Mapping LiDAR",
+            "url": "https://info.bridgerphotonics.com/glossary/gas-mapping-lidar",
+            "source_ids": [
+              "sc26-i-profile-06"
+            ],
+            "description": ""
+          },
+          {
+            "name": "항공 메탄 측정·분석",
+            "url": "https://info.bridgerphotonics.com/glossary/gas-mapping-lidar",
+            "source_ids": [
+              "sc26-i-profile-06"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "항공 라이다로 메탄 배출을 탐지하고 분석하는 서비스를 제공한다.",
+        "source_ids": [
+          "sc26-i-profile-06"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-AIDEA",
@@ -271,9 +558,43 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-lambweston"
+        "site-co-lambweston",
+        "sc26-i-profile-09"
       ],
-      "official_url": "https://www.lambweston.com/"
+      "official_url": "https://www.lambweston.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "프렌치프라이",
+            "url": "https://www.lambweston.com/products.html",
+            "source_ids": [
+              "sc26-i-profile-09"
+            ],
+            "description": ""
+          },
+          {
+            "name": "감자 애피타이저",
+            "url": "https://www.lambweston.com/products.html",
+            "source_ids": [
+              "sc26-i-profile-09"
+            ],
+            "description": ""
+          },
+          {
+            "name": "감자 사이드",
+            "url": "https://www.lambweston.com/products.html",
+            "source_ids": [
+              "sc26-i-profile-09"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "외식·급식 등 시장에 냉동 감자 제품을 공급한다.",
+        "source_ids": [
+          "sc26-i-profile-09"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-TRIDENT",
@@ -307,9 +628,43 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-ecphillips"
+        "site-co-ecphillips",
+        "sc26-i-profile-11"
       ],
-      "official_url": "https://ecphillipsalaska.com/"
+      "official_url": "https://ecphillipsalaska.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "연어",
+            "url": "https://ecphillipsalaska.com/",
+            "source_ids": [
+              "sc26-i-profile-11"
+            ],
+            "description": ""
+          },
+          {
+            "name": "넙치·은대구",
+            "url": "https://ecphillipsalaska.com/",
+            "source_ids": [
+              "sc26-i-profile-11"
+            ],
+            "description": ""
+          },
+          {
+            "name": "해삼·새우 등 수산물",
+            "url": "https://ecphillipsalaska.com/",
+            "source_ids": [
+              "sc26-i-profile-11"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "알래스카 수산물을 가공·판매하며 도매 출하를 제공한다.",
+        "source_ids": [
+          "sc26-i-profile-11"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-CALPINE",
@@ -319,9 +674,35 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-calpine"
+        "site-co-calpine",
+        "sc26-i-calpine-smud"
       ],
-      "official_url": "https://www.calpine.com/"
+      "official_url": "https://www.calpine.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "지열 발전",
+            "source_ids": [
+              "sc26-i-calpine-smud"
+            ],
+            "description": "",
+            "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-and-Calpine-extend-geothermal-power-agreement"
+          },
+          {
+            "name": "전력 공급",
+            "source_ids": [
+              "sc26-i-calpine-smud"
+            ],
+            "description": "",
+            "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-and-Calpine-extend-geothermal-power-agreement"
+          }
+        ],
+        "overview": "지열·가스 발전과 전력 공급 사업을 운영한다.",
+        "source_ids": [
+          "sc26-i-calpine-smud"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-IDAHOPOWER",
@@ -343,9 +724,43 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-nwsa"
+        "site-co-nwsa",
+        "sc26-i-profile-20"
       ],
-      "official_url": "https://www.nwseaportalliance.com/"
+      "official_url": "https://www.nwseaportalliance.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "컨테이너 항만 운영",
+            "url": "https://www.nwseaportalliance.com/about-us/our-organization",
+            "source_ids": [
+              "sc26-i-profile-20"
+            ],
+            "description": ""
+          },
+          {
+            "name": "벌크·프로젝트 화물",
+            "url": "https://www.nwseaportalliance.com/about-us/our-organization",
+            "source_ids": [
+              "sc26-i-profile-20"
+            ],
+            "description": ""
+          },
+          {
+            "name": "차량 화물 처리",
+            "url": "https://www.nwseaportalliance.com/about-us/our-organization",
+            "source_ids": [
+              "sc26-i-profile-20"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "시애틀항과 타코마항의 해상화물 운영 파트너십이다.",
+        "source_ids": [
+          "sc26-i-profile-20"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-CONOCO",
@@ -355,9 +770,43 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-conoco"
+        "site-co-conoco",
+        "sc26-i-profile-12"
       ],
-      "official_url": "https://www.conocophillips.com/"
+      "official_url": "https://www.conocophillips.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "원유",
+            "url": "https://www.conocophillips.com/what-we-do/exploration-and-production/",
+            "source_ids": [
+              "sc26-i-profile-12"
+            ],
+            "description": ""
+          },
+          {
+            "name": "천연가스·NGL",
+            "url": "https://www.conocophillips.com/what-we-do/exploration-and-production/",
+            "source_ids": [
+              "sc26-i-profile-12"
+            ],
+            "description": ""
+          },
+          {
+            "name": "LNG",
+            "url": "https://www.conocophillips.com/what-we-do/exploration-and-production/",
+            "source_ids": [
+              "sc26-i-profile-12"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "석유·가스를 탐사·생산하고 운송·판매한다.",
+        "source_ids": [
+          "sc26-i-profile-12"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-WEYER",
@@ -367,9 +816,35 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-weyer"
+        "site-co-weyer",
+        "sc26-i-profile-07"
       ],
-      "official_url": "https://www.weyerhaeuser.com/"
+      "official_url": "https://www.weyerhaeuser.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "구조용 제재목",
+            "url": "https://www.weyerhaeuser.com/woodproducts/",
+            "source_ids": [
+              "sc26-i-profile-07"
+            ],
+            "description": ""
+          },
+          {
+            "name": "공학목재",
+            "url": "https://www.weyerhaeuser.com/woodproducts/",
+            "source_ids": [
+              "sc26-i-profile-07"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "건설용 목재와 공학목재 제품을 공급한다.",
+        "source_ids": [
+          "sc26-i-profile-07"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-SPI",
@@ -379,9 +854,43 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-spi"
+        "site-co-spi",
+        "sc26-i-profile-08"
       ],
-      "official_url": "https://www.spi-ind.com/"
+      "official_url": "https://www.spi-ind.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "제재목",
+            "url": "https://www.spi-ind.com/",
+            "source_ids": [
+              "sc26-i-profile-08"
+            ],
+            "description": ""
+          },
+          {
+            "name": "몰딩·목공 가공품",
+            "url": "https://www.spi-ind.com/",
+            "source_ids": [
+              "sc26-i-profile-08"
+            ],
+            "description": ""
+          },
+          {
+            "name": "목질 섬유 제품",
+            "url": "https://www.spi-ind.com/",
+            "source_ids": [
+              "sc26-i-profile-08"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "제재목, 목공 가공품과 목질 섬유 제품을 생산한다.",
+        "source_ids": [
+          "sc26-i-profile-08"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-PORTOAKLAND",
@@ -403,9 +912,35 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-risk-tote"
+        "site-co-risk-tote",
+        "sc26-i-profile-18"
       ],
-      "official_url": "https://www.totemaritime.com/"
+      "official_url": "https://www.totemaritime.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "차량 해상운송",
+            "url": "https://www.totemaritime.com/alaska/ship-vehicles-alaska/",
+            "source_ids": [
+              "sc26-i-profile-18"
+            ],
+            "description": ""
+          },
+          {
+            "name": "Ro-Ro 운송",
+            "url": "https://www.totemaritime.com/alaska/ship-vehicles-alaska/",
+            "source_ids": [
+              "sc26-i-profile-18"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "타코마와 앵커리지 사이에 롤온·롤오프 방식 차량 운송을 제공한다.",
+        "source_ids": [
+          "sc26-i-profile-18"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-RISK-AKRR",
@@ -415,9 +950,43 @@
       "industries": [],
       "products": [],
       "source_ids": [
-        "site-co-risk-akrr"
+        "site-co-risk-akrr",
+        "sc26-i-profile-19"
       ],
-      "official_url": "https://www.alaskarailroad.com/"
+      "official_url": "https://www.alaskarailroad.com/",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "철도 화물운송",
+            "url": "https://www.alaskarailroad.com/freight",
+            "source_ids": [
+              "sc26-i-profile-19"
+            ],
+            "description": ""
+          },
+          {
+            "name": "선박·철도·트럭 환적",
+            "url": "https://www.alaskarailroad.com/freight",
+            "source_ids": [
+              "sc26-i-profile-19"
+            ],
+            "description": ""
+          },
+          {
+            "name": "복합운송",
+            "url": "https://www.alaskarailroad.com/freight",
+            "source_ids": [
+              "sc26-i-profile-19"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "알래스카 철도 화물운송과 선박·트럭 환적 연결 서비스를 제공한다.",
+        "source_ids": [
+          "sc26-i-profile-19"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-EXXONMOBIL",
@@ -455,33 +1024,127 @@
       ],
       "source_ids": [
         "conoco-uniper",
-        "sc24-uniper-gas-html"
+        "sc24-uniper-gas-html",
+        "sc26-i-profile-15"
       ],
       "official_url": "https://www.uniper.energy/news/uniper-and-conocophillips-extend-long-term-gas-supply-partnership-in-northwest-europe",
       "official_link_label": "공식 계약 발표",
-      "official_link_role": "official_company_page"
+      "official_link_role": "official_company_page",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "전력 공급",
+            "url": "https://www.uniper.energy/our-operations/energy-sales/about-us",
+            "source_ids": [
+              "sc26-i-profile-15"
+            ],
+            "description": ""
+          },
+          {
+            "name": "천연가스 공급",
+            "url": "https://www.uniper.energy/our-operations/energy-sales/about-us",
+            "source_ids": [
+              "sc26-i-profile-15"
+            ],
+            "description": ""
+          },
+          {
+            "name": "에너지 서비스",
+            "url": "https://www.uniper.energy/our-operations/energy-sales/about-us",
+            "source_ids": [
+              "sc26-i-profile-15"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "발전·에너지 거래와 전력·천연가스 공급 사업을 운영한다.",
+        "source_ids": [
+          "sc26-i-profile-15"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-INTEL",
       "source_ids": [
-        "sc24-site-intel"
+        "sc24-site-intel",
+        "sc26-tech-intel-products"
       ],
       "official_url": "https://www.intel.com/content/www/us/en/newsroom.html",
       "official_link_label": "공식 뉴스룸",
       "official_link_role": "official_company_page",
       "website_verification": "official_publication_review",
-      "name": "인텔"
+      "name": "인텔",
+      "profile": {
+        "overview": "프로세서·그래픽·AI 가속기를 제공하며 반도체 제조와 파운드리 사업을 운영한다.",
+        "portfolio": [
+          {
+            "name": "Core·Xeon",
+            "description": "PC·데이터센터·네트워크용 프로세서.",
+            "url": "https://www.intel.com/content/www/us/en/products/overview.html"
+          },
+          {
+            "name": "Arc",
+            "description": "그래픽·워크스테이션 제품군.",
+            "url": "https://www.intel.com/content/www/us/en/products/overview.html"
+          },
+          {
+            "name": "Gaudi",
+            "description": "데이터센터 AI 훈련·추론용 가속기.",
+            "url": "https://www.intel.com/content/www/us/en/products/overview.html"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-intel-products",
+          "sc24-site-intel"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-LONZA",
       "source_ids": [
-        "sc24-lonza-casgevy"
+        "sc24-lonza-casgevy",
+        "sc26-i-profile-01"
       ],
       "official_url": "https://www.lonza.com/",
       "official_link_label": "공식 사이트",
       "official_link_role": "company_homepage",
       "website_verification": "official_publication_review",
-      "name": "론자"
+      "name": "론자",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "바이오의약품 위탁제조",
+            "url": "https://www.lonza.com/about-us",
+            "source_ids": [
+              "sc26-i-profile-01"
+            ],
+            "description": ""
+          },
+          {
+            "name": "저분자·고활성 원료의약품",
+            "url": "https://www.lonza.com/about-us",
+            "source_ids": [
+              "sc26-i-profile-01"
+            ],
+            "description": ""
+          },
+          {
+            "name": "세포·유전자치료제 제조",
+            "url": "https://www.lonza.com/about-us",
+            "source_ids": [
+              "sc26-i-profile-01"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "바이오의약품과 저분자 의약품의 개발·위탁생산을 제공한다.",
+        "source_ids": [
+          "sc26-i-profile-01"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-SKHYNIXAMERICA",
@@ -508,13 +1171,39 @@
     {
       "id": "CO-MICROSOFT",
       "source_ids": [
-        "sc24-ms-facts"
+        "sc24-ms-facts",
+        "sc26-tech-ms-facts",
+        "sc26-tech-amd-2024-deployments"
       ],
       "official_url": "https://news.microsoft.com/facts-about-microsoft/",
       "official_link_label": "공식 회사 안내",
       "official_link_role": "official_company_page",
       "website_verification": "official_publication_review",
-      "name": "마이크로소프트"
+      "name": "마이크로소프트",
+      "profile": {
+        "overview": "AI 기반 플랫폼과 도구를 제공하는 기술 기업. Azure의 가속기 도입 관계와 자체 칩 설계 계획은 구별해 표시한다.",
+        "portfolio": [
+          {
+            "name": "Azure MI300X VM",
+            "description": "AMD Instinct 기반 클라우드 VM과 AI 워크로드.",
+            "url": "https://techcommunity.microsoft.com/blog/AzureInfrastructureBlog/visit-azure-and-amd-at-microsoft-ignite-and-sc26/4570345"
+          },
+          {
+            "name": "플랫폼·생산성 소프트웨어",
+            "description": "Windows·Office 등 플랫폼과 도구의 공식 사업 이력.",
+            "url": "https://news.microsoft.com/facts-about-microsoft/"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-ms-facts",
+          "sc26-tech-amd-2024-deployments"
+        ],
+        "headquarters": "Redmond, Washington, 미국",
+        "headquarters_source_ids": [
+          "sc26-tech-ms-facts"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-JAG",
@@ -530,13 +1219,47 @@
     {
       "id": "CO-SIBANYE",
       "source_ids": [
-        "sc24-site-sibanye"
+        "sc24-site-sibanye",
+        "sc26-i-profile-13"
       ],
       "official_url": "https://www.sibanyestillwater.com/about-us/history/",
       "official_link_label": "공식 회사 안내",
       "official_link_role": "official_company_page",
       "website_verification": "official_publication_review",
-      "name": "시반예 스틸워터"
+      "name": "시반예 스틸워터",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "팔라듐·백금",
+            "url": "https://www.sibanyestillwater.com/business/pgm-operations-americas/",
+            "source_ids": [
+              "sc26-i-profile-13"
+            ],
+            "description": ""
+          },
+          {
+            "name": "PGM 처리",
+            "url": "https://www.sibanyestillwater.com/business/pgm-operations-americas/",
+            "source_ids": [
+              "sc26-i-profile-13"
+            ],
+            "description": ""
+          },
+          {
+            "name": "폐촉매 재활용",
+            "url": "https://www.sibanyestillwater.com/business/pgm-operations-americas/",
+            "source_ids": [
+              "sc26-i-profile-13"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "미국에서 백금족 금속 채굴·처리와 폐촉매 재활용 사업을 운영한다.",
+        "source_ids": [
+          "sc26-i-profile-13"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-RDO",
@@ -552,13 +1275,47 @@
     {
       "id": "CO-PACIFIC",
       "source_ids": [
-        "sc24-site-pacific"
+        "sc24-site-pacific",
+        "sc26-i-profile-10"
       ],
       "official_url": "https://www.pacificseafood.com/about-us/",
       "official_link_label": "공식 회사 안내",
       "official_link_role": "official_company_page",
       "website_verification": "official_publication_review",
-      "name": "퍼시픽 시푸드"
+      "name": "퍼시픽 시푸드",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "연어 제품",
+            "url": "https://www.pacificseafood.com/our-products/brands/pacific-seafood/",
+            "source_ids": [
+              "sc26-i-profile-10"
+            ],
+            "description": ""
+          },
+          {
+            "name": "대구·명태 가공품",
+            "url": "https://www.pacificseafood.com/our-products/brands/pacific-seafood/",
+            "source_ids": [
+              "sc26-i-profile-10"
+            ],
+            "description": ""
+          },
+          {
+            "name": "새우·게 제품",
+            "url": "https://www.pacificseafood.com/our-products/brands/pacific-seafood/",
+            "source_ids": [
+              "sc26-i-profile-10"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "소매·외식·도매 채널에 수산물을 공급한다.",
+        "source_ids": [
+          "sc26-i-profile-10"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-HEADWATERS",
@@ -574,13 +1331,47 @@
     {
       "id": "CO-RISK-MATSON",
       "source_ids": [
-        "sc24-site-matson"
+        "sc24-site-matson",
+        "sc26-i-profile-17"
       ],
       "official_url": "https://www.matson.com/corporate/about_us/index.html",
       "official_link_label": "공식 회사 안내",
       "official_link_role": "official_company_page",
       "website_verification": "official_publication_review",
-      "name": "매트슨"
+      "name": "매트슨",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "알래스카 해상운송",
+            "url": "https://www.matson.com/matnav/services/alaska.html",
+            "source_ids": [
+              "sc26-i-profile-17"
+            ],
+            "description": ""
+          },
+          {
+            "name": "냉장·냉동 화물운송",
+            "url": "https://www.matson.com/matnav/services/alaska.html",
+            "source_ids": [
+              "sc26-i-profile-17"
+            ],
+            "description": ""
+          },
+          {
+            "name": "트럭·철도·바지선 연결",
+            "url": "https://www.matson.com/matnav/services/alaska.html",
+            "source_ids": [
+              "sc26-i-profile-17"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "알래스카와 태평양 지역 해상운송 및 내륙 연결 서비스를 제공한다.",
+        "source_ids": [
+          "sc26-i-profile-17"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-TSMC",
@@ -595,14 +1386,41 @@
       "source_ids": [
         "sc24-tsmc-blackwell",
         "sc24-nvidia-suppliers",
-        "sc24-new-home-tsmc"
+        "sc24-new-home-tsmc",
+        "sc26-tech-tsmc-profile",
+        "sc26-tech-tsmc-contact"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.tsmc.com/english/aboutTSMC",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "자체 브랜드 완제품과 경쟁하지 않고 고객의 반도체를 제조하는 전업 파운드리다. 고성능 컴퓨팅·스마트폰 등 여러 용도의 칩 제조를 지원한다.",
+        "portfolio": [
+          {
+            "name": "반도체 파운드리",
+            "description": "고객 설계에 따른 웨이퍼 제조와 공정 기술 서비스.",
+            "url": "https://www.tsmc.com/english/aboutTSMC/company_profile"
+          },
+          {
+            "name": "Blackwell 웨이퍼 제조",
+            "description": "NVIDIA가 TSMC 애리조나 공장의 Blackwell 양산을 발표했다.",
+            "url": "https://blogs.nvidia.com/blog/tsmc-blackwell-manufacturing/"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-tsmc-profile",
+          "sc26-tech-tsmc-contact",
+          "sc24-tsmc-blackwell"
+        ],
+        "headquarters": "Hsinchu Science Park, 대만",
+        "headquarters_source_ids": [
+          "sc26-tech-tsmc-contact"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-AMKOR",
@@ -616,14 +1434,46 @@
       "products": [],
       "source_ids": [
         "sc24-nvidia-suppliers",
-        "sc24-new-home-amkor"
+        "sc24-new-home-amkor",
+        "sc26-tech-amkor-products",
+        "sc26-tech-amkor-contact"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://amkor.com/",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "반도체 패키징·조립·테스트 서비스를 제공한다. 기존 제조 서비스와 향후 증설 협약을 별도 관계로 표시해야 한다.",
+        "portfolio": [
+          {
+            "name": "FCBGA·fcCSP",
+            "description": "라미네이트 기반 반도체 패키지.",
+            "url": "https://amkor.com/packaging/"
+          },
+          {
+            "name": "SiP",
+            "description": "시스템 인 패키지 솔루션.",
+            "url": "https://amkor.com/packaging/"
+          },
+          {
+            "name": "2.5D·3D TSV",
+            "description": "첨단 패키징 기술군.",
+            "url": "https://amkor.com/packaging/"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-amkor-products",
+          "sc26-tech-amkor-contact",
+          "sc24-nvidia-suppliers"
+        ],
+        "headquarters": "Tempe, Arizona, 미국",
+        "headquarters_source_ids": [
+          "sc26-tech-amkor-contact"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-FOXCONN",
@@ -638,14 +1488,36 @@
       "products": [],
       "source_ids": [
         "sc24-nvidia-suppliers",
-        "sc24-new-home-foxconn"
+        "sc24-new-home-foxconn",
+        "sc26-tech-foxconn-profile"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.foxconn.com/en-us?level=1",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "전자제품과 시스템 제조 서비스를 제공하는 Hon Hai Technology Group. NVIDIA 공식 발표의 GPU·네트워크 시스템 제조 협업을 사업별 근거로 확인할 수 있다.",
+        "portfolio": [
+          {
+            "name": "GPU·네트워크 시스템 제조",
+            "description": "NVIDIA가 발표한 시스템 제조 협업 범위.",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-foxconn-profile",
+          "sc24-nvidia-suppliers"
+        ],
+        "facility_sources": [
+          {
+            "url": "https://www.foxconn.com/en-us/about/group-profile",
+            "title": "Hon Hai 공식 사업장·Global Footprint 안내"
+          }
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-KINSUS",
@@ -659,14 +1531,45 @@
       "products": [],
       "source_ids": [
         "sc24-nvidia-suppliers",
-        "sc24-new-home-kinsus"
+        "sc24-new-home-kinsus",
+        "sc26-tech-kinsus-products",
+        "sc26-tech-kinsus-locations"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.kinsus.com.tw/en",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "반도체 패키지 기판을 공급하는 기업. 공식 제품 목록에는 SiP·PBGA·FCCSP·CSP·RF Module·FCBGA가 포함된다.",
+        "portfolio": [
+          {
+            "name": "FCBGA",
+            "description": "플립칩 볼그리드 어레이 기판.",
+            "url": "https://www.kinsus.com.tw/en"
+          },
+          {
+            "name": "FCCSP·CSP",
+            "description": "칩스케일 패키지 기판 제품군.",
+            "url": "https://www.kinsus.com.tw/en"
+          },
+          {
+            "name": "SiP·RF Module",
+            "description": "시스템 인 패키지와 RF 모듈 제품군.",
+            "url": "https://www.kinsus.com.tw/en"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-kinsus-products",
+          "sc26-tech-kinsus-locations"
+        ],
+        "headquarters": "Xinwu, Taoyuan, 대만",
+        "headquarters_source_ids": [
+          "sc26-tech-kinsus-locations"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-SAMSUNGSEM",
@@ -681,14 +1584,47 @@
       "products": [],
       "source_ids": [
         "sc24-nvidia-suppliers",
-        "sc24-new-home-samsungsem-fixed"
+        "sc24-new-home-samsungsem-fixed",
+        "sc26-tech-samsungsem-profile",
+        "sc26-tech-samsungsem-locations",
+        "sc26-tech-samsung-suppliers"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.samsungsem.com/global/about-us/company/overview.do",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "MLCC·카메라 모듈·패키지 기판 등 전자부품을 개발·제조한다. 삼성전자와 별도 기업 entity로 유지한다.",
+        "portfolio": [
+          {
+            "name": "MLCC·수동부품",
+            "description": "전자회로의 신호 흐름에 쓰이는 부품.",
+            "url": "https://www.samsungsem.com/global/about-us/company/overview.do"
+          },
+          {
+            "name": "Camera Module",
+            "description": "모바일 등 응용 제품용 카메라 모듈.",
+            "url": "https://www.samsungsem.com/global/about-us/company/overview.do"
+          },
+          {
+            "name": "Package Substrate",
+            "description": "반도체·수동소자를 연결하는 기판.",
+            "url": "https://www.samsungsem.com/global/about-us/company/overview.do"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-samsungsem-profile",
+          "sc26-tech-samsungsem-locations",
+          "sc26-tech-samsung-suppliers"
+        ],
+        "headquarters": "수원, 대한민국",
+        "headquarters_source_ids": [
+          "sc26-tech-samsungsem-locations"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-SPIL",
@@ -702,14 +1638,46 @@
       "products": [],
       "source_ids": [
         "sc24-nvidia-suppliers",
-        "sc24-new-home-spil"
+        "sc24-new-home-spil",
+        "sc26-tech-spil-profile"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://spil.com.tw/About/Overview",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "반도체 패키징·조립·테스트 서비스를 제공한다. 웨이퍼 레벨·적층 다이 패키지와 첨단 통합 기술을 제품·서비스별로 구분한다.",
+        "portfolio": [
+          {
+            "name": "IC Packaging",
+            "description": "기판·리드프레임·웨이퍼 레벨 패키징.",
+            "url": "https://spil.com.tw/About/Overview"
+          },
+          {
+            "name": "Assembly·Test·Bumping",
+            "description": "반도체 조립·테스트·범핑 서비스.",
+            "url": "https://spil.com.tw/About/Overview"
+          },
+          {
+            "name": "2.5D·3D·SiP",
+            "description": "TSV 기반 통합과 시스템 인 패키지 기술.",
+            "url": "https://spil.com.tw/About/Overview"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-spil-profile",
+          "sc24-nvidia-suppliers"
+        ],
+        "facility_sources": [
+          {
+            "url": "https://spil.com.tw/About/Overview",
+            "title": "SPIL 공식 Location and Contact 안내"
+          }
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-IBIDEN",
@@ -723,14 +1691,43 @@
       "products": [],
       "source_ids": [
         "sc24-nvidia-suppliers",
-        "sc24-new-home-ibiden"
+        "sc24-new-home-ibiden",
+        "sc26-tech-ibiden-profile"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.ibiden.com/company/profile/info/",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "IC 패키지 기판과 세라믹·산업 소재 제품을 제공한다. 전자부품 사업과 배기가스·열관리 소재 사업을 구분한다.",
+        "portfolio": [
+          {
+            "name": "IC Package Substrate",
+            "description": "반도체 패키지 기판.",
+            "url": "https://www.ibiden.com/company/profile/info/"
+          },
+          {
+            "name": "SiC-DPF",
+            "description": "디젤 배기가스용 세라믹 필터.",
+            "url": "https://www.ibiden.com/company/profile/info/"
+          },
+          {
+            "name": "Graphite·단열 소재",
+            "description": "특수 흑연과 고온 단열 소재 제품군.",
+            "url": "https://www.ibiden.com/company/profile/info/"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-ibiden-profile"
+        ],
+        "headquarters": "Ogaki, Gifu, 일본",
+        "headquarters_source_ids": [
+          "sc26-tech-ibiden-profile"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-KYEC",
@@ -744,14 +1741,45 @@
       "products": [],
       "source_ids": [
         "sc24-nvidia-suppliers",
-        "sc24-new-home-kyec"
+        "sc24-new-home-kyec",
+        "sc26-tech-kyec-profile",
+        "sc26-tech-kyec-locations"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://kyec.com.tw/en/About/company-profile",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "반도체 테스트 전문 서비스를 제공한다. 로직·혼합신호·RF·SoC·MEMS 등의 테스트 솔루션을 안내한다.",
+        "portfolio": [
+          {
+            "name": "반도체 Test Service",
+            "description": "반도체 테스트 전문 서비스.",
+            "url": "https://kyec.com.tw/en/About/company-profile"
+          },
+          {
+            "name": "Logic·Mixed Signal·RF",
+            "description": "로직·혼합신호·무선주파수 테스트 솔루션.",
+            "url": "https://kyec.com.tw/en/About/company-profile"
+          },
+          {
+            "name": "SoC·MEMS",
+            "description": "시스템온칩과 MEMS 테스트 솔루션.",
+            "url": "https://kyec.com.tw/en/About/company-profile"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-kyec-profile",
+          "sc26-tech-kyec-locations"
+        ],
+        "headquarters": "Hsinchu, 대만",
+        "headquarters_source_ids": [
+          "sc26-tech-kyec-locations"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-DELL",
@@ -766,14 +1794,34 @@
       "products": [],
       "source_ids": [
         "sc24-dell-components",
-        "sc24-dell-alternative"
+        "sc24-dell-alternative",
+        "sc26-tech-dell-contact"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.dell.com/en-us/infohub/articles/scale-ai-training-and-fine-tuning-with-dell-powerscale-and-poweredge-servers-1",
       "official_link_label": "공식 시스템 안내",
-      "official_link_role": "official_product_page"
+      "official_link_role": "official_product_page",
+      "profile": {
+        "overview": "AI 서버와 기업용 컴퓨팅 시스템을 제공한다. PowerEdge XE9680의 가속기 선택 구성은 하나의 서버에 모든 가속기를 동시에 탑재한다는 의미가 아니다.",
+        "portfolio": [
+          {
+            "name": "PowerEdge XE9680",
+            "description": "NVIDIA H100/H200, AMD MI300X, Intel Gaudi3 등 선택 구성을 갖춘 AI 서버.",
+            "url": "https://www.delltechnologies.com/asset/en-us/products/servers/technical-support/poweredge-xe-ai-spec-sheet.pdf"
+          }
+        ],
+        "source_ids": [
+          "sc24-dell-components",
+          "sc26-tech-dell-contact"
+        ],
+        "headquarters": "Round Rock, Texas, 미국",
+        "headquarters_source_ids": [
+          "sc26-tech-dell-contact"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-AMD",
@@ -787,14 +1835,45 @@
       "products": [],
       "source_ids": [
         "sc24-dell-components",
-        "sc24-new-home-amd"
+        "sc24-new-home-amd",
+        "sc26-tech-amd-about",
+        "sc26-tech-amd-hq"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.amd.com/en/corporate.html",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "CPU·GPU·적응형 컴퓨팅 반도체를 설계하는 기업. Instinct 가속기는 서버·클라우드 AI 워크로드에 사용된다.",
+        "portfolio": [
+          {
+            "name": "EPYC",
+            "description": "서버와 데이터센터용 CPU.",
+            "url": "https://www.amd.com/en/corporate.html"
+          },
+          {
+            "name": "Ryzen",
+            "description": "PC·워크스테이션·임베디드 CPU.",
+            "url": "https://www.amd.com/en/corporate.html"
+          },
+          {
+            "name": "Instinct",
+            "description": "AI·고성능 컴퓨팅용 GPU 가속기.",
+            "url": "https://www.amd.com/en/corporate.html"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-amd-about",
+          "sc26-tech-amd-hq"
+        ],
+        "headquarters": "Santa Clara, California, 미국",
+        "headquarters_source_ids": [
+          "sc26-tech-amd-hq"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-AWS",
@@ -809,14 +1888,43 @@
       "source_ids": [
         "sc24-aws-anthropic",
         "sc24-ec2-h100",
-        "sc24-ec2-h200"
+        "sc24-ec2-h200",
+        "sc26-tech-amazon-business",
+        "sc26-tech-rainier-operational"
       ],
       "entity_type": "business_unit",
       "identity_basis": "officially_named_AWS_service_business",
       "legal_identity_verified": false,
       "official_url": "https://aws.amazon.com/ec2/instance-types/p5/",
       "official_link_label": "공식 서비스 안내",
-      "official_link_role": "official_product_page"
+      "official_link_role": "official_product_page",
+      "profile": {
+        "overview": "Amazon의 클라우드 서비스 사업. EC2 GPU 인스턴스와 Trainium 기반 AI 컴퓨팅을 제공한다.",
+        "portfolio": [
+          {
+            "name": "EC2 P5",
+            "description": "NVIDIA H100 GPU 기반 클라우드 인스턴스.",
+            "url": "https://aws.amazon.com/blogs/aws/new-amazon-ec2-p5-instances-powered-by-nvidia-h100-tensor-core-gpus-for-accelerating-generative-ai-and-hpc-applications/"
+          },
+          {
+            "name": "EC2 P5e·P5en",
+            "description": "NVIDIA H200 GPU 기반 인스턴스.",
+            "url": "https://aws.amazon.com/ec2/instance-types/p5/"
+          },
+          {
+            "name": "Trainium·Project Rainier",
+            "description": "Anthropic이 워크로드에 사용하는 AI 컴퓨팅 인프라.",
+            "url": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-amazon-business",
+          "sc26-tech-rainier-operational",
+          "sc24-ec2-h100",
+          "sc24-ec2-h200"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-ANTHROPIC",
@@ -830,14 +1938,38 @@
       "products": [],
       "source_ids": [
         "sc24-aws-anthropic",
-        "sc24-new-home-anthropic"
+        "sc24-new-home-anthropic",
+        "sc26-tech-claude",
+        "sc26-tech-rainier-operational",
+        "sc26-tech-claude-api"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.anthropic.com/",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "Claude AI 모델과 업무용 AI 서비스를 제공한다. AWS의 AI 컴퓨팅 인프라 사용은 모델 서비스 판매와 별도 관계다.",
+        "portfolio": [
+          {
+            "name": "Claude",
+            "description": "자료 분석·초안·업무 수행을 지원하는 AI 서비스.",
+            "url": "https://www.anthropic.com/claude"
+          },
+          {
+            "name": "Claude API",
+            "description": "개발자가 모델을 연결하는 Messages API와 도구 사용 기능.",
+            "url": "https://www.anthropic.com/api"
+          }
+        ],
+        "source_ids": [
+          "sc26-tech-claude",
+          "sc26-tech-rainier-operational",
+          "sc26-tech-claude-api"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-VERTEX",
@@ -891,14 +2023,48 @@
       "products": [],
       "source_ids": [
         "sc24-pgm-supply",
-        "sc24-new-home-jm"
+        "sc24-new-home-jm",
+        "sc26-i-profile-14"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://matthey.com/",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "PGM 화학제품",
+            "url": "https://matthey.com/products-and-markets/pgms-and-circularity/pgm-chemicals-and-catalysts",
+            "source_ids": [
+              "sc26-i-profile-14"
+            ],
+            "description": ""
+          },
+          {
+            "name": "PGM 촉매",
+            "url": "https://matthey.com/products-and-markets/pgms-and-circularity/pgm-chemicals-and-catalysts",
+            "source_ids": [
+              "sc26-i-profile-14"
+            ],
+            "description": ""
+          },
+          {
+            "name": "금속 화합물",
+            "url": "https://matthey.com/products-and-markets/pgms-and-circularity/pgm-chemicals-and-catalysts",
+            "source_ids": [
+              "sc26-i-profile-14"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "백금족 금속 화학제품과 촉매를 공급한다.",
+        "source_ids": [
+          "sc26-i-profile-14"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-WOODTONE",
@@ -912,14 +2078,48 @@
       "products": [],
       "source_ids": [
         "sc24-woodtone-distribution",
-        "sc24-new-home-woodtone"
+        "sc24-new-home-woodtone",
+        "sc26-i-wood-extra-1"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://woodtone.com/",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "외장·내장 마감용 목재와 복합소재 제품을 공급한다.",
+        "portfolio": [
+          {
+            "source_ids": [
+              "sc26-i-wood-extra-1"
+            ],
+            "name": "RealTrim 목재 트림",
+            "url": "https://woodtone.com/products/",
+            "description": ""
+          },
+          {
+            "source_ids": [
+              "sc26-i-wood-extra-1"
+            ],
+            "name": "RusticSeries 사이딩",
+            "url": "https://woodtone.com/products/",
+            "description": ""
+          },
+          {
+            "source_ids": [
+              "sc26-i-wood-extra-1"
+            ],
+            "name": "RealWood 목재 제품",
+            "url": "https://woodtone.com/products/",
+            "description": ""
+          }
+        ],
+        "source_ids": [
+          "sc26-i-wood-extra-1"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-JAMESHARDIE",
@@ -932,14 +2132,32 @@
       "role": "외장 건축자재",
       "products": [],
       "source_ids": [
-        "sc24-hardie-boise"
+        "sc24-hardie-boise",
+        "sc26-i-wood-extra-2"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://ir.jameshardie.com/news/news-details/2026/Boise-Cascade-and-James-Hardie-Expand-U-S--Nationwide-Distribution-Partnership/default.aspx",
       "official_link_label": "공식 유통 계약 발표",
-      "official_link_role": "official_company_page"
+      "official_link_role": "official_company_page",
+      "profile": {
+        "overview": "건축 외장용 섬유시멘트 사이딩을 공급한다.",
+        "portfolio": [
+          {
+            "source_ids": [
+              "sc26-i-wood-extra-2"
+            ],
+            "name": "섬유시멘트 사이딩",
+            "url": "https://www.jameshardie.com/faq/",
+            "description": ""
+          }
+        ],
+        "source_ids": [
+          "sc26-i-wood-extra-2"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-BOISE",
@@ -954,14 +2172,48 @@
       "products": [],
       "source_ids": [
         "sc24-hardie-boise",
-        "sc24-new-home-boise"
+        "sc24-new-home-boise",
+        "sc26-i-wood-extra-3"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.bc.com/",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "overview": "공학목재·합판·제재목과 건축자재를 공급한다.",
+        "portfolio": [
+          {
+            "source_ids": [
+              "sc26-i-wood-extra-3"
+            ],
+            "name": "공학목재",
+            "url": "https://www.bc.com/portal/international/products/",
+            "description": ""
+          },
+          {
+            "source_ids": [
+              "sc26-i-wood-extra-3"
+            ],
+            "name": "합판",
+            "url": "https://www.bc.com/portal/international/products/",
+            "description": ""
+          },
+          {
+            "source_ids": [
+              "sc26-i-wood-extra-3"
+            ],
+            "name": "제재목·건축자재",
+            "url": "https://www.bc.com/portal/international/products/",
+            "description": ""
+          }
+        ],
+        "source_ids": [
+          "sc26-i-wood-extra-3"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-ARCELOR",
@@ -997,14 +2249,48 @@
       "source_ids": [
         "sc24-vestas-steel",
         "sc24-vestas-nordlicht",
-        "sc24-new-home-vestas"
+        "sc24-new-home-vestas",
+        "sc26-i-vestas-clash"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.vestas.com/",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "육상 풍력터빈",
+            "source_ids": [
+              "sc26-i-vestas-clash"
+            ],
+            "description": "",
+            "url": "https://www.vestas.com/en/media/company-news/2025/vestas-announces-five-orders-for-a-total-of-346-mw-c4243562"
+          },
+          {
+            "name": "해상 풍력터빈",
+            "source_ids": [
+              "sc24-vestas-nordlicht"
+            ],
+            "description": "",
+            "url": "https://group.vattenfall.com/press-and-media/newsroom/2024/vattenfall-and-basf-partner-with-vestas-for-low-emission-steel-wind-turbines-in-germany"
+          },
+          {
+            "name": "풍력터빈 정비",
+            "source_ids": [
+              "sc26-i-vestas-clash"
+            ],
+            "description": "",
+            "url": "https://www.vestas.com/en/media/company-news/2025/vestas-announces-five-orders-for-a-total-of-346-mw-c4243562"
+          }
+        ],
+        "overview": "육상·해상 풍력터빈을 설계·제조·설치하고 유지보수한다.",
+        "source_ids": [
+          "sc26-i-vestas-clash"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-VATTENFALL",
@@ -1017,14 +2303,40 @@
       "role": "발전·전력",
       "products": [],
       "source_ids": [
-        "sc24-vestas-nordlicht"
+        "sc24-vestas-nordlicht",
+        "sc26-i-profile-16"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://group.vattenfall.com/press-and-media/newsroom/2024/vattenfall-and-basf-partner-with-vestas-for-low-emission-steel-wind-turbines-in-germany",
       "official_link_label": "공식 프로젝트 발표",
-      "official_link_role": "official_company_page"
+      "official_link_role": "official_company_page",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "육상 풍력 발전",
+            "url": "https://group.vattenfall.com/our-operations/our-energy-sources/wind-power/",
+            "source_ids": [
+              "sc26-i-profile-16"
+            ],
+            "description": ""
+          },
+          {
+            "name": "해상 풍력 발전",
+            "url": "https://group.vattenfall.com/our-operations/our-energy-sources/wind-power/",
+            "source_ids": [
+              "sc26-i-profile-16"
+            ],
+            "description": ""
+          }
+        ],
+        "overview": "풍력 발전 사업을 운영하는 에너지 기업이다.",
+        "source_ids": [
+          "sc26-i-profile-16"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-MCDONALDS",
@@ -1079,14 +2391,58 @@
       "products": [],
       "source_ids": [
         "sc24-maersk-starbucks",
-        "sc24-new-home-maersk"
+        "sc24-new-home-maersk",
+        "sc26-i-maersk-vestas-heavy",
+        "sc26-i-maersk-vestas-container",
+        "sc26-i-boeing-mac"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.maersk.com/",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "컨테이너 운송",
+            "source_ids": [
+              "sc26-i-maersk-vestas-heavy",
+              "sc26-i-maersk-vestas-container",
+              "sc26-i-boeing-mac"
+            ],
+            "description": "",
+            "url": "https://www.maersk.com/news/articles/2024/06/17/maersk-wins-a-heavy-lift-contract-from-vestas"
+          },
+          {
+            "name": "항공 화물",
+            "source_ids": [
+              "sc26-i-maersk-vestas-heavy",
+              "sc26-i-maersk-vestas-container",
+              "sc26-i-boeing-mac"
+            ],
+            "description": "",
+            "url": "https://www.maersk.com/news/articles/2024/06/17/maersk-wins-a-heavy-lift-contract-from-vestas"
+          },
+          {
+            "name": "중량물·통합 물류",
+            "source_ids": [
+              "sc26-i-maersk-vestas-heavy",
+              "sc26-i-maersk-vestas-container",
+              "sc26-i-boeing-mac"
+            ],
+            "description": "",
+            "url": "https://www.maersk.com/news/articles/2024/06/17/maersk-wins-a-heavy-lift-contract-from-vestas"
+          }
+        ],
+        "overview": "해상·항공 및 통합 물류 서비스를 제공한다.",
+        "source_ids": [
+          "sc26-i-maersk-vestas-heavy",
+          "sc26-i-maersk-vestas-container",
+          "sc26-i-boeing-mac"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-STARBUCKS",
@@ -1140,14 +2496,53 @@
       "products": [],
       "source_ids": [
         "sc24-ge-jal",
-        "sc24-new-home-ge"
+        "sc24-new-home-ge",
+        "sc26-i-ge9x",
+        "sc26-i-ge-kal"
       ],
       "entity_type": "company",
       "identity_basis": "named_counterparty_official_publication",
       "legal_identity_verified": false,
       "official_url": "https://www.geaerospace.com/",
       "official_link_label": "공식 사이트",
-      "official_link_role": "company_homepage"
+      "official_link_role": "company_homepage",
+      "profile": {
+        "portfolio": [
+          {
+            "name": "GE9X",
+            "source_ids": [
+              "sc26-i-ge9x",
+              "sc26-i-ge-kal"
+            ],
+            "description": "",
+            "url": "https://www.geaerospace.com/commercial/aircraft-engines/ge9x"
+          },
+          {
+            "name": "GEnx",
+            "source_ids": [
+              "sc26-i-ge9x",
+              "sc26-i-ge-kal"
+            ],
+            "description": "",
+            "url": "https://www.geaerospace.com/news/press-releases/korean-air-selects-ge-aerospace-engines-power-new-787-10s-and-777-9s"
+          },
+          {
+            "name": "엔진 MRO",
+            "source_ids": [
+              "sc26-i-ge9x",
+              "sc26-i-ge-kal"
+            ],
+            "description": "",
+            "url": "https://www.geaerospace.com/news/press-releases/korean-air-selects-ge-aerospace-engines-power-new-787-10s-and-777-9s"
+          }
+        ],
+        "overview": "상업용 항공기 엔진과 엔진 정비 서비스를 제공한다.",
+        "source_ids": [
+          "sc26-i-ge9x",
+          "sc26-i-ge-kal"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-JAL",
@@ -1186,6 +2581,113 @@
       "official_url": "https://www.noaa.gov/",
       "official_link_label": "공식 기관 사이트",
       "official_link_role": "organization_homepage"
+    },
+    {
+      "id": "CO-ORACLE",
+      "name": "오라클",
+      "name_en": "Oracle",
+      "country": "",
+      "role": "클라우드·데이터베이스",
+      "industries": [
+        "IND-ICT"
+      ],
+      "products": [
+        "PRD-GPU",
+        "PRD-CLOUD"
+      ],
+      "official_url": "https://www.oracle.com/corporate/",
+      "official_link_label": "공식 회사 안내",
+      "official_link_role": "official_company_page",
+      "source_ids": [
+        "sc26-tech-oracle-corporate",
+        "sc26-tech-oracle-mi300"
+      ],
+      "profile": {
+        "overview": "클라우드와 데이터베이스·기업용 소프트웨어를 제공한다. OCI에는 AMD Instinct MI300X GPU 인스턴스가 공개되어 있다.",
+        "source_ids": [
+          "sc26-tech-oracle-corporate",
+          "sc26-tech-oracle-mi300"
+        ],
+        "portfolio": [
+          {
+            "name": "OCI MI300X 인스턴스",
+            "description": "AMD Instinct MI300X 기반 베어메탈 클라우드 인스턴스.",
+            "url": "https://blogs.oracle.com/cloud-infrastructure/announcing-ga-oci-compute-amd-mi300x-gpus"
+          },
+          {
+            "name": "데이터베이스·클라우드 애플리케이션",
+            "description": "Oracle의 기업용 소프트웨어와 클라우드 사업.",
+            "url": "https://www.oracle.com/corporate/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CO-META",
+      "name": "메타",
+      "name_en": "Meta",
+      "country": "",
+      "role": "AI 모델·서비스",
+      "industries": [
+        "IND-ICT"
+      ],
+      "products": [
+        "PRD-GPU"
+      ],
+      "official_url": "https://www.meta.com/about/company-info/",
+      "source_ids": [
+        "sc26-tech-amd-2024-deployments",
+        "sc26-meta-company-directory"
+      ],
+      "profile": {
+        "overview": "AMD의 공식 회고에서 Llama 405B 모델 추론용 MI300X 사용 기업으로 명시되어 있다.",
+        "source_ids": [
+          "sc26-tech-amd-2024-deployments"
+        ],
+        "portfolio": [
+          {
+            "name": "Llama 405B",
+            "description": "AMD가 2024년 공식 회고에 사용 사례로 명시한 AI 모델.",
+            "url": "https://www.amd.com/en/blogs/2024/amd-instinct-accelerator-and-rocm-software-2024-y.html"
+          }
+        ]
+      },
+      "official_link_label": "공식 기업 소개"
+    },
+    {
+      "source_ids": [
+        "sc26-i-calpine-smud"
+      ],
+      "country": "US",
+      "official_url": "https://www.smud.org/",
+      "name": "새크라멘토 전력공사",
+      "entity_type": "public_utility",
+      "legal_name": "Sacramento Municipal Utility District",
+      "id": "CO-SMUD",
+      "name_en": "Sacramento Municipal Utility District",
+      "role": "전력 공기업",
+      "industries": [
+        "IND-POWER"
+      ],
+      "products": []
+    },
+    {
+      "legal_name": "Maersk Air Cargo",
+      "entity_type": "air_cargo_operator",
+      "scope_note": "모회사와 구분한 항공 화물 운영사.",
+      "id": "CO-MAERSK-AIRCARGO",
+      "official_url": "https://www.maersk.com/pt-br/news/articles/2024/07/12/maersk-customers-will-benefit-from-the-delivery-of-the-first-boeing",
+      "country": "DK",
+      "source_ids": [
+        "sc26-i-boeing-mac"
+      ],
+      "name": "머스크 에어 카고",
+      "name_en": "Maersk Air Cargo",
+      "role": "항공 화물 운송",
+      "industries": [
+        "IND-LOGISTICS"
+      ],
+      "products": []
     }
   ],
   "sources": [
@@ -2538,6 +4040,1015 @@
       "locator": "HBM3E memory for AI workloads",
       "snapshot_status": "downloaded",
       "raw_sha256": "91ad502ec3dd1a4f1cb4cba513c174b426d22cb077e93574ea56ba646524d0bb"
+    },
+    {
+      "id": "sc26-tech-nv-contact",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/contact/",
+      "title": "Our Locations / NVIDIA Corporate",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Our Locations / NVIDIA Corporate",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-intel-products",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/products/overview.html",
+      "title": "Intel Products / Data Center / Graphics and Accelerators",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Intel Products / Data Center / Graphics and Accelerators",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-amd-about",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/corporate.html",
+      "title": "Products: EPYC, Ryzen, Instinct",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Products: EPYC, Ryzen, Instinct",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-amd-hq",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/legal/privacy.html",
+      "title": "Privacy Notice / opening paragraph headquarters",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Privacy Notice / opening paragraph headquarters",
+      "published_at": "2026-11-16",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-dell-contact",
+      "publisher": "Dell Technologies",
+      "url": "https://www.dell.com/en-us/shop/contact-us/lp/contact-us-premier",
+      "title": "Where to find us / Corporate Address",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Where to find us / Corporate Address",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-hpe-contact",
+      "publisher": "HPE",
+      "url": "https://www.hpe.com/us/en/contact-hpe.html",
+      "title": "HPE offices and Executive Briefing Centers",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "HPE offices and Executive Briefing Centers",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-hpe-products",
+      "publisher": "HPE",
+      "url": "https://www.hpe.com/int/en/about/enterprise-technology-us.html",
+      "title": "FAQ: core offerings / HPE versus HP",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "FAQ: core offerings / HPE versus HP",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-tsmc-profile",
+      "publisher": "TSMC",
+      "url": "https://www.tsmc.com/english/aboutTSMC/company_profile",
+      "title": "Company Info / pure-play foundry and sites",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Company Info / pure-play foundry and sites",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-tsmc-contact",
+      "publisher": "TSMC",
+      "url": "https://www.tsmc.com/english/aboutTSMC/business_contacts",
+      "title": "Corporate Headquarters / New Customer Engagement",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Corporate Headquarters / New Customer Engagement",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-sk-products",
+      "publisher": "SK hynix",
+      "url": "https://product.skhynix.com/home.go",
+      "title": "Product Portfolio: DRAM / CMM / SSD / NAND storage",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Product Portfolio: DRAM / CMM / SSD / NAND storage",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-samsung-products",
+      "publisher": "Samsung Electronics",
+      "url": "https://www.samsung.com/global/sustainability/focus/products/sustainability-in-our-products/",
+      "title": "DX and DS divisions / products",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "DX and DS divisions / products",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-samsung-suppliers",
+      "publisher": "Samsung Electronics",
+      "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_Interim_Report.pdf",
+      "title": "2026 3Q Interim Report, pp.6–7, Production materials and production facilities / Key production materials",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "2026 3Q Interim Report, pp.6–7, Production materials and production facilities / Key production materials",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-amkor-products",
+      "publisher": "Amkor Technology",
+      "url": "https://amkor.com/packaging/",
+      "title": "Packaging / Laminate / System in Package / 2.5D and 3D TSV",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Packaging / Laminate / System in Package / 2.5D and 3D TSV",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-amkor-contact",
+      "publisher": "Amkor Technology",
+      "url": "https://amkor.com/contact-us/",
+      "title": "Corporate Headquarters & Business Operations / Customer Support Centers",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Corporate Headquarters & Business Operations / Customer Support Centers",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-foxconn-profile",
+      "publisher": "Hon Hai Technology Group",
+      "url": "https://www.foxconn.com/en-us/about/group-profile",
+      "title": "About Hon Hai / Services and Products",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "About Hon Hai / Services and Products",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-kinsus-products",
+      "publisher": "Kinsus Interconnect Technology",
+      "url": "https://www.kinsus.com.tw/en",
+      "title": "Products: SiP, PBGA, FCCSP, CSP, RF Module, FCBGA",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Products: SiP, PBGA, FCCSP, CSP, RF Module, FCBGA",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-kinsus-locations",
+      "publisher": "Kinsus Interconnect Technology",
+      "url": "https://www.kinsus.com.tw/en/html/global_locations/index",
+      "title": "Headquarters / Taiwan Shih-Lei Factory and other locations",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Headquarters / Taiwan Shih-Lei Factory and other locations",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-samsungsem-profile",
+      "publisher": "Samsung Electro-Mechanics",
+      "url": "https://www.samsungsem.com/global/about-us/company/overview.do",
+      "title": "Company Information / Business Areas",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Company Information / Business Areas",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-samsungsem-locations",
+      "publisher": "Samsung Electro-Mechanics",
+      "url": "https://www.samsungsem.com/global/about-us/company/location.do",
+      "title": "Global Network / R&D / Suwon Plant (HQ)",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Global Network / R&D / Suwon Plant (HQ)",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-spil-profile",
+      "publisher": "Siliconware Precision Industries",
+      "url": "https://spil.com.tw/About/Overview",
+      "title": "IC Packaging / Services / 2.5D/3D integration",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "IC Packaging / Services / 2.5D/3D integration",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-ibiden-profile",
+      "publisher": "IBIDEN",
+      "url": "https://www.ibiden.com/company/profile/info/",
+      "title": "Company Outline / Head Office / Products",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Company Outline / Head Office / Products",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-kyec-profile",
+      "publisher": "King Yuan Electronics",
+      "url": "https://kyec.com.tw/en/About/company-profile",
+      "title": "Company Profile / semiconductor testing / Test Solution",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Company Profile / semiconductor testing / Test Solution",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-kyec-locations",
+      "publisher": "King Yuan Electronics",
+      "url": "https://kyec.com.tw/en/About/Traffic",
+      "title": "Hsin-Chu Headquarters / Chu-Nan Factory / Tong-luo Factory",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Hsin-Chu Headquarters / Chu-Nan Factory / Tong-luo Factory",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-ms-facts",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/facts-about-microsoft/",
+      "title": "Corporate Address / Platforms and tools",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Corporate Address / Platforms and tools",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-amazon-business",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/what-we-do",
+      "title": "What We Do / Stores / AWS / Custom Chips / Operations",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "What We Do / Stores / AWS / Custom Chips / Operations",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-claude",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/claude",
+      "title": "Claude product overview; redirects to claude.com/product/overview",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Claude product overview; redirects to claude.com/product/overview",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-amd-2024-deployments",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/en/blogs/2024/amd-instinct-accelerator-and-rocm-software-2024-y.html",
+      "title": "2024 Year in Review / Microsoft and Meta production deployments",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "2024 Year in Review / Microsoft and Meta production deployments",
+      "published_at": "2024-12-26",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-oracle-mi300",
+      "publisher": "Oracle",
+      "url": "https://blogs.oracle.com/cloud-infrastructure/announcing-ga-oci-compute-amd-mi300x-gpus",
+      "title": "General Availability / BM.GPU.MI300X.8",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "General Availability / BM.GPU.MI300X.8",
+      "published_at": "2024-09-26",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-rainier-operational",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster",
+      "title": "Project Rainier now in use / Anthropic running workloads; updated 2025-10-29",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "locator": "Project Rainier now in use / Anthropic running workloads; updated 2025-10-29",
+      "published_at": "2025-06-24",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-samsung-hq",
+      "publisher": "Samsung Electronics",
+      "url": "https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/3755/",
+      "title": "2025 연결재무제표",
+      "locator": "연결회사의 개요 / 본점 소재지 수원",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-claude-api",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/api",
+      "title": "Claude Platform API",
+      "locator": "Messages API and tool use",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-tech-oracle-corporate",
+      "publisher": "Oracle",
+      "url": "https://www.oracle.com/corporate/",
+      "title": "About Oracle",
+      "locator": "Cloud and database business",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "published_at": null,
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Lonza",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-01",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.lonza.com/about-us",
+      "title": "About us: development and manufacturing",
+      "published_at": null,
+      "locator": "About us: development and manufacturing",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Roche",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-02",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.roche.com/about",
+      "title": "About: Pharmaceuticals and Diagnostics",
+      "published_at": null,
+      "locator": "About: Pharmaceuticals and Diagnostics",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Genentech",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-03",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.gene.com/download/pdf/Genentech-Fact-Sheet_April-2026.pdf",
+      "title": "April 2026 fact sheet: therapeutic areas",
+      "published_at": null,
+      "locator": "April 2026 fact sheet: therapeutic areas",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Boeing",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-04",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.boeing.com/company",
+      "title": "Company: commercial, defense, space and services",
+      "published_at": null,
+      "locator": "Company: commercial, defense, space and services",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Resonon",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-05",
+      "reviewed_on": "2026-12-02",
+      "url": "https://resonon.com/",
+      "title": "Homepage: hyperspectral imaging",
+      "published_at": null,
+      "locator": "Homepage: hyperspectral imaging",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Bridger Photonics",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-06",
+      "reviewed_on": "2026-12-02",
+      "url": "https://info.bridgerphotonics.com/glossary/gas-mapping-lidar",
+      "title": "Gas Mapping LiDAR: aerial methane hardware and analytics",
+      "published_at": null,
+      "locator": "Gas Mapping LiDAR: aerial methane hardware and analytics",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Weyerhaeuser",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-07",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.weyerhaeuser.com/woodproducts/",
+      "title": "Wood Products: lumber, engineered wood",
+      "published_at": null,
+      "locator": "Wood Products: lumber, engineered wood",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Sierra Pacific Industries",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-08",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.spi-ind.com/",
+      "title": "Homepage: lumber, millwork, fiber products",
+      "published_at": null,
+      "locator": "Homepage: lumber, millwork, fiber products",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Lamb Weston",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-09",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.lambweston.com/products.html",
+      "title": "Products: fries, appetizers and sides",
+      "published_at": null,
+      "locator": "Products: fries, appetizers and sides",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Pacific Seafood",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-10",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.pacificseafood.com/our-products/brands/pacific-seafood/",
+      "title": "Brand product list: salmon, cod, whiting, shellfish",
+      "published_at": null,
+      "locator": "Brand product list: salmon, cod, whiting, shellfish",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "E.C. Phillips and Son",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-11",
+      "reviewed_on": "2026-12-02",
+      "url": "https://ecphillipsalaska.com/",
+      "title": "Homepage: products, wholesale, listed locations",
+      "published_at": null,
+      "locator": "Homepage: products, wholesale, listed locations",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "ConocoPhillips",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-12",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.conocophillips.com/what-we-do/exploration-and-production/",
+      "title": "Exploration and Production: oil, gas, NGL, LNG",
+      "published_at": null,
+      "locator": "Exploration and Production: oil, gas, NGL, LNG",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Sibanye-Stillwater",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-13",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.sibanyestillwater.com/business/pgm-operations-americas/",
+      "title": "Americas PGM operations and Columbus recycling",
+      "published_at": null,
+      "locator": "Americas PGM operations and Columbus recycling",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Johnson Matthey",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-14",
+      "reviewed_on": "2026-12-02",
+      "url": "https://matthey.com/products-and-markets/pgms-and-circularity/pgm-chemicals-and-catalysts",
+      "title": "PGM chemicals and catalysts",
+      "published_at": null,
+      "locator": "PGM chemicals and catalysts",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Uniper",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-15",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.uniper.energy/our-operations/energy-sales/about-us",
+      "title": "Energy sales: electricity and natural gas",
+      "published_at": null,
+      "locator": "Energy sales: electricity and natural gas",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Vattenfall",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-16",
+      "reviewed_on": "2026-12-02",
+      "url": "https://group.vattenfall.com/our-operations/our-energy-sources/wind-power/",
+      "title": "Wind power operations",
+      "published_at": null,
+      "locator": "Wind power operations",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Matson",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-17",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.matson.com/matnav/services/alaska.html",
+      "title": "Alaska services: Tacoma, Anchorage, Kodiak, Dutch Harbor",
+      "published_at": null,
+      "locator": "Alaska services: Tacoma, Anchorage, Kodiak, Dutch Harbor",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "TOTE Maritime Alaska",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-18",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.totemaritime.com/alaska/ship-vehicles-alaska/",
+      "title": "Vehicle shipping: Tacoma-Anchorage RoRo",
+      "published_at": null,
+      "locator": "Vehicle shipping: Tacoma-Anchorage RoRo",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Alaska Railroad",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-19",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.alaskarailroad.com/freight",
+      "title": "Freight: rail, ship and truck transloading",
+      "published_at": null,
+      "locator": "Freight: rail, ship and truck transloading",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Northwest Seaport Alliance",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-profile-20",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.nwseaportalliance.com/about-us/our-organization",
+      "title": "Our Organization: Seattle/Tacoma cargo partnership",
+      "published_at": null,
+      "locator": "Our Organization: Seattle/Tacoma cargo partnership",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "GE Aerospace",
+      "review_method": "official_web_content_review",
+      "id": "sc26-i-ge9x",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.geaerospace.com/commercial/aircraft-engines/ge9x",
+      "title": "GE9X page: designed specifically for Boeing 777X",
+      "locator": "GE9X page: designed specifically for Boeing 777X",
+      "published_at": null,
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "GE Aerospace",
+      "review_method": "official_web_content_review",
+      "id": "sc26-i-ge-kal",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.geaerospace.com/news/press-releases/korean-air-selects-ge-aerospace-engines-power-new-787-10s-and-777-9s",
+      "title": "Press release: GEnx and GE9X order; GE9X MRO agreement",
+      "locator": "Press release: GEnx and GE9X order; GE9X MRO agreement",
+      "published_at": "2025-03-26",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Maersk",
+      "review_method": "official_web_content_review",
+      "id": "sc26-i-maersk-vestas-heavy",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.maersk.com/news/articles/2024/06/17/maersk-wins-a-heavy-lift-contract-from-vestas",
+      "title": "V236 powertrain heavy-lift contract; Lommel-Antwerp-Lindo route",
+      "locator": "V236 powertrain heavy-lift contract; Lommel-Antwerp-Lindo route",
+      "published_at": "2024-06-17",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Maersk",
+      "review_method": "official_web_content_review",
+      "id": "sc26-i-maersk-vestas-container",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.maersk.com/news/articles/2021/11/10/strategic-partnership-with-vestas-on-all-containerized-transport",
+      "title": "Containerised and airfreight partnership; effective 1 January 2022; non-containerised road and outbound excluded",
+      "locator": "Containerised and airfreight partnership; effective 1 January 2022; non-containerised road and outbound excluded",
+      "published_at": "2021-11-10",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "SMUD",
+      "review_method": "official_web_content_review",
+      "id": "sc26-i-calpine-smud",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.smud.org/Corporate/About-us/News-and-Media/2026/2026/SMUD-and-Calpine-extend-geothermal-power-agreement",
+      "title": "The Geysers PPA through 2042; progressive 100 to 150 MW",
+      "locator": "The Geysers PPA through 2042; progressive 100 to 150 MW",
+      "published_at": "2026-01-13",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Vestas",
+      "review_method": "official_web_content_review",
+      "id": "sc26-i-vestas-clash",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.vestas.com/en/media/company-news/2025/vestas-announces-five-orders-for-a-total-of-346-mw-c4243562",
+      "title": "UK Vattenfall Clashindarroch II row; 2027 planned delivery and commissioning",
+      "locator": "UK Vattenfall Clashindarroch II row; 2027 planned delivery and commissioning",
+      "published_at": "2025-09-30",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Maersk",
+      "review_method": "official_web_content_review",
+      "id": "sc26-i-boeing-mac",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.maersk.com/pt-br/news/articles/2024/07/12/maersk-customers-will-benefit-from-the-delivery-of-the-first-boeing",
+      "title": "MAC first Boeing777F delivery 10 July 2024; separate operating airline belonging to Maersk",
+      "locator": "MAC first Boeing777F delivery 10 July 2024; separate operating airline belonging to Maersk",
+      "published_at": "2024-07-12",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Genentech",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-gene-oceanside",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.gene.com/contact-us/visit-us/oceanside",
+      "title": "Oceanside campus: biologics drug substance manufacturing",
+      "published_at": null,
+      "locator": "Oceanside campus: biologics drug substance manufacturing",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Sierra Pacific Industries",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-spi-richfield",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.spi-ind.com/Operations/Remanufacturing",
+      "title": "Remanufacturing: Richfield California Central Distribution Center",
+      "published_at": null,
+      "locator": "Remanufacturing: Richfield California Central Distribution Center",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "Johnson Matthey",
+      "review_method": "official_search_excerpt_review",
+      "id": "sc26-i-jm-3cr",
+      "reviewed_on": "2026-12-02",
+      "url": "https://matthey.com/en/products-and-markets/pgms-and-circularity/pgm-refining-and-recycling/third-century-refining",
+      "title": "3CR: Royston construction; expected early 2028 operation",
+      "published_at": null,
+      "locator": "3CR: Royston construction; expected early 2028 operation",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "title": "Products list: RealTrim, RusticSeries, RealWood",
+      "published_at": null,
+      "publisher": "Woodtone",
+      "review_method": "official_search_excerpt_review",
+      "reviewed_on": "2026-12-02",
+      "id": "sc26-i-wood-extra-1",
+      "locator": "Products list: RealTrim, RusticSeries, RealWood",
+      "url": "https://woodtone.com/products/",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "title": "FAQ: fiber cement siding",
+      "published_at": null,
+      "publisher": "James Hardie",
+      "review_method": "official_search_excerpt_review",
+      "reviewed_on": "2026-12-02",
+      "id": "sc26-i-wood-extra-2",
+      "locator": "FAQ: fiber cement siding",
+      "url": "https://www.jameshardie.com/faq/",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "title": "International products: lumber, plywood, engineered wood",
+      "published_at": null,
+      "publisher": "Boise Cascade",
+      "review_method": "official_search_excerpt_review",
+      "reviewed_on": "2026-12-02",
+      "id": "sc26-i-wood-extra-3",
+      "locator": "International products: lumber, plywood, engineered wood",
+      "url": "https://www.bc.com/portal/international/products/",
+      "status": "reported",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "publisher": "SK hynix",
+      "url": "https://ssd.skhynix.com/about_us/",
+      "title": "About us",
+      "locator": "Address of Headquarters; lines 35–52",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot",
+      "id": "sc26-tech-more-skhynix-hq"
+    },
+    {
+      "publisher": "Samsung Electronics",
+      "url": "https://www.samsung.com/sec/ir/reports-disclosures/public-disclosure/3755/",
+      "title": "경영정보 공시 / 주주총회소집공고",
+      "locator": "2026-03-12 공고 본점소재지; lines 316–324",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot",
+      "id": "sc26-tech-more-samsung-hq"
+    },
+    {
+      "publisher": "Hon Hai Technology Group (Foxconn)",
+      "url": "https://www.foxconn.com/en-us/contact",
+      "title": "Contact Us",
+      "locator": "More contact information; lines 305–310; official indexed page labels Hon Hai Group Headquarters",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot",
+      "id": "sc26-tech-more-foxconn-contact"
+    },
+    {
+      "publisher": "Siliconware Precision Industries Co., Ltd.",
+      "url": "https://spil.com.tw/Contact",
+      "title": "Contact Us",
+      "locator": "Corporate Headquarters & Da Fong Facility / Da Fong Entrance; lines 89–108",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot",
+      "id": "sc26-tech-more-spil-hq"
+    },
+    {
+      "publisher": "Oracle Corporation",
+      "url": "https://www.oracle.com/corporate/contact/field-offices/",
+      "title": "United States Field Offices",
+      "locator": "World Headquarters / Austin; lines 330–337",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot",
+      "id": "sc26-tech-more-oracle-hq"
+    },
+    {
+      "publisher": "Meta Platforms, Inc.",
+      "url": "https://www.meta.com/legal/privacy-policy/",
+      "title": "Supplemental Meta Platforms Technologies Privacy Policy",
+      "locator": "How to contact Meta; lines 484–493",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot",
+      "id": "sc26-tech-more-meta-privacy-contact"
+    },
+    {
+      "publisher": "Anthropic PBC",
+      "url": "https://www.anthropic.com/legal/privacy",
+      "title": "Privacy Policy",
+      "locator": "9. Contact Information; lines 166–174",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot",
+      "id": "sc26-tech-more-anthropic-registered"
+    },
+    {
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-project-rainier-ai-trainium-chips-compute-cluster",
+      "title": "AWS activates Project Rainier",
+      "locator": "Sustainability at scale; line 73 names St. Joseph County, Indiana as one Project Rainier site",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "published_at": "2025-06-24",
+      "updated_at": "2025-10-29",
+      "snapshot_status": "web_review_no_local_snapshot",
+      "id": "sc26-tech-more-rainier-location"
+    },
+    {
+      "review_method": "official_web_content_review",
+      "published_at": null,
+      "locator": "Footer lines206-215: headquarters and Sancheong/Jongpo/Goseong business-site addresses",
+      "reviewed_on": "2026-12-02",
+      "url": "https://m.koreaaero.com/Ko/Default.aspx",
+      "title": "Footer lines206-215: headquarters and Sancheong/Jongpo/Goseong business-site addresses",
+      "publisher": "KAI",
+      "id": "sc26-if-kai",
+      "status": "reported"
+    },
+    {
+      "review_method": "official_web_content_review",
+      "published_at": null,
+      "locator": "Company overview lines76-92: company address and business divisions",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.koreanair.com/contents/footer/about-us/who-we-are/overview/introduce-corporation",
+      "title": "Company overview lines76-92: company address and business divisions",
+      "publisher": "Korean Air",
+      "id": "sc26-if-kal",
+      "status": "reported"
+    },
+    {
+      "review_method": "official_web_content_review",
+      "published_at": null,
+      "locator": "Alaska Processing Facilities and Locations lines26-41: Akutan and Anchorage support center",
+      "reviewed_on": "2026-12-02",
+      "url": "https://tridentseafoods.com/about-us/our-facilities-and-global-reach",
+      "title": "Alaska Processing Facilities and Locations lines26-41: Akutan and Anchorage support center",
+      "publisher": "Trident Seafoods",
+      "id": "sc26-if-trident",
+      "status": "reported"
+    },
+    {
+      "review_method": "official_search_excerpt_review",
+      "published_at": null,
+      "locator": "Our Plants: Akutan seafood production facility; pollock, cod, crab, halibut",
+      "reviewed_on": "2026-12-02",
+      "url": "https://tridentseafoods.com/about-us/our-facilities-and-global-reach/our-plants",
+      "title": "Our Plants: Akutan seafood production facility; pollock, cod, crab, halibut",
+      "publisher": "Trident Seafoods",
+      "id": "sc26-if-trident-plants",
+      "status": "reported"
+    },
+    {
+      "review_method": "official_web_content_review",
+      "published_at": null,
+      "locator": "Lines18-35: NWSA Pierce County appointment-only hand-delivery address One Sitcum Plaza",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.nwseaportalliance.com/tort-claim",
+      "title": "Lines18-35: NWSA Pierce County appointment-only hand-delivery address One Sitcum Plaza",
+      "publisher": "Northwest Seaport Alliance",
+      "id": "sc26-if-nwsa",
+      "status": "reported"
+    },
+    {
+      "review_method": "official_web_content_review",
+      "published_at": null,
+      "locator": "Contact block lines305-307: 530 Water Street Oakland CA94607",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.portofoakland.com/about/contact-us",
+      "title": "Contact block lines305-307: 530 Water Street Oakland CA94607",
+      "publisher": "Port of Oakland",
+      "id": "sc26-if-oakland",
+      "status": "reported"
+    },
+    {
+      "review_method": "official_web_content_review",
+      "published_at": null,
+      "locator": "Corporation and Executive blocks lines64-99: 327 W Ship Creek Avenue, Anchorage",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.alaskarailroad.com/corporate/contact",
+      "title": "Corporation and Executive blocks lines64-99: 327 W Ship Creek Avenue, Anchorage",
+      "publisher": "Alaska Railroad",
+      "id": "sc26-if-akrr",
+      "status": "reported"
+    },
+    {
+      "review_method": "official_search_excerpt_review",
+      "published_at": null,
+      "locator": "Office Locations page83: HQ physical address ZIP99501; Operations Center825WhitneyRoad; Seward913PortAvenue",
+      "reviewed_on": "2026-12-02",
+      "url": "https://www.alaskarailroad.com/sites/default/files/Communications/2024_Annual_Report_Final_Corrected.pdf#page=83",
+      "title": "Office Locations page83: HQ physical address ZIP99501; Operations Center825WhitneyRoad; Seward913PortAvenue",
+      "publisher": "Alaska Railroad",
+      "id": "sc26-if-akrr-report",
+      "status": "reported"
+    },
+    {
+      "id": "sc26-root-location-roche",
+      "publisher": "Roche",
+      "url": "https://www.roche.ch/en/contact",
+      "title": "Roche Switzerland contact",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-root-location-lonza",
+      "publisher": "Lonza",
+      "url": "https://www.lonza.com/about-us/our-locations/geleen-netherlands",
+      "title": "Geleen, Netherlands",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-root-location-boeing",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/features/2026/10/boeing-rolls-out-first-737-max-built-in-everett",
+      "title": "Boeing rolls out first 737 MAX built in Everett",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-root-location-boeing-renton",
+      "publisher": "Boeing",
+      "url": "https://www.boeing.com/features/2026/07/everetts-new-north-line-begins-737-production",
+      "title": "Everett new North Line begins 737 production; Renton factory reference",
+      "status": "reported",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "sc26-meta-company-directory",
+      "publisher": "Meta",
+      "url": "https://www.meta.com/about/company-info/",
+      "title": "Company Info | Meta",
+      "status": "reported",
+      "review_method": "official_search_excerpt_review",
+      "locator": "Company Info official result identifies Meta company brand; page may require regional/login access.",
+      "reviewed_on": "2026-12-02",
+      "snapshot_status": "web_review_no_local_snapshot"
     }
   ],
   "relationships": [
@@ -3178,6 +5689,229 @@
       "scope_note": "JAG Ketchikan의 계약이며 별도 JAG Alaska 계약과 합산하지 않음.",
       "contract_start": "2026-06-10",
       "contract_end": "2029-04-14"
+    },
+    {
+      "id": "SC26-AMD-MICROSOFT-MI300X",
+      "from": "CO-AMD",
+      "to": "CO-MICROSOFT",
+      "type": "component_integration",
+      "product": "AMD Instinct MI300X / Azure AI",
+      "source_ids": [
+        "sc26-tech-amd-2024-deployments"
+      ],
+      "status": "reported",
+      "valid_from": "2024-12-26",
+      "valid_to": null,
+      "realization": "historical",
+      "scope_note": "AMD의 2024년 회고가 Microsoft의 MI300X 생산 도입을 명시. 현재 계약 잔량·특정 데이터센터·단독 공급을 추정하지 않음.",
+      "product_id": "PRD-GPU",
+      "record_period": "2024"
+    },
+    {
+      "id": "SC26-AMD-META-MI300X",
+      "from": "CO-AMD",
+      "to": "CO-META",
+      "type": "component_integration",
+      "product": "AMD Instinct MI300X / Llama 405B 추론",
+      "source_ids": [
+        "sc26-tech-amd-2024-deployments"
+      ],
+      "status": "reported",
+      "valid_from": "2024-12-26",
+      "valid_to": null,
+      "realization": "historical",
+      "scope_note": "AMD의 2024년 회고가 Meta의 Llama 405B 추론용 MI300X 사용을 명시. Meta 전체 인프라·향후 공급의 독점성으로 확대하지 않음.",
+      "product_id": "PRD-GPU",
+      "record_period": "2024"
+    },
+    {
+      "id": "SC26-AMD-ORACLE-MI300X",
+      "from": "CO-AMD",
+      "to": "CO-ORACLE",
+      "type": "component_integration",
+      "product": "AMD Instinct MI300X / OCI BM.GPU.MI300X.8",
+      "source_ids": [
+        "sc26-tech-oracle-mi300"
+      ],
+      "status": "reported",
+      "valid_from": "2024-09-26",
+      "valid_to": null,
+      "realization": "available_product",
+      "scope_note": "Oracle의 일반 제공 발표가 MI300X 탑재 OCI 인스턴스를 명시. 원문 가격·최대 클러스터 크기를 거래금액·실제 납품량으로 사용하지 않음.",
+      "product_id": "PRD-GPU",
+      "record_period": null
+    },
+    {
+      "id": "SC26-MICRON-SAMSUNG-MOBILE",
+      "from": "CO-MICRON",
+      "to": "CO-SAMSUNG",
+      "type": "supply",
+      "product": "모바일용 메모리 / Samsung DX",
+      "source_ids": [
+        "sc26-tech-samsung-suppliers"
+      ],
+      "status": "reported",
+      "valid_from": null,
+      "valid_to": null,
+      "realization": "reported_company_disclosure",
+      "scope_note": "삼성전자 2026년3분기 주요 원재료 표에서 DX 모바일 메모리 공급사로 Micron을 열거. SKU·스마트폰 모델·물량·납품 공장은 특정하지 않음.",
+      "product_id": "PRD-DRAM",
+      "record_period": "2026-Q3"
+    },
+    {
+      "id": "SC26-SAMSUNGSEM-SAMSUNG-CAMERA",
+      "from": "CO-SAMSUNGSEM",
+      "to": "CO-SAMSUNG",
+      "type": "supply",
+      "product": "스마트폰용 카메라 모듈 / Samsung DX",
+      "source_ids": [
+        "sc26-tech-samsung-suppliers"
+      ],
+      "status": "reported",
+      "valid_from": null,
+      "valid_to": null,
+      "realization": "reported_company_disclosure",
+      "scope_note": "삼성전자 2026년3분기 주요 원재료 표에서 DX 카메라 모듈 공급사로 Samsung Electro-Mechanics를 열거. 단독 공급·특정 모델·물량을 추정하지 않음.",
+      "product_id": null,
+      "record_period": "2026-Q3"
+    },
+    {
+      "id": "SC26-AWS-ANTHROPIC-RAINIER",
+      "from": "CO-AWS",
+      "to": "CO-ANTHROPIC",
+      "type": "service_supply",
+      "product": "Project Rainier / Trainium2 AI 컴퓨팅",
+      "source_ids": [
+        "sc26-tech-rainier-operational"
+      ],
+      "status": "reported",
+      "valid_from": "2025-10-29",
+      "valid_to": null,
+      "realization": "operational_reported",
+      "scope_note": "Amazon의 2025-10-29 갱신 내용에서 Rainier 가동과 Anthropic 워크로드 사용을 명시. 기존 포괄 협약과 구별한 구체 시스템 기록. 기사 내 다른 칩 수/예정 수치는 충돌·범위 차이가 있어 수량으로 옮기지 않음.",
+      "product_id": "PRD-CLOUD",
+      "record_period": "2025-10-29"
+    },
+    {
+      "product": "GE9X / Boeing 777X",
+      "valid_from": null,
+      "scope_note": "777X용 엔진 설계·적용 관계. 777X 상용 운항·인도 완료 주장 아님.",
+      "id": "SC26-I-01",
+      "source_ids": [
+        "sc26-i-ge9x"
+      ],
+      "realization": "announced",
+      "valid_to": null,
+      "from": "CO-GEAERO",
+      "to": "CO-BOEING",
+      "type": "component_integration",
+      "status": "reported"
+    },
+    {
+      "product": "GEnx·GE9X 엔진",
+      "valid_from": "2025-03-26",
+      "scope_note": "엔진 주문 발표. 전량 납품 완료 아님. CFM 별도 법인 계약은 합치지 않음.",
+      "id": "SC26-I-02",
+      "source_ids": [
+        "sc26-i-ge-kal"
+      ],
+      "realization": "agreement",
+      "valid_to": null,
+      "from": "CO-GEAERO",
+      "to": "CO-KOREANAIR",
+      "type": "supply_agreement",
+      "status": "reported"
+    },
+    {
+      "product": "GE9X 엔진 MRO",
+      "valid_from": "2025-03-26",
+      "scope_note": "정비·수리·분해정비 계약 발표. 수행량을 주장하지 않음.",
+      "id": "SC26-I-03",
+      "source_ids": [
+        "sc26-i-ge-kal"
+      ],
+      "realization": "agreement",
+      "valid_to": null,
+      "from": "CO-GEAERO",
+      "to": "CO-KOREANAIR",
+      "type": "service_supply",
+      "status": "reported"
+    },
+    {
+      "product": "V236 파워트레인 중량물 운송",
+      "valid_from": "2024-06-17",
+      "scope_note": "벨기에·덴마크 프로젝트 운송 계약. 미국 북서부 노선이 아님.",
+      "id": "SC26-I-04",
+      "source_ids": [
+        "sc26-i-maersk-vestas-heavy"
+      ],
+      "realization": "agreement",
+      "valid_to": null,
+      "from": "CO-MAERSK",
+      "to": "CO-VESTAS",
+      "type": "service_supply",
+      "status": "reported"
+    },
+    {
+      "product": "풍력부품 컨테이너·항공 운송",
+      "valid_from": "2022-01-01",
+      "scope_note": "2022년 시작된 관계를 2024년 자료도 기존 운영 관계로 설명. 비컨테이너 도로·출고 운송 제외.",
+      "id": "SC26-I-05",
+      "source_ids": [
+        "sc26-i-maersk-vestas-container",
+        "sc26-i-maersk-vestas-heavy"
+      ],
+      "realization": "reported",
+      "valid_to": null,
+      "from": "CO-MAERSK",
+      "to": "CO-VESTAS",
+      "type": "service_supply",
+      "status": "reported"
+    },
+    {
+      "product": "The Geysers 지열 전력",
+      "valid_from": "2026-01-13",
+      "scope_note": "기존 PPA를 2042년까지 연장. 150MW는 점진 확대 목표이며 현재 전량 공급 단정 아님.",
+      "id": "SC26-I-06",
+      "source_ids": [
+        "sc26-i-calpine-smud"
+      ],
+      "realization": "agreement",
+      "valid_to": null,
+      "from": "CO-CALPINE",
+      "to": "CO-SMUD",
+      "type": "supply_agreement",
+      "status": "reported"
+    },
+    {
+      "product": "Clashindarroch II 터빈·AOM 서비스",
+      "valid_from": "2025-09-30",
+      "scope_note": "영국 14기 V136-4.5MW. 납품 Q2 2027·시운전 Q3 2027 예정. Nordlicht와 다른 프로젝트.",
+      "id": "SC26-I-07",
+      "source_ids": [
+        "sc26-i-vestas-clash"
+      ],
+      "realization": "planned",
+      "valid_to": null,
+      "from": "CO-VESTAS",
+      "to": "CO-VATTENFALL",
+      "type": "supply_agreement",
+      "status": "reported"
+    },
+    {
+      "product": "Boeing 777F 화물기",
+      "valid_from": "2024-07-10",
+      "scope_note": "첫 화물기 인도. 수령사 MAC와 모회사 구분. 이후 두번째 인도 계획은 완료로 바꾸지 않음.",
+      "id": "SC26-I-08",
+      "source_ids": [
+        "sc26-i-boeing-mac"
+      ],
+      "realization": "delivered",
+      "valid_to": null,
+      "from": "CO-BOEING",
+      "to": "CO-MAERSK-AIRCARGO",
+      "type": "system_delivery",
+      "status": "reported"
     }
   ],
   "products": [
@@ -3346,5 +6080,964 @@
       "IND-ICT"
     ]
   },
-  "project_industry_tags_basis": "프로젝트 조사용 사업 분류. 기존 curated 기업·시설 기능 및 공식 사이트의 사업/제품 정보에 기반. NAICS 공식 대응표·시설의 실제 생산 입증·거래 관계가 아님. 항공 운송업은 항공기 제조와 분리."
+  "project_industry_tags_basis": "프로젝트 조사용 사업 분류. 기존 curated 기업·시설 기능 및 공식 사이트의 사업/제품 정보에 기반. NAICS 공식 대응표·시설의 실제 생산 입증·거래 관계가 아님. 항공 운송업은 항공기 제조와 분리.",
+  "facilities": [
+    {
+      "facility_name": "NVIDIA Corporate",
+      "address": "2788 San Tomas Expressway, Santa Clara, CA 95051",
+      "country": "US",
+      "facility_type": "corporate_office",
+      "region_id": "US-CA-NORTH",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-nv-contact"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-NVIDIA-CORPORATE",
+      "related_company_id": "CO-NVIDIA",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "AMD Corporate Headquarters",
+      "address": "2485 Augustine Drive, Santa Clara, CA 95054",
+      "country": "US",
+      "facility_type": "corporate_office",
+      "region_id": "US-CA-NORTH",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-amd-hq"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-AMD-CORPORATE",
+      "related_company_id": "CO-AMD",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "Dell Technologies Corporate Address",
+      "address": "1 Dell Way, Round Rock, TX 78664",
+      "country": "US",
+      "facility_type": "corporate_office",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-dell-contact"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-DELL-CORPORATE",
+      "related_company_id": "CO-DELL",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "HPE WW Corporate Headquarters",
+      "address": "1701 E Mossy Oaks Rd, Spring, TX 77389",
+      "country": "US",
+      "facility_type": "corporate_office",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-hpe-contact"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-HPE-CORPORATE",
+      "related_company_id": "CO-HPE",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "HPE Roseville Office",
+      "address": "8000 Foothills Boulevard, Roseville, CA 95747",
+      "country": "US",
+      "facility_type": "office",
+      "region_id": "US-CA-NORTH",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-hpe-contact"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-HPE-ROSEVILLE",
+      "related_company_id": "CO-HPE",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "HPE San Jose Office",
+      "address": "6280 America Center Drive, San Jose, CA 95002",
+      "country": "US",
+      "facility_type": "office",
+      "region_id": "US-CA-NORTH",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-hpe-contact"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-HPE-SANJOSE",
+      "related_company_id": "CO-HPE",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "TSMC Corporate Headquarters",
+      "address": "8, Li-Hsin Rd. 6, Hsinchu Science Park, Hsinchu 300-096, Taiwan",
+      "country": "TW",
+      "facility_type": "corporate_office",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-tsmc-contact"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-TSMC-CORPORATE",
+      "related_company_id": "CO-TSMC",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "Amkor Corporate Headquarters & Business Operations",
+      "address": "2045 E. Innovation Circle, Tempe, AZ 85284",
+      "country": "US",
+      "facility_type": "corporate_office",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-amkor-contact"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-AMKOR-CORPORATE",
+      "related_company_id": "CO-AMKOR",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "Amkor San Jose Customer Support Center",
+      "address": "25 Metro Drive, Suite 700, San Jose, CA 95110",
+      "country": "US",
+      "facility_type": "customer_support_office",
+      "region_id": "US-CA-NORTH",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-amkor-contact"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-AMKOR-SANJOSE",
+      "related_company_id": "CO-AMKOR",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "Kinsus Taiwan Shih-Lei Factory (Headquarters)",
+      "address": "No.1245, Zhonghua Rd., Xinwu Dist., Taoyuan City 327, Taiwan",
+      "country": "TW",
+      "facility_type": "factory_and_corporate_office",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-kinsus-locations"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-KINSUS-SHIHLEI",
+      "related_company_id": "CO-KINSUS",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "Kinsus Taiwan Tsing-Hua Factory",
+      "address": "No.810, Zhonghua Rd., Xinwu Dist., Taoyuan City 327, Taiwan",
+      "country": "TW",
+      "facility_type": "factory",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-kinsus-locations"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-KINSUS-TSINGHUA",
+      "related_company_id": "CO-KINSUS",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "Samsung Electro-Mechanics Suwon Plant (HQ)",
+      "address": "150, Maeyeong-ro, Yeongtong-gu, Suwon-si, Gyeonggi-do, Republic of Korea",
+      "country": "KR",
+      "facility_type": "headquarters_and_rd",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-samsungsem-locations"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-SAMSUNGSEM-SUWON",
+      "related_company_id": "CO-SAMSUNGSEM",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "IBIDEN Head Office",
+      "address": "2-1 Kanda-cho, Ogaki, Gifu 503-8604, Japan",
+      "country": "JP",
+      "facility_type": "corporate_office",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-ibiden-profile"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-IBIDEN-CORPORATE",
+      "related_company_id": "CO-IBIDEN",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "KYEC Hsin-Chu Headquarters",
+      "address": "No.81, Section 2, Gongdaowu Road, Hsinchu 300, Taiwan",
+      "country": "TW",
+      "facility_type": "corporate_office",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-kyec-locations"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-KYEC-HSINCHU",
+      "related_company_id": "CO-KYEC",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "KYEC Chu-Nan Factory",
+      "address": "No.118, Chung-Hua Rd., Chu-Nan, Miao-Li 350, Taiwan",
+      "country": "TW",
+      "facility_type": "factory",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-kyec-locations"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-KYEC-CHUNAN",
+      "related_company_id": "CO-KYEC",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "KYEC Tong-luo Factory",
+      "address": "No.8, Tongke N. Rd., Tong-Luo, Miao-Li 366, Taiwan",
+      "country": "TW",
+      "facility_type": "factory",
+      "region_id": null,
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-kyec-locations"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-KYEC-TONGLUO",
+      "related_company_id": "CO-KYEC",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_name": "Microsoft Corporate Address",
+      "address": "One Microsoft Way, Redmond, WA 98052-7329",
+      "country": "US",
+      "facility_type": "corporate_office",
+      "region_id": "US-WA",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "longitude": null,
+      "coordinates": null,
+      "source_ids": [
+        "sc26-tech-ms-facts"
+      ],
+      "scope_note": "공식 주소·사업장 안내의 등록 위치. 소유권, 생산능력, 납품 공장 또는 현재 가동을 별도로 추정하지 않음.",
+      "facility_id": "FAC26-MICROSOFT-CORPORATE",
+      "related_company_id": "CO-MICROSOFT",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_id": "FAC-GENE-OCEANSIDE",
+      "country": "US",
+      "facility_type": "biologics_manufacturing",
+      "facility_name": "Genentech Oceanside",
+      "latitude": null,
+      "city": "Oceanside",
+      "longitude": null,
+      "address": "One Antibody Way, Oceanside, CA 92056",
+      "source_ids": [
+        "sc26-i-gene-oceanside"
+      ],
+      "operating_status": "listed_by_operator",
+      "scope_note": "Genentech 공식 방문 안내에 기재된 바이오의약품 사업장. Southern California로 Northern CA 집계에 포함하지 않음.",
+      "related_company_id": "CO-GENENTECH",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "region_id": "US-CA",
+      "coordinates": null,
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_id": "FAC-SPI-RICHFIELD",
+      "country": "US",
+      "facility_type": "wood_remanufacturing_distribution",
+      "facility_name": "Sierra Pacific Richfield remanufacturing",
+      "latitude": null,
+      "city": "Richfield",
+      "longitude": null,
+      "address": "Richfield, US",
+      "source_ids": [
+        "sc26-i-spi-richfield"
+      ],
+      "operating_status": "listed_by_operator",
+      "scope_note": "Northern CA 집계 경계 별도 검증 없이 합산하지 않음",
+      "related_company_id": "CO-SPI",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "region_id": "US-CA",
+      "coordinates": null,
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_id": "FAC-JM-ROYSTON-3CR",
+      "country": "UK",
+      "facility_type": "pgm_refinery",
+      "facility_name": "Johnson Matthey Third Century Refining",
+      "region": "",
+      "latitude": null,
+      "city": "Royston",
+      "longitude": null,
+      "address": "Royston, UK",
+      "source_ids": [
+        "sc26-i-jm-3cr"
+      ],
+      "operating_status": "under_construction",
+      "scope_note": "2028년 초 가동 목표; 기존 Royston 정련소와 구분",
+      "related_company_id": "CO-JM",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "region_id": null,
+      "coordinates": null,
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_id": "FAC-EC-KETCHIKAN",
+      "country": "US",
+      "facility_type": "seafood_business_site",
+      "facility_name": "E.C. Phillips Ketchikan",
+      "latitude": null,
+      "city": "Ketchikan",
+      "longitude": null,
+      "address": "1775 Tongass Ave, Ketchikan, AK 99901",
+      "source_ids": [
+        "sc26-i-profile-11"
+      ],
+      "operating_status": "listed_by_operator",
+      "scope_note": "공식 위치 목록",
+      "related_company_id": "CO-ECPHILLIPS",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "region_id": "US-AK",
+      "coordinates": null,
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_id": "FAC-EC-CRAIG",
+      "country": "US",
+      "facility_type": "seafood_business_site",
+      "facility_name": "E.C. Phillips Craig",
+      "latitude": null,
+      "city": "Craig",
+      "longitude": null,
+      "address": "101 Cold Storage Rd, Craig, AK 99921",
+      "source_ids": [
+        "sc26-i-profile-11"
+      ],
+      "operating_status": "listed_by_operator",
+      "scope_note": "공식 위치 목록",
+      "related_company_id": "CO-ECPHILLIPS",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "region_id": "US-AK",
+      "coordinates": null,
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_id": "FAC-EC-PETERSBURG",
+      "country": "US",
+      "facility_type": "seafood_business_site",
+      "facility_name": "E.C. Phillips Petersburg",
+      "latitude": null,
+      "city": "Petersburg",
+      "longitude": null,
+      "address": "301 Harbor Way, Petersburg, AK 99833",
+      "source_ids": [
+        "sc26-i-profile-11"
+      ],
+      "operating_status": "listed_by_operator",
+      "scope_note": "기존 facility ID 주소 보강; 중복 생성하지 않음",
+      "related_company_id": "CO-ECPHILLIPS",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "region_id": "US-AK",
+      "coordinates": null,
+      "geocoding_precision": "not_geocoded",
+      "status": "reported"
+    },
+    {
+      "facility_id": "FAC26-MORE-SKHYNIX-HQ",
+      "type": "corporate_office",
+      "facility_type": "corporate_office",
+      "address": "2091, Gyeongchung-daero, Bubal-eup, Icheon-si, Gyeonggi-do, Korea",
+      "country": "KR",
+      "coordinates": null,
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "sc26-tech-more-skhynix-hq"
+      ],
+      "operating_status": "listed_in_official_directory",
+      "scope_note": "본사 주소라는 공식 표시만 확인. 동일 주소의 공장 범위·가동·소유권은 추정하지 않음.",
+      "facility_name": "SK하이닉스 이천 본사",
+      "related_company_id": "CO-SKHYNIX",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": null
+    },
+    {
+      "facility_id": "FAC26-MORE-SAMSUNG-HQ",
+      "type": "corporate_office",
+      "facility_type": "corporate_office",
+      "address": "경기도 수원시 영통구 삼성로 129(매탄동)",
+      "country": "KR",
+      "coordinates": null,
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "sc26-tech-more-samsung-hq"
+      ],
+      "operating_status": "listed_in_official_directory",
+      "scope_note": "삼성전자 본점 소재지. 삼성전기와 구분하며 제조공장·가동·소유권을 추정하지 않음.",
+      "facility_name": "삼성전자 수원 본점",
+      "related_company_id": "CO-SAMSUNG",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": null
+    },
+    {
+      "facility_id": "FAC26-MORE-FOXCONN-CONTACT",
+      "type": "corporate_contact_office",
+      "facility_type": "corporate_contact_office",
+      "address": "No.2, Ziyou St., Tucheng Dist., New Taipei City 236, Taiwan",
+      "country": "TW",
+      "coordinates": null,
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "sc26-tech-more-foxconn-contact"
+      ],
+      "operating_status": "listed_in_official_directory",
+      "scope_note": "공식 그룹 Contact Us 기재 주소. 생산시설 또는 개별 계열사 운영주소라고 확장하지 않음.",
+      "facility_name": "Hon Hai Group 대만 연락사무소",
+      "related_company_id": "CO-FOXCONN",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": null
+    },
+    {
+      "facility_id": "FAC26-MORE-SPIL-HQ",
+      "type": "headquarters_and_facility",
+      "facility_type": "headquarters_and_facility",
+      "address": "No. 123, Sec. 3, Da Fong Rd., Tantzu, Taichung, 427351, Taiwan R. O. C.",
+      "country": "TW",
+      "coordinates": null,
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "sc26-tech-more-spil-hq"
+      ],
+      "operating_status": "listed_in_official_directory",
+      "scope_note": "공식 페이지의 Corporate Headquarters & Da Fong Facility 한 시설. Chung Te 입구는 별도시설로 중복계상하지 않음. 공정·가동·소유권 추정 없음.",
+      "facility_name": "SPIL 본사 및 Da Fong 사업장",
+      "related_company_id": "CO-SPIL",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": null
+    },
+    {
+      "facility_id": "FAC26-MORE-ORACLE-HQ",
+      "type": "corporate_office",
+      "facility_type": "corporate_office",
+      "address": "2300 Oracle Way, Austin, TX 78741",
+      "country": "US",
+      "coordinates": null,
+      "latitude": null,
+      "longitude": null,
+      "source_ids": [
+        "sc26-tech-more-oracle-hq"
+      ],
+      "operating_status": "listed_in_official_directory",
+      "scope_note": "현재 공식 연락처 디렉터리의 World Headquarters. Nashville 계획과 구분. 건물 소유권 추정 없음.",
+      "facility_name": "Oracle Austin 본사",
+      "related_company_id": "CO-ORACLE",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": null
+    },
+    {
+      "source_ids": [
+        "sc26-if-kai"
+      ],
+      "city": "사천시",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "ownership_status": "not_asserted",
+      "facility_name": "한국항공우주산업 사천 본사",
+      "country": "KR",
+      "longitude": null,
+      "verification_status": "reported",
+      "region": "경상남도",
+      "scope_note": "공식 홈페이지가 본사로 명시. 주소로 제조설비·생산량·소유권 추정하지 않음.",
+      "entity_id": "CO-KAI",
+      "facility_type": "headquarters_office",
+      "address": "경상남도 사천시 사남면 공단1로 78 (52529)",
+      "facility_id": "FAC-KAI-SACHEON-HQ",
+      "related_company_id": "CO-KAI",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "coordinates": null,
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": null
+    },
+    {
+      "source_ids": [
+        "sc26-if-kai"
+      ],
+      "city": "산청군",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "ownership_status": "not_asserted",
+      "facility_name": "한국항공우주산업 산청사업장",
+      "country": "KR",
+      "longitude": null,
+      "verification_status": "reported",
+      "region": "경상남도",
+      "scope_note": "공식 홈페이지 사업장 목록. 이 출처는 공정·생산품·현재 가동을 특정하지 않음.",
+      "entity_id": "CO-KAI",
+      "facility_type": "listed_business_site",
+      "address": "경상남도 산청군 금서면 친환경로 2436 (52214)",
+      "facility_id": "FAC-KAI-SANCHEONG",
+      "related_company_id": "CO-KAI",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "coordinates": null,
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": null
+    },
+    {
+      "source_ids": [
+        "sc26-if-kal"
+      ],
+      "city": "서울특별시",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "ownership_status": "not_asserted",
+      "facility_name": "대한항공 서울 본사",
+      "country": "KR",
+      "longitude": null,
+      "verification_status": "reported",
+      "region": "서울특별시",
+      "scope_note": "기업개요 주소. 항공기 제조·정비·공항 터미널 주소로 해석하지 않음.",
+      "entity_id": "CO-KOREANAIR",
+      "facility_type": "corporate_office",
+      "address": "서울특별시 강서구 하늘길 260",
+      "facility_id": "FAC-KAL-SEOUL-HQ",
+      "related_company_id": "CO-KOREANAIR",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "coordinates": null,
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": null
+    },
+    {
+      "source_ids": [
+        "sc26-if-trident",
+        "sc26-if-trident-plants"
+      ],
+      "city": "Akutan",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "ownership_status": "not_asserted",
+      "facility_name": "Trident Akutan seafood processing",
+      "country": "US",
+      "longitude": null,
+      "verification_status": "reported",
+      "region": "AK",
+      "scope_note": "공식 시설 목록과 Our Plants의 가공시설 설명. 실시간 현재 가동·처리량·소유권을 별도 추정하지 않음.",
+      "entity_id": "CO-TRIDENT",
+      "facility_type": "seafood_processing",
+      "address": "73 Trident Way, PO Box 9, Akutan, AK 99553",
+      "facility_id": "FAC-TRIDENT-AKUTAN",
+      "related_company_id": "CO-TRIDENT",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "coordinates": null,
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": "US-AK"
+    },
+    {
+      "source_ids": [
+        "sc26-if-trident"
+      ],
+      "city": "Anchorage",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "ownership_status": "not_asserted",
+      "facility_name": "Trident Anchorage Support Center",
+      "country": "US",
+      "longitude": null,
+      "verification_status": "reported",
+      "region": "AK",
+      "scope_note": "공식 명칭 Support Center. 가공공장이나 본사로 바꾸지 않음.",
+      "entity_id": "CO-TRIDENT",
+      "facility_type": "support_office",
+      "address": "717 K Street Suite 100, Anchorage, AK 99501",
+      "facility_id": "FAC-TRIDENT-ANCHORAGE-SUPPORT",
+      "related_company_id": "CO-TRIDENT",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "coordinates": null,
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": "US-AK"
+    },
+    {
+      "source_ids": [
+        "sc26-if-nwsa"
+      ],
+      "city": "Tacoma",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "ownership_status": "not_asserted",
+      "facility_name": "NWSA Tacoma claims delivery office",
+      "country": "US",
+      "longitude": null,
+      "verification_status": "reported",
+      "region": "WA",
+      "scope_note": "NWSA 청구서 예약방문 접수 주소. 본사·NWSA 소유 건물·화물 터미널로 주장하지 않음.",
+      "entity_id": "CO-NWSA",
+      "facility_type": "administrative_claims_delivery_office",
+      "address": "One Sitcum Plaza, Tacoma, WA 98421",
+      "facility_id": "FAC-NWSA-TACOMA-CLAIMS",
+      "related_company_id": "CO-NWSA",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "coordinates": null,
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": "US-WA"
+    },
+    {
+      "source_ids": [
+        "sc26-if-oakland"
+      ],
+      "city": "Oakland",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "ownership_status": "not_asserted",
+      "facility_name": "Port of Oakland administrative contact office",
+      "country": "US",
+      "longitude": null,
+      "verification_status": "reported",
+      "region": "CA",
+      "scope_note": "항만 기관 공식 연락처. 화물 터미널·부두 또는 생산시설로 해석하지 않음. Bay9와 NorthCA 중복 합산 금지.",
+      "entity_id": "CO-PORTOAKLAND",
+      "facility_type": "administrative_contact_office",
+      "address": "530 Water Street, Oakland, CA 94607",
+      "facility_id": "FAC-PORTOAKLAND-OFFICE",
+      "related_company_id": "CO-PORTOAKLAND",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "coordinates": null,
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": "US-CA-BAY9"
+    },
+    {
+      "source_ids": [
+        "sc26-if-akrr",
+        "sc26-if-akrr-report"
+      ],
+      "city": "Anchorage",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "ownership_status": "not_asserted",
+      "facility_name": "Alaska Railroad headquarters offices",
+      "country": "US",
+      "longitude": null,
+      "verification_status": "reported",
+      "region": "AK",
+      "scope_note": "공식 연차보고서 physical location의 ZIP99501 사용. 연락처 POBox ZIP99510-7500과 물리주소 구분.",
+      "entity_id": "CO-RISK-AKRR",
+      "facility_type": "headquarters_office",
+      "address": "327 W. Ship Creek Avenue, Anchorage, AK 99501",
+      "facility_id": "FAC-AKRR-ANCHORAGE-HQ",
+      "related_company_id": "CO-RISK-AKRR",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "coordinates": null,
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": "US-AK"
+    },
+    {
+      "source_ids": [
+        "sc26-if-akrr-report"
+      ],
+      "city": "Anchorage",
+      "operating_status": "listed_in_official_directory",
+      "latitude": null,
+      "ownership_status": "not_asserted",
+      "facility_name": "Alaska Railroad Operations Center",
+      "country": "US",
+      "longitude": null,
+      "verification_status": "reported",
+      "region": "AK",
+      "scope_note": "2024 연차보고서 Office Locations 목록 기준. 현재 실시간 가동·건물 소유권 주장 아님.",
+      "entity_id": "CO-RISK-AKRR",
+      "facility_type": "rail_operations_center",
+      "address": "825 Whitney Road, Anchorage, AK 99501",
+      "facility_id": "FAC-AKRR-ANCHORAGE-OPS",
+      "related_company_id": "CO-RISK-AKRR",
+      "operator_company_id": null,
+      "owner_company_id": null,
+      "association_basis": "official_company_directory",
+      "coordinates": null,
+      "status": "reported",
+      "geocoding_precision": "not_geocoded",
+      "region_id": "US-AK"
+    },
+    {
+      "facility_id": "FAC26-ROCHE-BASEL",
+      "facility_name": "Roche Basel 본사",
+      "related_company_id": "CO-ROCHE",
+      "owner_company_id": null,
+      "operator_company_id": null,
+      "facility_type": "corporate_office",
+      "address": "Grenzacherstrasse 124, 4058 Basel, Switzerland",
+      "country": "CH",
+      "region_id": null,
+      "coordinates": null,
+      "latitude": null,
+      "longitude": null,
+      "association_basis": "official_company_directory",
+      "status": "reported",
+      "operating_status": "listed_in_official_directory",
+      "source_ids": [
+        "sc26-root-location-roche"
+      ],
+      "scope_note": "공식 소재지 안내. 도시만 기재된 경우 정밀 주소·좌표를 추정하지 않으며 소유권·실시간 가동은 별도 주장하지 않음."
+    },
+    {
+      "facility_id": "FAC26-LONZA-GELEEN",
+      "facility_name": "Lonza Geleen 세포·유전자 제조 사업장",
+      "related_company_id": "CO-LONZA",
+      "owner_company_id": null,
+      "operator_company_id": null,
+      "facility_type": "biopharmaceutical_manufacturing",
+      "address": "Geleen, Netherlands",
+      "country": "NL",
+      "region_id": null,
+      "coordinates": null,
+      "latitude": null,
+      "longitude": null,
+      "association_basis": "official_company_directory",
+      "status": "reported",
+      "operating_status": "listed_in_official_directory",
+      "source_ids": [
+        "sc26-root-location-lonza"
+      ],
+      "scope_note": "공식 소재지 안내. 도시만 기재된 경우 정밀 주소·좌표를 추정하지 않으며 소유권·실시간 가동은 별도 주장하지 않음."
+    },
+    {
+      "facility_id": "FAC26-BOEING-EVERETT",
+      "facility_name": "Boeing Everett 항공기 공장",
+      "related_company_id": "CO-BOEING",
+      "owner_company_id": null,
+      "operator_company_id": null,
+      "facility_type": "aircraft_manufacturing",
+      "address": "Everett, Washington, United States",
+      "country": "US",
+      "region_id": "US-WA",
+      "coordinates": null,
+      "latitude": null,
+      "longitude": null,
+      "association_basis": "official_company_directory",
+      "status": "reported",
+      "operating_status": "listed_in_official_directory",
+      "source_ids": [
+        "sc26-root-location-boeing"
+      ],
+      "scope_note": "공식 소재지 안내. 도시만 기재된 경우 정밀 주소·좌표를 추정하지 않으며 소유권·실시간 가동은 별도 주장하지 않음."
+    },
+    {
+      "facility_id": "FAC26-BOEING-RENTON",
+      "facility_name": "Boeing Renton 항공기 공장",
+      "related_company_id": "CO-BOEING",
+      "owner_company_id": null,
+      "operator_company_id": null,
+      "facility_type": "aircraft_manufacturing",
+      "address": "Renton, Washington, United States",
+      "country": "US",
+      "region_id": "US-WA",
+      "coordinates": null,
+      "latitude": null,
+      "longitude": null,
+      "association_basis": "official_company_directory",
+      "status": "reported",
+      "operating_status": "listed_in_official_directory",
+      "source_ids": [
+        "sc26-root-location-boeing-renton"
+      ],
+      "scope_note": "공식 소재지 안내. 도시만 기재된 경우 정밀 주소·좌표를 추정하지 않으며 소유권·실시간 가동은 별도 주장하지 않음."
+    }
+  ]
 }
