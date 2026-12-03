@@ -29,3 +29,13 @@ Figma의 3개 보이는 페이지·25개 댓글과 2개 답글을 재검토한 �
 ## 복구
 
 작업 전 bytes/hash는 `runtime/phase27_20261202/before/` 및 `baseline.json`. `patches/phase_27.patch`는 이번 변경만 저장하며 원래 dirty 문서나 기존 ZIP·patch는 포함해 되돌리지 않는다. 공개 배포 롤백은 이전 gh-pages tree를 새 commit으로 배포하고 source도 이번 hunks만 되돌린다. 강제 push/reset은 사용하지 않는다.
+
+## 공개 배포 확인
+
+- 공개 URL: https://dkwl1020.github.io/KOTRA-Supply-Chain-Intelligence/
+- 실행 소스: `0b407b14715a10aa7de0136d922bd790ed6f4f60` (`codex/supply-chain-workspace`)
+- Pages artifact: `3d18ff61e59b7d34e52aab612b4096e89a86fadd` (`gh-pages`), GitHub build `built`, 익명 HTTPS 200.
+- 공개 파일 36개 전부 해당 Git blob과 bytes 일치. public-data SHA256 `b840f2a7b90fd8eed786cbf3137e6b7929e5e4ea376438601ba84a1f86db2235`.
+- 실제 공개 화면에서 홈→보잉 이슈→관계도의 보잉 기업 패널→품목→국가 흐름·앵커 이동 확인, console errors 0. 로컬 API의 이슈 5개와 과거 영향 인용도 재확인.
+- 최초 배포 활성화 재요청은 HTTP409 `GitHub Pages is already enabled`를 반환했다. 기존 gh-pages 설정을 유지한 자동 빌드가 정상 완료된 것으로 별도 확인했다.
+- 복구용 `patches/phase_27.patch` 정·역 적용 검증 완료. 개인 DB/env/원문 캐시·개인 조사 메모는 배포하지 않았고 기존 dirty 변경은 보존했다.
