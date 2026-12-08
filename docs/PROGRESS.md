@@ -1,5 +1,7 @@
 ## 2026-12-08 Phase30 공개 질문 서버·차분한 색감·리스크 강조
 
+공개 배포·리스크 UI push 완료: source154e88e / Pages c44418f /40개 공개 파일 Git bytes 일치. Cloudflare Secrets2개·AI 활성화·공개 세션/질문 전송은 확인. 실제 외부 Gemini 답변 검수는 Google503으로 미완료이며 성공으로 보고하지 않는다. validate0/371 tests OK, Node gateway10계약. 공개 PC·390px 글씨/넘침·JSON다운로드·로컬서버 종료 후 공개 접속 확인. 한도 완화·counter 초기화 없이 전역10/IP5 유지.
+
 Cloudflare Workers/SQLite Durable Object의 공개 reader 세션, 공식 근거 고정, 글로벌/IP별 호출 한도·동시 실행 제한·인용 검증·오류 처리를 구현했다. 기존 로컬 쓰기 API·운영 DB는 분리한다. 사용자 요청으로 이전503실패3건 모두 실제 재처리 성공, 공식 이슈 Gemini 브리핑8건 확보. 흰색/옅은 회색·저채도 색감, 공통 글씨 위계, 점검 이슈 강조·근거→공급망 대조→대응 흐름, 모바일 상세 넘침 보완. 초기 격리 validate0/368 tests OK, gateway9 보안 계약 통과. 공개 AI 활성화/배포 검수·외부 Linux 검수·최종 회귀는 `docs/supply_chain/PHASE30_PUBLIC_AI.md`에 구분 기록한다. 사용자 명시 승인 후 Gemini·새 세션키를 Cloudflare Secrets에 등록하고 AI_ENABLED=true로 배포했다. 실제 공개 생성은 provider timeout으로 실패했으며 정상 동작 완료로 주장하지 않는다. 외부 Linux 검증과 최종 공개 화면 검수는 진행 중이다. 기존 dirty/개인 기록 보존, 적재시점 비노출. 복구 patches/phase_30.patch.
 
 ## 2026-12-08 Phase29 Gemini 연결·관계도 가독성

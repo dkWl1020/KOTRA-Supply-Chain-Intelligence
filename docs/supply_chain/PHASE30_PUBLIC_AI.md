@@ -41,3 +41,25 @@
 - 공개 생성90초 timeout, 브라우저105초/검수115초, 동시 실행 lease120초. 실패도 한도 소진, 자동 재시도 없음. 실제 원인 추적은 안전한 단계·예외종류 코드만 반환하며 키/질문/Google 응답본문은 노출하지 않는다.
 - 리스크 질문4종(적용 조건/공급망 노출/우선 대응/부족한 근거), AI 해석→우선 대응→확인할 사항 순서, 인용 사실 접기. 실제 버튼을 눌러 질문이 채워지고 자동 호출되지 않음을 확인했다. 색감은 흰색·옅은 회색 유지.
 - 최신 exact staged mirror validate exit0 /371 tests OK(41.311초), Node gateway9 계약 포함. 운영 DB 온라인 백업 격리, stdout/stderr runtime final logs.
+
+## 최종 공개 배포·실제 검수 결과
+
+현재 공개 URL https://dkwl1020.github.io/KOTRA-Supply-Chain-Intelligence/. 실행 source `154e88ef0192a2578fcf4c5dd51283abba6b064e`, gh-pages `c44418f6e3112b5fe8e96239377d0ac2a4214eb5`, Worker version `f6074c12-bcfd-48c3-b68b-c041b8432ae4`. Worker configured=true/model gemini-3.5-flash-lite/source metadata 일치. Pages built/익명HTTPS200/공개40개 파일 모두 Git blob bytes 일치. 데이터 hash `232c5b904f72c4f75f6e63d71e89d1af5bb25d3ce6a2e1a846fa8ed5695e4585`. Secrets·개인 DB·개인 조사 메모·질문은 공개 artifact에 포함하지 않았다.
+
+완료: 공식 근거 고정 공개 서버·단기 reader 세션·한도/인용검증·브라우저 adapter·8개 저장 브리핑·리스크 중심 질문4종 및 해석→우선대응→후속확인 표시. 본문16px, 흰색/옅은 회색/저채도 유지. 공개 모바일390px에서 문서375px로 가로 넘침 없음. 공개 질문 preset→전송에서 네트워크 일일 한도429 안내 확인. 저장 Gemini 브리핑의 JSON을 실제 다운로드했고 `C:/Users/dkWl1/Downloads/kotra-gemini-analysis (2).json` 존재 확인. 로컬 검수 서버4019 종료 후 공개 페이지 reload/AI 브리핑 표시 정상. 이는 새 질문의 생성 성공과 구분한다.
+
+미완료: 다른 컴퓨터의 **새 질문→검증 통과한 Gemini 결과**. 외부 GitHub Azure Linux runner1차는 실제 응답을 받았으나 인용 불일치로 차단. claim/action별 source ID를 response schema anyOf/enum에 고정하고 중복 사용 금지 지침을 추가, 테스트10개 계약으로 검증을 강화했다. 이후 외부 요청은 Google503 혼잡으로 실패. 마지막job147709353271도503(약9초)이며 기록 `runtime/phase30_20261208/external_final.log`. 단위/모의 성공을 실서버 성공으로 대체하지 않는다. 실행 로그: https://github.com/dkWl1020/KOTRA-Supply-Chain-Intelligence/actions/runs/48060927485
+
+진단 중 Gemini2.5 Flash-Lite를 명시 선택했으나 실제 Google countTokens404는 신규 사용자 제공 종료 및3.5사용을 안내했다. 모델 목록에는2.5가 남아 있어 목록 조회만으로 사용 가능하다고 판정한 가정을 수정했다.3.5 countTokens 입력 검증200, 현재3.5로 복원. 자동 fallback·유료 업그레이드·한도 상향·counter초기화 없음. 임시 모델 설정과 수정 커밋을 삭제/역사 변경하지 않았다.
+
+정확한 소스 격리 mirror validate exit0/unittest exit0 **371 tests OK**(최신 전체45.736초;3.5동일 코드41.521초 검증도 보존). Node gateway10개 계약, Python AST/JS구문 통과. 최종 실행 파일 hash는 tested_code_manifest.json과 일치, 최종 config는 테스트한c2b0c29와 bytes 일치(check_final_code.py). 운영 core DB 온라인 백업 격리, stdout/stderr와 exit는 final 로그/push_verification.json. 운영 데이터/기존 dirty 변경 보존.
+
+자동 승인 검토는 IP 한도5→8 완화를 남용·비용 위험으로 거절했다. 실행되지 않았고5유지. 이후 배포 provenance 불일치 우려도 제기되어 실제stage3개 파일과 테스트hash를 확인한 후 커밋 내용 hash까지 검증해 해소했다. 비밀키 등록은 사용자 명시 승인을 받은 뒤 공식 stdin으로만 수행했다.
+
+### 이어서 실제 생성 검수할 절차
+
+1. 기존 전역10/UTC일·네트워크5/일 한도를 유지한다. 검수 실패도 소진되므로 당일 무한 반복 금지. UTC 다음 날00:00(로스앤젤레스 전날16:00) 이후 새 한도에서 진행 가능. 현재 실제 공개 생성 통과 미확인.
+2. capabilities configured/model/source/evidence hash를 읽는다. 공개 snapshot이 바뀌었다면 prepare_public_ai로 해당 공개 데이터만 다시 생성하고 source SHA를 맞춰 배포한다.
+3. 외부 Actions의 실패 job 한 번 재실행 또는 다른 컴퓨터에서 `python scripts/check_public_ai.py --api-origin https://kotra-public-risk-ai.dkwl1020-kotra.workers.dev --output runtime/public-ai-smoke.json`. 개인 API 키 불필요. 실제 답변·정확한 인용·admin404까지 통과해야 완료. Google503이면 오류를 보존하고 정상으로 보고하지 않는다.
+4. 별도 브라우저/네트워크에서 공개 이슈→AI 조사→적용조건/우선대응 질문→새 답변→원문→JSON 다운로드 확인. 기존 저장 브리핑과 새 생성 결과를 구분한다. 이후 문서 최상단 상태와 검수 증거를 갱신해 reviewed 파일만 push.
+5. 비활성화 필요 시 Worker AI_ENABLED=false 또는 Pages의 ai-origin 제거 후 재빌드. 로컬 쓰기 서버 공개/터널링 금지. scoped rollback은 before/hash 및 patches/phase_30.patch 사용, 사용자 dirty 전체 reset 금지.
