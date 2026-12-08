@@ -69,6 +69,16 @@ def snapshot_item(facility_db, core_db, kind, entity_id):
         if len(rows)!=len(set(selected)):raise ValueError('비교 자료 없음')
         title=f'{year} NAICS {code} 지역 비교';item={'rows':rows,'metric':metric,'naics':code,'year':int(year),'regions':selected}
         urls=[r['source_url']for r in rows]
+    elif kind=='sc_risk':
+        from .risk_analysis import analyze as risk_analyze
+        from .supply_chain_data import catalog
+        fields=entity_id.split('|')
+        if len(fields)!=3:raise ValueError('리스크 조사 대상 형식 오류')
+        data=catalog(core_db)
+        item=risk_analyze(core_db,*fields,data=data);title=item['title']+' · 리스크·대응'
+        item['relationships']=list({e['id']:e for p in item['paths'] for e in p['edges']}.values())
+        item['company_names']={n['id']:n['name'] for n in data['entities']}
+        urls=[s['url'] for s in item['sources']]+[s['url'] for e in item['relationships'] for s in e['evidence']]
     elif kind=='sc_issue':
         from .investigation import detail as issue_detail
         item=issue_detail(entity_id);title=item['title'];urls=[s['url'] for s in item['articles']]
@@ -146,6 +156,10 @@ def save(path, facility_db, core_db, data):
     with closing(connect(path)) as db, db:
         row=db.execute('SELECT id,deleted FROM research_items WHERE kind=? AND entity_id=?',(kind,entity_id)).fetchone()
         if row:
+            if data.get('refresh_snapshot') is True:
+                db.execute('UPDATE research_items SET title=?,snapshot_json=?,source_urls_json=?,deleted=0,version=version+1 WHERE id=?',
+                           (title,json.dumps(snapshot,ensure_ascii=False),json.dumps(urls),row['id']))
+                return {'id':row['id'],'existing':True,'refreshed':True}
             if row['deleted']:db.execute('UPDATE research_items SET deleted=0,version=version+1 WHERE id=?',(row['id'],))
             return {'id':row['id'],'existing':True}
         key=uuid.uuid4().hex
@@ -198,9 +212,12 @@ def create_report(path, data):
                 body+='\n\n보고 사업 분류\n'+str(snap.get('profile',{}).get('sic_description') or '미확인')
                 for candidate in snap.get('business',[])[:1]:
                     body+='\n\n공시 사업 원문 발췌 (추출 검토 중)\n'+candidate['excerpt'][:1800]
-            if row['kind']=='sc_issue':
+            if row['kind'] in ('sc_issue','sc_risk'):
                 body+='\n\n원문에서 확인한 사실\n'+'\n'.join(f['text'] for f in snap['facts'])
                 body+='\n\n시간·적용 범위\n'+snap['scope_note']
+                if snap.get('analysis_id'):body+='\n\n분석 스냅샷 '+snap['analysis_id']+' · 기준일 '+snap['as_of']
+                body+='\n\n공식 대응·조사 권고\n'+'\n'.join(a.get('action_type','analyst_recommended')+' · '+a['text']+'\n적용 조건: '+a.get('applicability',snap['scope_note']) for a in snap.get('actions',[]))
+                tables.append({'heading':row['title']+' 대응 절차','columns':['구분','조치','적용 조건'], 'rows':[[a.get('action_type','analyst_recommended'),a['text'],a.get('applicability','')] for a in snap.get('actions',[])]})
                 tables.append({'heading':row['title']+' 시간 흐름','columns':['날짜','구분','공식 기록'],
                                'rows':[[t['date'],t['kind'],t['title']] for t in snap['timeline']]})
             if row['kind'].startswith('sc_') and row['kind']!='sc_issue':

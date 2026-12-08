@@ -70,7 +70,7 @@ def load(root=ROOT, as_of=None):
                         record['days'] = (when-today).days
                         record['temporal_status'] = 'upcoming' if when>today else 'today' if when==today else 'history'
                 record['sources'] = resolve(record)
-        if not row.get('facts') or len(articles) < 2:
+        if not row.get('facts') or len({s['url'] for s in articles.values()}) < 2:
             raise ValueError('A dossier needs facts and multiple official articles')
         row['articles'] = list(articles.values())
         # Merely connecting an issue to an entity never establishes verified impact.

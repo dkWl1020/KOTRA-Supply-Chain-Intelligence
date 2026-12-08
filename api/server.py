@@ -119,6 +119,12 @@ class Handler(BaseHTTPRequestHandler):
             if method=='GET' and path=='/api/dashboard/summary':
                 from .dashboard import summary
                 return self.send(summary(db_path(),params))
+            if path=='/api/supply-chain/risk' and method=='GET':
+                from .risk_analysis import analyze as risk_analyze
+                return self.send(risk_analyze(db_path(),params.get('issue',''),params.get('company',''),params.get('product','')))
+            if path=='/api/supply-chain/risk-capabilities' and method=='GET':
+                from .risk_ai import capabilities
+                return self.send(capabilities())
             if method=='GET' and path.startswith('/api/supply-chain/'):
                 from . import supply_chain_data as sc
                 if path=='/api/supply-chain/investigation':
@@ -148,6 +154,18 @@ class Handler(BaseHTTPRequestHandler):
                 from .workspace_events import detail as event_detail
                 item=event_detail(ROOT/'runtime'/'events_v6.sqlite',params.get('id',''))
                 return self.send(item if item else {'error':'사건이 없습니다.'},200 if item else 404)
+            if path.startswith('/api/workspace/research/risk-analyses'):
+                from . import risk_jobs
+                from .risk_analysis import analyze as risk_analyze
+                risk_store=ROOT/'runtime'/'risk_ai_jobs.sqlite'
+                if method=='POST' and path=='/api/workspace/research/risk-analyses':
+                    if self.client_address[0] not in ('127.0.0.1','::1'):
+                        return self.send({'error':'AI 작업은 로컬 실행에서만 허용합니다.'},403)
+                    analysis=risk_analyze(db_path(),data.get('issue_id',''),data.get('company_id',''),data.get('product_id',''))
+                    return self.send(risk_jobs.create(risk_store,analysis,data.get('question','')),202)
+                if method=='GET' and len(path.strip('/').split('/'))==5:
+                    return self.send(risk_jobs.get(risk_store,path.rsplit('/',1)[-1]))
+                return self.send({'error':'분석 작업 경로 오류'},404)
             if path=='/api/workspace/research/analyze' and method=='POST':
                 from .research_analysis import analyze as analyze_saved_evidence
                 return self.send(analyze_saved_evidence(ROOT/'runtime'/'research.sqlite',data))

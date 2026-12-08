@@ -34,7 +34,7 @@ assert.throws(()=>ivIcs([{date:'2026-02-30'}]));console.log('OK');
 
     def test_temporal_and_source_contract(self):
         data = investigation.load(as_of='2026-12-02')
-        self.assertEqual(len(data['issues']), 5)
+        self.assertTrue({'ISS-BOEING-IAM-2024','ISS-FAA-7379-2024','ISS-MICRON-IDAHO-CAPACITY-ENERGY','ISS-CHIPS-GUARDRAILS','ISS-FDA-FOOD-TRACEABILITY'} <= {i['id'] for i in data['issues']})
         for issue in data['issues']:
             self.assertGreaterEqual(len(issue['articles']), 2)
             self.assertIsNone(issue['assessment']['level'])
@@ -96,7 +96,8 @@ assert(!html.includes('<script>'));assert(html.includes('&lt;script&gt;'));asser
             report = research.create_report(path, {'title':'테스트', 'report_type':'desk_briefing','item_ids':['a'*32]})
             saved = research.read(path, report_id=report['id'])
             self.assertIn(snap['facts'][0]['text'], saved['document']['sections'][0]['text'])
-            self.assertEqual(saved['document']['tables'][0]['rows'][0][0], '2024-11-04')
+            timeline=next(t for t in saved['document']['tables'] if '시간 흐름' in t['heading'])
+            self.assertEqual(timeline['rows'][0][0], '2024-11-04')
             self.assertGreaterEqual(len(saved['document']['citations']), 2)
 
 

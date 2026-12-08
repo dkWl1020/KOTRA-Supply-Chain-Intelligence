@@ -57,9 +57,10 @@
       "publisher": "NIST / Department of Commerce",
       "published_at": "2024-12-10",
       "url": "https://www.nist.gov/news-events/news/2024/12/department-commerce-awards-chips-incentives-micron-idaho-and-new-york",
-      "review_method": "official_web_content_review",
+      "review_method": "existing_reviewed_reference_reused",
       "id": "SRC-CORE-003",
-      "status": "verified"
+      "status": "verified",
+      "reviewed_on": "2026-12-02"
     },
     {
       "source_id": "SRC-RISK-017",
@@ -83,13 +84,14 @@
     },
     {
       "source_id": "SRC-RISK-021",
-      "title": "FSMA Final Rule: Requirements for Additional Traceability Records for Certain Foods",
+      "title": "FSMA Final Rule on Requirements for Additional Traceability Records for Certain Foods",
       "publisher": "FDA",
       "published_at": null,
       "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
-      "review_method": "official_web_content_review",
+      "review_method": "official_web_content_review_latest_compliance_date_section",
       "id": "SRC-RISK-021",
-      "status": "verified"
+      "status": "verified",
+      "reviewed_on": "2026-12-07"
     },
     {
       "source_id": "fda-traceability",
@@ -97,9 +99,224 @@
       "publisher": "FDA",
       "published_at": null,
       "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/frequently-asked-questions-fsma-food-traceability-rule",
-      "review_method": "official_web_content_review",
+      "review_method": "official_web_content_review_TI4",
       "id": "fda-traceability",
-      "status": "verified"
+      "status": "verified",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "P28-NIST-GUARDRAILS-FAQ",
+      "url": "https://www.nist.gov/chips/chips-implementation-strategies/national-security/frequently-asked-questions-preventing",
+      "title": "Frequently Asked Questions: Preventing the Improper Use of CHIPS Act Funding",
+      "publisher": "NIST / CHIPS Program Office",
+      "published_at": "2023-12-28",
+      "updated_at": "2025-10-06",
+      "reviewed_on": "2026-12-07",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "claim_locations": [
+        "Summary of the Guardrails Rule",
+        "What is a covered entity?",
+        "FAQ introductory contact and controlling-rule notice"
+      ]
+    },
+    {
+      "id": "P28-NIST-NATIONAL-SECURITY",
+      "url": "https://www.nist.gov/chips/national-security",
+      "title": "National Security",
+      "publisher": "NIST / CHIPS Program Office",
+      "published_at": "2023-09-19",
+      "updated_at": "2025-09-30",
+      "reviewed_on": "2026-12-07",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "claim_locations": [
+        "National Security Guardrails",
+        "Frequently Asked Questions"
+      ]
+    },
+    {
+      "id": "P28-IPUC-MICRON-CASE",
+      "url": "https://puc.idaho.gov/case/Details/7454",
+      "title": "IPC-E-24-44: Special contract and Schedule 28 electric service to Micron Idaho Semiconductor Manufacturing (Triton) LLC",
+      "publisher": "Idaho Public Utilities Commission",
+      "published_at": null,
+      "updated_at": "2026-07-30",
+      "reviewed_on": "2026-12-07",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "claim_locations": [
+        "Case Summary",
+        "Orders & Notices",
+        "Final approved tariffs"
+      ]
+    },
+    {
+      "id": "P28-IPUC-MICRON-ORDER37039",
+      "url": "https://lf-puc.idaho.gov/WebLink/DocView.aspx?dbid=0&id=158085",
+      "title": "Final Order No. 37039, Case IPC-E-24-44",
+      "publisher": "Idaho Public Utilities Commission",
+      "published_at": "2026-05-08",
+      "reviewed_on": "2026-12-07",
+      "status": "verified",
+      "review_method": "official_order_viewer_extracted_text",
+      "claim_locations": [
+        "Page 1: Micron wholly-owned subsidiary and electric-service contract",
+        "Pages 14 and 18: approval as modified and compliance filing"
+      ]
+    },
+    {
+      "id": "P28-IDACORP-Q2-2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/49648/000105787726000129/ida-20260630.htm",
+      "title": "IDACORP / Idaho Power quarterly report, period ended June 30, 2026",
+      "publisher": "IDACORP / Idaho Power, SEC EDGAR",
+      "published_at": null,
+      "reviewed_on": "2026-12-07",
+      "status": "verified",
+      "review_method": "official_filing_web_content_review",
+      "claim_locations": [
+        "Page 59: Large Contract Customer Rate Proceedings"
+      ]
+    },
+    {
+      "id": "P28-BIS-REMOTE-RELEASE",
+      "url": "https://media.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+      "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology",
+      "publisher": "Bureau of Industry and Security",
+      "published_at": "2026-11-16",
+      "reviewed_on": "2026-12-07",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "claim_locations": [
+        "Release body and linked Federal Register rule"
+      ]
+    },
+    {
+      "id": "P28-BIS-REMOTE-RULE",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "title": "Addressing Remote Access to Advanced Semiconductors",
+      "publisher": "BIS / Federal Register",
+      "published_at": "2026-11-19",
+      "effective_at": "2026-11-19",
+      "reviewed_on": "2026-12-07",
+      "status": "verified",
+      "review_method": "official_published_rule_web_text",
+      "claim_locations": [
+        "DATES",
+        "ADDRESSES",
+        "I. Background",
+        "15 CFR 744.24"
+      ]
+    },
+    {
+      "id": "P28-BIS-KYC",
+      "url": "https://www.bis.gov/regulations/ear/732",
+      "title": "Part 732: Steps for Using the EAR — Supplement No. 3, Know Your Customer Guidance and Red Flags",
+      "publisher": "Bureau of Industry and Security",
+      "published_at": null,
+      "observation_date": "2026-12-07",
+      "reviewed_on": "2026-12-07",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "claim_locations": [
+        "Supplement No. 3 paragraphs (a)(2), (a)(5), (a)(6)",
+        "Page banner: current from eCFR as of December 07, 2026"
+      ]
+    },
+    {
+      "id": "P28-BIS-DIVERSION-GUIDANCE",
+      "url": "https://www.bis.gov/media/documents/si-counter-diversion-industry-guidance-may-13-2025.pdf",
+      "title": "Industry Guidance to Prevent Diversion of Advanced Computing Integrated Circuits",
+      "publisher": "Bureau of Industry and Security",
+      "published_at": "2025-05-13",
+      "reviewed_on": "2026-12-07",
+      "status": "verified",
+      "review_method": "official_pdf_extracted_text_review",
+      "claim_locations": [
+        "Pages 2–3: Due Diligence Actions",
+        "Page 5: Due Diligence Best Practices"
+      ]
+    },
+    {
+      "id": "P28-FAA-CERT-20260717",
+      "title": "After Months of Safety Review, FAA Allows Boeing to Resume Issuing Certificates for New Airplanes",
+      "publisher": "FAA",
+      "published_at": "2026-07-17",
+      "url": "https://www.faa.gov/newsroom/after-months-safety-review-faa-allows-boeing-resume-issuing-certificates-new-airplanes",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "P28-OIG-AUDIT-20261120",
+      "title": "Audit Announcement: FAA’s Oversight of Aircraft Manufacturers and Suppliers",
+      "publisher": "U.S. DOT Office of Inspector General",
+      "published_at": "2026-11-20",
+      "url": "https://www.oig.dot.gov/sites/default/files/library-items/FAA%20Oversight%20of%20Aircraft%20Manufacturers%20and%20Suppliers%20Announcement%20Letter%2011-20-26.pdf",
+      "status": "verified",
+      "review_method": "official_pdf_text_review_pages_1_2",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "P28-FAA-AD-2026-15-11",
+      "title": "Airworthiness Directives; The Boeing Company Airplanes — AD 2026-15-11",
+      "publisher": "FAA / Federal Register / GPO",
+      "published_at": "2026-08-06",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-06/html/2026-15936.htm",
+      "status": "verified",
+      "review_method": "official_final_rule_web_content_review",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "P28-FAA-AD-APPLICABILITY",
+      "title": "Airworthiness Directives — Applicability and Compliance",
+      "publisher": "FAA",
+      "published_at": null,
+      "updated_at": "2025-01-21",
+      "url": "https://www.faa.gov/aircraft/air_cert/continued_operation/ad/app_comp",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "P28-FAA-SUP-GUIDANCE",
+      "title": "Suspected Unapproved Parts Program",
+      "publisher": "FAA",
+      "published_at": null,
+      "url": "https://www.faa.gov/aircraft/safety/programs/sups",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "P28-FDA-FTL",
+      "title": "Food Traceability List",
+      "publisher": "FDA",
+      "published_at": null,
+      "url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/food-traceability-list",
+      "status": "verified",
+      "review_method": "official_web_content_review_finfish_scope",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "P28-FDA-EXEMPTIONS",
+      "title": "Traceability Exemptions Flow Chart",
+      "publisher": "FDA",
+      "published_at": null,
+      "url": "https://collaboration.fda.gov/tefcv13/",
+      "status": "reported",
+      "review_method": "linked_from_official_rule_page; interactive_tool_body_not_extracted",
+      "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "P28-FDA-MEETING-20261009",
+      "title": "Challenges and Solutions in Lot-Level Food Traceability; Public Meeting",
+      "publisher": "FDA / Federal Register / GPO",
+      "published_at": "2026-10-09",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-09/html/2026-20720.htm",
+      "status": "verified",
+      "review_method": "official_notice_web_content_review_dates",
+      "reviewed_on": "2026-12-07"
     }
   ],
   "issues": [
@@ -159,14 +376,18 @@
       "calendar": [],
       "actions": [
         {
-          "text": "보잉 실적 발표에서 생산 재개와 프로그램별 경과를 비교하고 IAM 합의 원문을 함께 읽으세요.",
+          "id": "ACT-IAM-CURRENT-DELIVERY",
+          "text": "2024년 파업 기록과 현재 주문·납기 상태를 분리해 비교하세요. 당시 파업 이력을 오늘의 공급 중단으로 옮기지 말고 해당 공급사의 최신 납기 확인서를 받는 조사 항목으로 사용하세요.",
           "source_ids": [
             "SRC-RISK-001",
             "SRC-RISK-002"
-          ]
+          ],
+          "applicability": "2024년 생산 중단을 현재 조달 조사에 참고하는 사용자. 납기 확인 요청 자체는 분석자의 권고이며 과거 발표가 지시한 공식 의무가 아님",
+          "verification_url": "https://investors.boeing.com/investors/news/press-release-details/2025/Boeing-Reports-Fourth-Quarter-Results/default.aspx",
+          "action_type": "analyst_recommended"
         }
       ],
-      "scope_note": "2024년 파업 종료와 이후 실적 발표에 관한 과거 사례입니다. 분기 실적에는 파업 외 다른 요인도 포함됩니다.",
+      "scope_note": "2024년 파업 종료와 이후 실적 발표에 관한 과거 사례입니다. 분기 실적에는 파업 외 다른 요인도 포함됩니다. 기존 파업 종료·생산 재개 근거를 보존한다. 이번 공식 출처 검토에서 2026년 현재 새 파업·고객 납기 피해를 입증하는 자료를 확보하지 않았으므로 현재 경보로 변경하지 않는다.",
       "documented_historical_impacts": [
         {
           "target_type": "company",
@@ -211,6 +432,13 @@
           "source_ids": [
             "P27-FAA-0124"
           ]
+        },
+        {
+          "id": "FAA-CERT-RETURN-2026",
+          "text": "FAA는 2026년 7월 발표에서 7월 20일부터 737 MAX와 787의 생산 종료 단계 감항증명 발급 책임을 보잉에 돌려주며, 검사·감사·생산 체계 감독은 계속한다고 설명했다.",
+          "source_ids": [
+            "P28-FAA-CERT-20260717"
+          ]
         }
       ],
       "timeline": [
@@ -237,19 +465,38 @@
           "source_ids": [
             "P27-FAA-0124"
           ]
+        },
+        {
+          "date": "2026-07-17",
+          "kind": "후속 감독·인증 발표",
+          "title": "FAA, 보잉 감항증명 발급 책임 복귀와 계속되는 생산 감독 발표",
+          "source_ids": [
+            "P28-FAA-CERT-20260717"
+          ]
+        },
+        {
+          "date": "2026-07-20",
+          "kind": "후속 조치 효력",
+          "title": "FAA 발표의 감항증명 발급 책임 변경 효력일",
+          "source_ids": [
+            "P28-FAA-CERT-20260717"
+          ]
         }
       ],
       "calendar": [],
       "actions": [
         {
-          "text": "FAA 검사·정비 절차와 AD의 대상 기체·복귀 조건을 대조하세요.",
+          "id": "ACT-FAA-APPLICABILITY",
+          "text": "기체·엔진·장착품과 모델/시리즈별로 DRS에서 관련 AD를 검색하고 적용성·준수 시간을 대조하세요. FAA는 적용 대상 제품의 소유자·운영자가 해당 AD를 준수해야 한다고 안내합니다.",
           "source_ids": [
-            "SRC-RISK-004",
-            "P27-FAA-0124"
-          ]
+            "P28-FAA-AD-APPLICABILITY"
+          ],
+          "applicability": "개별 AD의 기체·부품·개조 조건에 해당하는 제품의 소유자/운영자. 제조사 이름만으로 모든 고객에게 적용 확정 불가",
+          "verification_url": "https://www.faa.gov/aircraft/air_cert/continued_operation/ad/app_comp",
+          "action_type": "official_required_if_applicable"
         }
       ],
-      "scope_note": "171대는 2024년 발표 당시 대상입니다. 적용 범위는 해당 AD의 특정 737-9 기체이며 현재 운항 중지 대수를 뜻하지 않습니다.",
+      "scope_note": "171대는 2024년 발표 당시 대상입니다. 적용 범위는 해당 AD의 특정 737-9 기체이며 현재 운항 중지 대수를 뜻하지 않습니다. 2026년 감항증명 발급 책임 변경은 2024년 모든 AD의 철회나 보잉 전체 생산 제한 해제를 뜻하지 않는다. 현재 운항중지 대수·기체별 준수 완료·현재 월 생산 상한은 이 자료로 확정하지 않는다.",
       "documented_historical_impacts": [
         {
           "target_type": "aircraft_scope",
@@ -265,16 +512,18 @@
     },
     {
       "id": "ISS-MICRON-IDAHO-CAPACITY-ENERGY",
-      "title": "마이크론 아이다호 증설과 전력 조달 계획",
-      "summary": "2022년 발표에서 Idaho Power와 Micron은 40MW 태양광 사업 협력을 설명했으며 전력구매계약 승인을 요청했다고 밝혔다.",
+      "title": "Micron Boise 신규 fab 전력 계약 승인과 증설 일정 점검",
+      "summary": "IPUC는 2026년 Micron 신규 Boise fab 전력 계약을 수정 승인했고, 사건 목록에는 승인 후 후속 명령과 승인 요금표가 등록되어 있다. 현재 정전·전력 부족을 뜻하는 자료는 아니다.",
       "status": "monitoring",
+      "temporal_basis": "계약 승인 단계는 완료; 향후 증설·실가동과 공급능력은 별도 관찰 대상.",
       "kind": "energy",
       "product_ids": [
         "PRD-DRAM",
         "PRD-POWER"
       ],
       "industry_ids": [
-        "IND-SEMI"
+        "IND-SEMI",
+        "IND-POWER"
       ],
       "company_ids": [
         "CO-MICRON",
@@ -283,6 +532,7 @@
       "region_ids": [
         "US-ID"
       ],
+      "company_link_basis": "IPUC order identifies Micron Idaho Semiconductor Manufacturing (Triton) LLC as wholly owned Micron Technology subsidiary; parent rollup is explicit, not name matching.",
       "facts": [
         {
           "fact_id": "micron-energy-plan",
@@ -296,6 +546,27 @@
           "text": "상무부는 2024년 12월 10일 아이다호·뉴욕 프로젝트를 위한 최대 61억 6,500만 달러의 CHIPS 직접 지원을 발표했다. 지급은 프로젝트 마일스톤에 연계된다.",
           "source_ids": [
             "SRC-CORE-003"
+          ]
+        },
+        {
+          "id": "micron-2026-approval",
+          "text": "IPUC의 2026년 5월 8일 Order 37039는 Micron 신규 fab 전력 서비스 협약을 수정 조건으로 승인했다.",
+          "source_ids": [
+            "P28-IPUC-MICRON-ORDER37039"
+          ]
+        },
+        {
+          "id": "micron-case-closed",
+          "text": "IPC-E-24-44 사건 페이지는 Closed 상태이며 2026년 7월 8일 후속 최종 명령과 승인 요금표를 열 수 있다.",
+          "source_ids": [
+            "P28-IPUC-MICRON-CASE"
+          ]
+        },
+        {
+          "id": "micron-load-ramp",
+          "text": "Idaho Power의 2026년 2분기 보고서는 해당 계약이 2026년부터 수년에 걸친 부하 증가를 예상한다고 설명한다.",
+          "source_ids": [
+            "P28-IDACORP-Q2-2026"
           ]
         }
       ],
@@ -315,26 +586,57 @@
           "source_ids": [
             "SRC-CORE-003"
           ]
-        }
-      ],
-      "calendar": [],
-      "actions": [
+        },
         {
-          "text": "전력 사업 발표의 승인·가동 조건과 CHIPS 지원의 프로젝트 마일스톤을 살펴보세요.",
+          "date": "2026-05-08",
+          "kind": "수정 승인",
+          "title": "IPUC 전력 서비스 협약 수정 승인",
           "source_ids": [
-            "idaho-micron-power",
-            "SRC-CORE-003"
+            "P28-IPUC-MICRON-ORDER37039"
+          ]
+        },
+        {
+          "date": "2026-07-08",
+          "kind": "후속 명령·요금표",
+          "title": "사건 목록에 후속 최종 명령과 승인 요금표 등록",
+          "source_ids": [
+            "P28-IPUC-MICRON-CASE"
           ]
         }
       ],
-      "scope_note": "40MW는 2022년 발표한 사업 계획 규모입니다. 가동 완료·현재 공급량은 이 발표로 확인되지 않습니다. CHIPS 지원액은 최대 약정 규모이며 지급 완료액과 다릅니다.",
+      "actions": [
+        {
+          "id": "micron-current-tariff",
+          "text": "조달 비용 검토에는 2022년 발전 계획이나 5월 초안 수치 대신 후속 명령·승인 요금표와 현재 계약 조건을 대조한다.",
+          "action_type": "analyst_recommended",
+          "applicability": "해당 Boise 신규 fab의 전력·증설 비용을 조사하는 경우",
+          "source_ids": [
+            "P28-IPUC-MICRON-CASE",
+            "P28-IPUC-MICRON-ORDER37039"
+          ],
+          "verification_url": "https://puc.idaho.gov/case/Details/7454"
+        },
+        {
+          "id": "micron-capacity-not-delivery",
+          "text": "승인 계약·예상 부하 증가와 실제 fab 가동·고객 납품 일정을 분리해 확인한다.",
+          "action_type": "analyst_recommended",
+          "applicability": "향후 메모리 공급 확대나 납기를 판단하는 경우",
+          "source_ids": [
+            "P28-IDACORP-Q2-2026"
+          ],
+          "verification_url": "https://www.sec.gov/Archives/edgar/data/49648/000105787726000129/ida-20260630.htm"
+        }
+      ],
+      "calendar": [],
+      "scope_note": "과거 40MW 태양광 계획은 이 전력 계약과 다른 범위다. 승인·예상 부하가 현재 전력 부족, 증설 완료, 고객 납기 지연 또는 확인된 공급량을 입증하지 않는다.",
       "documented_historical_impacts": []
     },
     {
       "id": "ISS-CHIPS-GUARDRAILS",
-      "title": "CHIPS 수혜자의 해외 투자·기술협력 제한",
-      "summary": "2023년 최종 가드레일 발표는 CHIPS 인센티브 수혜자의 우려국 반도체 제조 투자 및 특정 연구·기술 라이선싱 제한을 설명한다. 주요 제조 투자 제한은 지원일로부터 10년이다.",
+      "title": "CHIPS 수혜자의 해외 투자·기술협력 가드레일",
+      "summary": "CHIPS 협약을 체결한 수혜자의 해외 투자·기술협력에는 가드레일이 적용된다. Micron은 기존 지원 발표에 따른 조사 연결이며, 위반이나 공급 중단이 확인된 것은 아니다.",
       "status": "monitoring",
+      "temporal_basis": "현재 공개 FAQ와 국가안보 안내의 검토 맥락. 개별 협약의 시작·종료와 조건은 별도.",
       "kind": "policy",
       "product_ids": [
         "PRD-DRAM",
@@ -347,6 +649,8 @@
         "CO-MICRON"
       ],
       "region_ids": [],
+      "geography_scope": "US_federal_award_recipient_policy",
+      "company_link_basis": "Documented award recipient context from existing SRC-CORE-003; not an applicability adjudication for a specific transaction.",
       "facts": [
         {
           "fact_id": "chips-guardrails",
@@ -360,6 +664,21 @@
           "text": "Micron의 2024년 CHIPS 지원 발표는 기업별 조사에 연결할 근거가 되지만 특정 거래의 규정 위반을 입증하지 않는다.",
           "source_ids": [
             "SRC-CORE-003"
+          ]
+        },
+        {
+          "id": "chips-covered",
+          "text": "NIST FAQ는 상무부와 CHIPS 협약을 맺은 covered entity에 Guardrails Rule이 적용된다고 설명한다.",
+          "source_ids": [
+            "P28-NIST-GUARDRAILS-FAQ"
+          ]
+        },
+        {
+          "id": "chips-expansion-notification",
+          "text": "우려국 제조 역량의 실질 확장에 해당할 수 있는 계획 거래는 해당 수혜자·계열그룹의 통지 검토 대상이며, 일부 예외와 기술협력 제한도 있다.",
+          "source_ids": [
+            "P28-NIST-GUARDRAILS-FAQ",
+            "P28-NIST-NATIONAL-SECURITY"
           ]
         }
       ],
@@ -379,21 +698,52 @@
           "source_ids": [
             "SRC-CORE-003"
           ]
-        }
-      ],
-      "calendar": [],
-      "actions": [
+        },
         {
-          "text": "NIST 가드레일 원문과 FAQ에서 우려국 투자·연구·라이선싱 범위를 확인하세요.",
+          "date": "2025-10-06",
+          "kind": "FAQ 갱신",
+          "title": "NIST 가드레일 FAQ의 표시 갱신일",
           "source_ids": [
-            "SRC-RISK-017",
-            "SRC-RISK-018",
-            "SRC-CORE-003"
+            "P28-NIST-GUARDRAILS-FAQ"
           ]
         }
       ],
-      "scope_note": "수혜 기업의 정책 조사 맥락입니다. 특정 거래의 규정 위반이나 공급 중단을 뜻하지 않으며 계약별 적용 기간은 별도입니다.",
-      "documented_historical_impacts": []
+      "actions": [
+        {
+          "id": "chips-scope-check",
+          "text": "협약 당사자·계열 범위와 계획 투자/공동연구/라이선스의 대상국·기술을 대조한다.",
+          "action_type": "analyst_recommended",
+          "applicability": "CHIPS 협약을 체결한 수혜자 또는 관련 계열의 해당 거래 검토",
+          "source_ids": [
+            "P28-NIST-GUARDRAILS-FAQ"
+          ],
+          "verification_url": "https://www.nist.gov/chips/chips-implementation-strategies/national-security/frequently-asked-questions-preventing"
+        },
+        {
+          "id": "chips-notify",
+          "text": "해당하는 계획 significant transaction은 규칙·협약에 따른 상무부 통지 절차를 확인한다.",
+          "action_type": "official_required_if_applicable",
+          "applicability": "우려국의 반도체 제조 역량 실질 확장과 관련될 수 있는 수혜자·계열 거래",
+          "source_ids": [
+            "P28-NIST-GUARDRAILS-FAQ"
+          ],
+          "verification_url": "https://www.nist.gov/chips/chips-implementation-strategies/national-security/frequently-asked-questions-preventing"
+        },
+        {
+          "id": "chips-ask-cpo",
+          "text": "개별 상황의 규칙 적용 질문은 FAQ에 안내된 CHIPS Program Office 연락 경로를 이용한다.",
+          "action_type": "official_guidance",
+          "applicability": "규칙과 FAQ로 거래별 범위가 명확하지 않은 경우",
+          "source_ids": [
+            "P28-NIST-GUARDRAILS-FAQ"
+          ],
+          "verification_url": "https://www.nist.gov/chips/chips-implementation-strategies/national-security/frequently-asked-questions-preventing"
+        }
+      ],
+      "calendar": [],
+      "scope_note": "특정 기업의 규정 위반·공급 중단·지원금 회수는 확인하지 않았다. FAQ의 OMB 만료일을 규정 종료일로 사용하지 않는다.",
+      "documented_historical_impacts": [],
+      "scope_type": "national_policy_context"
     },
     {
       "id": "ISS-FDA-FOOD-TRACEABILITY",
@@ -425,6 +775,20 @@
           "source_ids": [
             "fda-traceability"
           ]
+        },
+        {
+          "id": "FDA-FTL-FISH-SCOPE",
+          "text": "FDA FTL에는 명태·대구·연어 등을 예로 든 어류 범주가 있으며 식품의 형태와 예외에 따라 범위가 달라집니다. 산업이나 기업 이름만으로 모든 수산가공품의 의무를 확정하지 않습니다.",
+          "source_ids": [
+            "P28-FDA-FTL"
+          ]
+        },
+        {
+          "id": "FDA-COMMENT-CLOSED-20261206",
+          "text": "2026년 로트 단위 추적 공청회는 11월 6일로 공고됐고 관련 의견 제출 기한은 12월 6일이었습니다. 검토일인 12월 7일에는 두 날짜 모두 과거 일정입니다.",
+          "source_ids": [
+            "P28-FDA-MEETING-20261009"
+          ]
         }
       ],
       "timeline": [
@@ -434,6 +798,22 @@
           "title": "FDA FAQ는 준수일을 2028년 7월 20일로 연장하는 제안과, 같은 날 이전 집행을 하지 말라는 의회 지시를 구분한다. FDA는 의회 지시를 따르겠다고 설명한다.",
           "source_ids": [
             "fda-traceability"
+          ]
+        },
+        {
+          "date": "2026-11-06",
+          "kind": "과거 설명회 일정",
+          "title": "FDA 로트 단위 식품 추적 공청회 공고상 개최일",
+          "source_ids": [
+            "P28-FDA-MEETING-20261009"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "kind": "종료된 의견 제출 기한",
+          "title": "FDA 로트 단위 추적 공청회 의견 제출 마감(미 동부시각)",
+          "source_ids": [
+            "P28-FDA-MEETING-20261009"
           ]
         }
       ],
@@ -451,15 +831,329 @@
       ],
       "actions": [
         {
-          "text": "FDA의 FTL 목록·사업상 역할·예외와 FAQ의 집행 기준을 대조하세요.",
+          "id": "ACT-FOOD-SCOPE",
+          "text": "취급 식품이 FTL의 형태·범주에 해당하는지 확인한 다음 FDA 면제 판단 도구에서 사업상 역할과 예외를 점검하세요.",
           "source_ids": [
             "SRC-RISK-021",
+            "P28-FDA-FTL",
+            "P28-FDA-EXEMPTIONS"
+          ],
+          "applicability": "FTL 식품을 제조·가공·포장·보관하는 주체에 대한 적용성 점검. 개별 사업자 적용 판정은 아직 수행하지 않음",
+          "verification_url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/food-traceability-list",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT-FOOD-RECORDS",
+          "text": "대상 사업자는 자신이 수행하는 중요 추적사건(CTE)과 필요한 핵심 데이터(KDE), 추적 계획을 원문에 맞춰 정리하세요. FDA 안내는 필요 시 자료를 24시간 또는 FDA가 동의한 합리적 시간 안에 제공하는 요구를 설명합니다.",
+          "source_ids": [
+            "SRC-RISK-021"
+          ],
+          "applicability": "규칙 적용 대상이며 해당 기록 요구/예외에 해당하는 경우. 현재 집행 유예 기준과 구분하여 준비할 내용",
+          "verification_url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
+          "action_type": "official_required_if_applicable"
+        },
+        {
+          "id": "ACT-FOOD-PARTNERS",
+          "text": "공급망 파트너의 기록 방식과 정보 전달 방식을 대조해 추적 정보를 어떻게 공유할지 협의하세요.",
+          "source_ids": [
+            "SRC-RISK-021"
+          ],
+          "applicability": "FTL 관련 거래 파트너와 추적 기록 준비를 진행하는 사업자",
+          "verification_url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT-FOOD-DATE",
+          "text": "일정에는 2028년 7월 20일을 ‘이 날짜 이전 집행 금지 기준’으로 유지하고, 준수일 연장 최종화 여부는 FAQ와 후속 최종 규칙을 함께 추적하세요.",
+          "source_ids": [
             "fda-traceability"
+          ],
+          "applicability": "준수일과 집행 기준을 구분해 관리하는 조사/일정 담당자",
+          "verification_url": "https://www.fda.gov/food/food-safety-modernization-act-fsma/frequently-asked-questions-fsma-food-traceability-rule",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "scope_note": "2028년 7월 20일은 FAQ의 의회 지시에 따른 집행 금지 기준입니다. 준수일 연장은 제안으로 설명되어 있습니다. 식품 종류·사업상 역할·예외에 따라 대상이 달라집니다. 2026-12-07 재검토에서도 FAQ TI.4는 준수일 연장을 제안으로, 같은 2028년 날짜 이전 집행금지는 의회 지시로 구분한다. 메인 페이지 Getting Started 부분에는 종전 2026-01-20 문구가 남아 있으므로 최신 Compliance Date 절과 FAQ 및 후속 법령을 우선 대조한다. FDA 면제 도구 링크는 공식 페이지에서 확인했지만 동적 도구 내부의 전체 분기 검증은 미수행.",
+      "documented_historical_impacts": [],
+      "scope_type": "national_policy_context"
+    },
+    {
+      "id": "ISS-BIS-REMOTE-ACCESS-2026",
+      "title": "첨단 반도체의 해외 데이터센터 원격 접근 통제 개정",
+      "summary": "BIS의 2026년 11월 규칙은 특정 첨단 반도체와 해외 데이터센터 원격 접근에 관한 수출통제를 개정했다. 제품·최종사용자·거래별 범위를 점검할 정책 이슈다.",
+      "status": "monitoring",
+      "temporal_basis": "2026-11-19 시행; 2027-01-19 의견 제출 기한. 개별 거래의 허가 필요성·위반은 미판정.",
+      "kind": "policy",
+      "product_ids": [
+        "PRD-GPU",
+        "PRD-CLOUD"
+      ],
+      "industry_ids": [
+        "IND-SEMI",
+        "IND-ICT"
+      ],
+      "company_ids": [],
+      "region_ids": [],
+      "geography_scope": "US_export_controls_with_overseas_transaction_conditions",
+      "company_link_basis": "No named company is designated as directly affected. Existing GPU/cloud companies may be shown only as product-context research candidates, not violations or proven supply disruption.",
+      "facts": [
+        {
+          "id": "bis-remote-rule",
+          "text": "BIS는 해외 데이터센터의 원격 컴퓨팅 접근을 다루는 규칙을 발표했으며 공표 원문은 시행일을 2026년 11월 19일로 정한다.",
+          "source_ids": [
+            "P28-BIS-REMOTE-RELEASE",
+            "P28-BIS-REMOTE-RULE"
+          ]
+        },
+        {
+          "id": "bis-superseded-diffusion",
+          "text": "이번 규칙은 기존 AI Diffusion Rule 규정의 폐지를 공식화한다. 과거 해당 규칙의 국가별 제한을 현행으로 단정해서는 안 된다.",
+          "source_ids": [
+            "P28-BIS-REMOTE-RULE"
           ]
         }
       ],
-      "scope_note": "2028년 7월 20일은 FAQ의 의회 지시에 따른 집행 금지 기준입니다. 준수일 연장은 제안으로 설명되어 있습니다. 식품 종류·사업상 역할·예외에 따라 대상이 달라집니다.",
-      "documented_historical_impacts": []
+      "timeline": [
+        {
+          "date": "2026-11-16",
+          "kind": "발표",
+          "title": "BIS 개정 규칙 보도자료",
+          "source_ids": [
+            "P28-BIS-REMOTE-RELEASE"
+          ]
+        },
+        {
+          "date": "2026-11-19",
+          "kind": "시행",
+          "title": "첨단 반도체 원격 접근 규칙 시행",
+          "source_ids": [
+            "P28-BIS-REMOTE-RULE"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "bis-classification-end-use",
+          "text": "품목 분류·성능·수출/재수출/이전 경로, 데이터센터와 최종사용자·최종모회사·용도를 원문 적용 요건과 대조한다.",
+          "action_type": "analyst_recommended",
+          "applicability": "EAR 적용 가능 첨단 컴퓨팅 품목 또는 관련 데이터센터 거래",
+          "source_ids": [
+            "P28-BIS-REMOTE-RULE",
+            "P28-BIS-KYC"
+          ],
+          "verification_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+        },
+        {
+          "id": "bis-customer-diligence",
+          "text": "BIS 지침에 따라 고객 소유구조·최종사용자/용도·데이터센터 운영 인프라를 점검하고 관련 인증 정보를 요청하는 방안을 검토한다.",
+          "action_type": "official_guidance",
+          "applicability": "첨단 IC 또는 이를 포함한 제품의 신규 고객·IaaS 제공자에 대한 실사",
+          "source_ids": [
+            "P28-BIS-DIVERSION-GUIDANCE"
+          ],
+          "verification_url": "https://www.bis.gov/media/documents/si-counter-diversion-industry-guidance-may-13-2025.pdf"
+        },
+        {
+          "id": "bis-unresolved-red-flag",
+          "text": "조사 후에도 red flag 우려가 해소되지 않으면 거래를 삼가거나 관련 정보를 BIS에 제출하고 지침을 기다리라는 KYC 안내를 따른다.",
+          "action_type": "official_guidance",
+          "applicability": "실제 거래의 수상한 정황이 확인되고 실사로도 해소되지 않은 경우",
+          "source_ids": [
+            "P28-BIS-KYC"
+          ],
+          "verification_url": "https://www.bis.gov/regulations/ear/732"
+        }
+      ],
+      "calendar": [
+        {
+          "id": "DATE-BIS-REMOTE-COMMENTS-20270119",
+          "date": "2027-01-19",
+          "kind": "의견 제출 마감",
+          "title": "첨단 반도체 원격 접근 규칙 의견 제출 마감",
+          "scope_note": "자발적 의견 제출 일정. 모든 기업의 준수 유예/허가 마감으로 해석하지 않는다. Docket BIS-2026-0628, RIN 0694-AK50.",
+          "source_ids": [
+            "P28-BIS-REMOTE-RULE"
+          ]
+        }
+      ],
+      "scope_note": "정책 변경에 대한 검토 이슈이며 NVIDIA·Micron 등의 위반·현재 공급 중단을 주장하지 않는다. 단순 DRAM/HBM 이름이나 동일 산업만으로 개별 ECCN·허가 적용을 확정하지 않는다.",
+      "documented_historical_impacts": [],
+      "scope_type": "national_policy_context"
+    },
+    {
+      "id": "ISS-FAA-SUPPLIER-OVERSIGHT-2026",
+      "title": "항공기 제조사·공급사 품질보증 감독 감사",
+      "summary": "미 교통부 OIG가 제조사 품질보증 체계와 국내·해외 공급사에 대한 FAA 감독 효과를 평가하는 감사를 발표했습니다.",
+      "status": "monitoring",
+      "kind": "safety",
+      "company_ids": [
+        "CO-BOEING"
+      ],
+      "product_ids": [
+        "PRD-AIRCRAFT",
+        "PRD-AERO"
+      ],
+      "industry_ids": [
+        "IND-AERO"
+      ],
+      "region_ids": [],
+      "entity_link_basis": "Boeing is specifically named as historical oversight context; no current supplier violation or affected site is identified.",
+      "facts": [
+        {
+          "id": "OIG-AUDIT-OBJECTIVE",
+          "text": "2026년 11월 20일 OIG는 항공기 제조사의 국내·해외 공급사 품질보증 체계에 대한 FAA 감독 효과를 평가하는 감사를 발표했습니다.",
+          "source_ids": [
+            "P28-OIG-AUDIT-20261120"
+          ]
+        },
+        {
+          "id": "OIG-PAH-SCOPE",
+          "text": "감사 문서는 생산승인 보유자(PAH)가 공급받는 부품·서비스의 요구조건 적합성을 보장하고 FAA가 이를 감독하는 구조를 설명합니다. 감사 착수는 개별 공급사의 새 위반 확정과 다릅니다.",
+          "source_ids": [
+            "P28-OIG-AUDIT-20261120"
+          ]
+        },
+        {
+          "id": "FAA-SUP-SIGNS",
+          "text": "FAA는 식별·서류·외관 등의 이상을 의심 부품 조사 단서로 안내하며, 의심과 최종 미승인 판정은 구분합니다.",
+          "source_ids": [
+            "P28-FAA-SUP-GUIDANCE"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-20",
+          "kind": "감사 발표",
+          "title": "DOT OIG, 제조사·공급사 감독 감사 목적 발표",
+          "source_ids": [
+            "P28-OIG-AUDIT-20261120"
+          ]
+        }
+      ],
+      "calendar": [],
+      "planned_period_note": "PDF는 감사를 다음 달(2026년 12월)에 시작할 계획이라고 설명한다. 정확한 날짜와 실제 착수/완료 여부는 해당 문서로 확인되지 않아 임의 일자를 달력에 넣지 않는다.",
+      "actions": [
+        {
+          "id": "ACT-SUP-QUARANTINE",
+          "text": "미승인 부품이 의심되는 경우 FAA 지침에 따라 해당 부품을 격리하고 설치·변형·폐기·반송을 보류하세요. 구매·운송·적합성·감항성 서류와 식별 사진을 보존하세요.",
+          "source_ids": [
+            "P28-FAA-SUP-GUIDANCE"
+          ],
+          "applicability": "실제로 미승인 부품이 의심되는 부품을 발견한 공급자·소유자·정비 관계자. 일반 감사 기사만으로 모든 재고를 격리하라는 뜻이 아님",
+          "verification_url": "https://www.faa.gov/aircraft/safety/programs/sups",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT-SUP-REPORT",
+          "text": "의심 부품의 품명·부품/일련번호·공급처·서류·이상 사유를 정리해 FAA Hotline의 Form 8120-11 신고 절차를 확인하세요.",
+          "source_ids": [
+            "P28-FAA-SUP-GUIDANCE"
+          ],
+          "applicability": "FAA SUP 분류에 해당하는 의심 사유가 있을 때. 단순 배송 손상·원자재 등 다른 사례와 구분 필요",
+          "verification_url": "https://www.faa.gov/aircraft/safety/programs/sups",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT-AERO-QA-CHECK",
+          "text": "거래하는 PAH·고객의 품질 요구조건과 보유 적합성 기록을 대조하고, 이 감사가 특정 거래에 새 요구를 만들었는지 고객 품질 담당자에게 확인하세요.",
+          "source_ids": [
+            "P28-OIG-AUDIT-20261120"
+          ],
+          "applicability": "항공기 부품/서비스 공급망 조사 담당자. 이 문서 자체가 신규 공통 납품 의무를 부과한다는 뜻은 아님",
+          "verification_url": "https://www.oig.dot.gov/sites/default/files/library-items/FAA%20Oversight%20of%20Aircraft%20Manufacturers%20and%20Suppliers%20Announcement%20Letter%2011-20-26.pdf",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "전국 단위의 감독·품질보증 조사 맥락입니다. 신규 운항 중지·공장 중단·납품 지연·위반 업체 명단이 확인된 사건으로 표현하지 않습니다. 기존 기업 관계로 연결된 회사는 조사 후보일 뿐 감사 대상/피해 회사로 확정하지 않습니다.",
+      "scope_type": "national_policy_context"
+    },
+    {
+      "id": "ISS-FAA-737-STRUCTURE-2026",
+      "title": "특정 737 MAX 기체의 동체 보수·검사 적용성 점검",
+      "summary": "AD 2026-15-11은 특정 737-8·737-9·737-8200 기체의 기존 동체 보수 검사와 조건별 후속 조치를 규정했습니다.",
+      "status": "monitoring",
+      "kind": "safety",
+      "company_ids": [
+        "CO-BOEING"
+      ],
+      "product_ids": [
+        "PRD-AIRCRAFT"
+      ],
+      "industry_ids": [
+        "IND-AERO"
+      ],
+      "region_ids": [],
+      "entity_link_basis": "Boeing is the type certificate holder/manufacturer named in the rule. No existing catalog customer is verified to operate an affected individual aircraft.",
+      "facts": [
+        {
+          "id": "AD2026-SCOPE",
+          "text": "2026년 8월 공표된 AD 2026-15-11은 Boeing 요구문서 737-53A1408 RB에 식별된 특정 737-8·737-9·737-8200 기체를 대상으로 합니다.",
+          "source_ids": [
+            "P28-FAA-AD-2026-15-11"
+          ]
+        },
+        {
+          "id": "AD2026-ACTION",
+          "text": "이 규칙은 기존 동체 보수 여부 검사와 해당 조건의 추가 조치를 규정하며 효력일을 2026년 9월 10일로 명시합니다. 회사 전체 또는 모든 737의 즉각 운항 중지를 뜻하지 않습니다.",
+          "source_ids": [
+            "P28-FAA-AD-2026-15-11"
+          ]
+        },
+        {
+          "id": "FAA-AD-OWNER-SCOPE",
+          "text": "FAA의 적용성 안내는 모델/시리즈 및 장착품·개조 조건을 대조하고 각 AD가 정한 준수 시간을 확인하도록 설명합니다.",
+          "source_ids": [
+            "P28-FAA-AD-APPLICABILITY"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-08-06",
+          "kind": "최종 규칙 공표",
+          "title": "AD 2026-15-11 공표",
+          "source_ids": [
+            "P28-FAA-AD-2026-15-11"
+          ]
+        },
+        {
+          "date": "2026-09-10",
+          "kind": "효력일",
+          "title": "AD 2026-15-11 공표상 효력일",
+          "source_ids": [
+            "P28-FAA-AD-2026-15-11"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT-AD-TAIL-CHECK",
+          "text": "담당 정비·감항성 관리자가 해당 기체가 요구문서의 적용 범위에 들어가는지 대조하고, 해당되는 검사·조치를 AD의 준수 시간과 승인 절차에 따라 관리하세요.",
+          "source_ids": [
+            "P28-FAA-AD-2026-15-11",
+            "P28-FAA-AD-APPLICABILITY"
+          ],
+          "applicability": "AD의 특정 기체/수리 상태에 해당하는 소유자·운영자. 사용자 회사의 기체/정비 기록이 없어 적용 여부와 완료 여부는 미판정",
+          "verification_url": "https://www.govinfo.gov/content/pkg/FR-2026-08-06/html/2026-15936.htm",
+          "action_type": "official_required_if_applicable"
+        },
+        {
+          "id": "ACT-AD-CURRENCY",
+          "text": "조달·납기 판단에 사용하기 전에 FAA DRS에서 후속 개정·대체 AD와 해당 기체의 준수 기록을 확인하세요. 개별 검사 소요일이나 납기 지연은 운영 자료 없이 추정하지 마세요.",
+          "source_ids": [
+            "P28-FAA-AD-APPLICABILITY"
+          ],
+          "applicability": "이 규칙을 공급망 조사에 연결하는 담당자. 법적 최신성은 개별 DRS 검토에서 재확인해야 함",
+          "verification_url": "https://www.faa.gov/aircraft/air_cert/continued_operation/ad/app_comp",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "확인 범위는 공표된 최종 규칙과 FAA 일반 적용 안내입니다. 2026-12-07 현재 모든 후속 AD·AMOC·개별 기체 상태를 전수 확인한 것은 아닙니다. 보잉 고객·한국 기업에 대한 납기 피해나 해당 기체 보유를 기업 관계만으로 확정하지 않습니다.",
+      "scope_type": "national_policy_context"
     }
   ]
 }
