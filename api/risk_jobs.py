@@ -52,7 +52,7 @@ def create(path, analysis, question, asynchronous=True, runner=None):
         raise ValueError(config['message'])
     body=risk_ai.payload(analysis,question)
     recover(path)
-    digest=hashlib.sha256(json.dumps({'analysis':analysis['input_sha256'],'question':question.strip(),'model':body['model']},sort_keys=True).encode()).hexdigest()
+    digest=hashlib.sha256(json.dumps({'analysis':analysis['input_sha256'],'question':question.strip(),'model':body['model'],'target':risk_ai.target()},sort_keys=True).encode()).hexdigest()
     now=datetime.now(timezone.utc);today=now.date().isoformat()
     with _write_lock, closing(_connect(path)) as db, db:
         db.execute('BEGIN IMMEDIATE')
@@ -65,6 +65,9 @@ def create(path, analysis, question, asynchronous=True, runner=None):
             raise ValueError('분석 대기열이 가득 찼습니다.')
         identifier=uuid.uuid4().hex
         db.execute('INSERT INTO risk_ai_jobs VALUES(?,?,?,?,?,?,?,?,?)',(identifier,digest,'queued',now.isoformat(),today,json.dumps(analysis,ensure_ascii=False),question.strip(),None,None))
+    if runner is None:
+        request_target=risk_ai.target()
+        runner=lambda a,q:risk_ai.run(a,q,expected_target=request_target)
     if asynchronous:
         _workers.submit(execute,path,identifier,runner)
     else:

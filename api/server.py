@@ -125,6 +125,11 @@ class Handler(BaseHTTPRequestHandler):
             if path=='/api/supply-chain/risk-capabilities' and method=='GET':
                 from .risk_ai import capabilities
                 return self.send(capabilities())
+            if path=='/api/supply-chain/risk-briefing' and method=='GET':
+                from .risk_analysis import analyze as risk_brief_analyze
+                from .risk_briefings import bundle
+                analysis=risk_brief_analyze(db_path(),params.get('issue',''))
+                return self.send({'briefing':bundle({analysis['issue_id']:analysis}).get(analysis['issue_id'])})
             if method=='GET' and path.startswith('/api/supply-chain/'):
                 from . import supply_chain_data as sc
                 if path=='/api/supply-chain/investigation':

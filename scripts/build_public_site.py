@@ -15,6 +15,7 @@ from api.supply_chain_events import activity, calendar, detail
 from api.workspace_geography import boundary
 from api.investigation import load as investigation
 from api.risk_analysis import bundle as risk_bundle
+from api.risk_briefings import bundle as ai_briefings
 from api.product_intelligence import trade, HS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -78,9 +79,10 @@ def build(destination, base_path='/KOTRA-Supply-Chain-Intelligence/', api_origin
     calendar_ids = regulation_ids | {r['id'] for r in ref.get('calendar', [])}
     public_calendar = calendar(db)
     public_calendar['rows'] = [r for r in public_calendar['rows'] if r['id'].split(':')[0] in calendar_ids]
-    dataset = {'risk': risk_bundle(data), 'investigation': investigation(), 'catalog': data, 'products': public_products,
+    dataset = {'risk': risk_bundle(clean(data)), 'investigation': investigation(), 'catalog': data, 'products': public_products,
                'calendar': public_calendar, 'activity': [], 'events': {}, 'boundaries': {}, 'maps': {}, 'facilities': {},
                'industryScopes': industry_catalog(), 'scope': 'reviewed_public_reference'}
+    dataset['risk']['briefings'] = ai_briefings(dataset['risk']['analyses'])
     for region in REGIONS:
         dataset['boundaries'][region] = boundary(ROOT, region)
         rows = [r for r in activity(db, region)['rows'] if r['event_id'] in event_ids]

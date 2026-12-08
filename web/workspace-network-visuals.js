@@ -55,6 +55,7 @@ function scFlowLayout(graph){
 // Primary references: d3js.org/d3-force and Cytoscape's layout guide (see phase25 notes).
 function scNetworkLayout(graph){
  if(graph.layout==='flow')return scFlowLayout(graph);
+ if(graph.layout==='focus')return scFocusLayout(graph);
  const base=scFlowLayout(graph),nodes=[...graph.nodes].sort((a,b)=>a.id.localeCompare(b.id)),ids=new Set(nodes.map(n=>n.id));
  const root=ids.has(graph.root)?graph.root:nodes.reduce((best,n)=>graph.edges.filter(e=>e.from===n.id||e.to===n.id).length>graph.edges.filter(e=>e.from===best||e.to===best).length?n.id:best,nodes[0]?.id);
  const moving=nodes.filter(n=>n.id!==root),positions={},golden=Math.PI*(3-Math.sqrt(5));
@@ -104,4 +105,16 @@ function scCurve(a,b,offset=0,self=false){
  else{const direction=b.x>a.x?1:-1;start={x:a.x+116*direction,y:a.y};end={x:b.x-116*direction,y:b.y};const reach=Math.max(45,Math.abs(end.x-start.x)*.45);c1={x:start.x+reach*direction,y:start.y+offset};c2={x:end.x-reach*direction,y:end.y+offset};}
  const label={x:(start.x+3*c1.x+3*c2.x+end.x)/8,y:(start.y+3*c1.y+3*c2.y+end.y)/8-9};
  return {path:`M${start.x},${start.y} C${c1.x},${c1.y} ${c2.x},${c2.y} ${end.x},${end.y}`,label};
+}
+
+// A directional organic fan keeps the chosen company legible without grid cells.
+function scFocusLayout(graph){
+ const nodes=[...graph.nodes],positions={},root=graph.root,seen=new Set([root]),groups={up:[],down:[]};
+ const height=Math.max(400,nodes.length*48+120),center={x:480,y:height/2,radius:38};positions[root]=center;
+ for(const n of nodes){if(n.id===root)continue;const incoming=graph.edges.some(e=>e.from===n.id&&e.to===root),outgoing=graph.edges.some(e=>e.from===root&&e.to===n.id);if(incoming||outgoing){groups[incoming?'up':'down'].push(n.id);seen.add(n.id);}}
+ const place=(list,sign,far=false)=>list.sort().forEach((id,i)=>{const t=(i+.5)/list.length-.5,angle=t*Math.PI*.8;positions[id]={x:center.x+sign*(far?395:300)*Math.cos(angle),y:center.y+Math.min(230,height/2-55)*Math.sin(angle),radius:far?19:25};});
+ place(groups.up,-1);place(groups.down,1);
+ const remaining=nodes.filter(n=>!seen.has(n.id));
+ remaining.forEach((n,i)=>{const edge=graph.edges.find(e=>e.from===n.id&&positions[e.to]||e.to===n.id&&positions[e.from]),peer=edge&&(positions[edge.from===n.id?edge.to:edge.from]),sign=peer&&peer.x<center.x?-1:1;positions[n.id]={x:center.x+sign*(365+(i%2)*35),y:65+i*Math.min(78,(height-150)/Math.max(1,remaining.length-1)),radius:19};});
+ return {nodes,positions,width:960,height,layers:[],rootLayer:null};
 }

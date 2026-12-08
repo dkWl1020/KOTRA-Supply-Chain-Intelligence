@@ -19,6 +19,7 @@ from api.server import Handler
 
 class RiskWorkbenchTests(unittest.TestCase):
     def setUp(self):
+        env=patch.dict(os.environ,{'KOTRA_AI_PROVIDER':'openai'});env.start();self.addCleanup(env.stop)
         self.issue=investigation.detail('ISS-CHIPS-GUARDRAILS')
         self.data={'entities':[{'id':'CO-MICRON','name':'Micron'},{'id':'customer','name':'Customer'},{'id':'future','name':'Future'},{'id':'isolated','name':'Isolated'}],
                    'products':[{'product_id':'PRD-DRAM'},{'product_id':'other'}],
@@ -127,6 +128,9 @@ const html=ivIssueGraph(c,{id:'ISS-test',title:'test',company_ids:['a']});assert
                     self.assertEqual(json.load(response)['analysis_id'],self.analysis['analysis_id'])
                 with urlopen(base+'/api/supply-chain/risk-capabilities') as response:
                     self.assertIn('configured',json.load(response))
+                with urlopen(base+'/api/supply-chain/risk-briefing?issue='+self.issue['id']) as response:
+                    self.assertEqual(response.status,200)
+                    self.assertIn('briefing',json.load(response))
                 request=Request(base+'/api/workspace/research/risk-analyses',data=b'{}',headers={'Content-Type':'application/json','Origin':'https://foreign.example'})
                 with self.assertRaises(HTTPError) as caught:urlopen(request)
                 self.assertEqual(caught.exception.code,403)

@@ -1,3 +1,7 @@
+## 2026-12-08 Phase29 Gemini 연결·관계도 가독성
+
+사용자 Gemini 키 설정 후 실제 REST 연결, 공식 근거 기반 자유 질문/대응 순서/인용/JSON 다운로드 검증. 공개용 Gemini 브리핑5건, 실제 성공6/요청9·Google503실패3 보존. 공개본은 사전 생성 결과이며 외부 자유 질문 서버 운영과 구분한다. 일일10회/비밀키 서버 전용/실패 자동 재시도·유료 fallback 없음. 선택 기업 중심 공급·수요 부채꼴/직접 관계 우선/주변 가지 제한·재탐색/큰 라벨로 관계도 보완. 초기 회귀에서 기존 analyze 이름 충돌 발견·수정, 최종 결과·실측·설정/재생성·한계는 `docs/supply_chain/PHASE29_GEMINI.md`. 운영 DB/개인 기록/기존 dirty 보존, 적재시점 비노출. 복구 `patches/phase_29.patch`.
+
 ## 2026-12-07 Phase28 관계도·리스크·대응
 
 공개 검수 완료: 실행 소스 `d379526` / gh-pages `c2c615c` · built/HTTPS200/39개 파일 Git bytes 일치 · validate0/359 tests OK. 기업·관계 설명/Esc/모바일/대응/브리핑 다운로드와 공개 기업 상세 연결 확인. 외부 AI 실호출·Gemini 연결은 사용자 보류. 상세 `docs/supply_chain/PHASE28_ACCEPTANCE.md`.

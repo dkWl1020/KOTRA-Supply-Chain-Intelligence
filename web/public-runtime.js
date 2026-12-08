@@ -10,7 +10,8 @@ function publicStore(value){try{localStorage.setItem(publicResearchKey,JSON.stri
 const publicId=()=>crypto.randomUUID().replaceAll('-','');
 async function publicRead(url){
  const data=await publicBundle,c=data.catalog,u=new URL(url,location.origin),p=u.searchParams,path=u.pathname;
- if(path==='/api/supply-chain/risk-capabilities')return {configured:false,engine:'static_public',message:'공개 사이트는 공식 근거 분석을 제공합니다. 외부 AI 질문 실행은 서버 연결이 필요합니다.'};
+ if(path==='/api/supply-chain/risk-capabilities')return {configured:false,engine:'static_public',message:Object.keys(data.risk?.briefings||{}).length?'Gemini가 공식 근거로 작성한 AI 브리핑을 제공합니다. 공개본은 미리 생성한 결과이며 자유 질문은 분석 서버에서 실행합니다.':'공개 사이트는 공식 근거 분석을 제공합니다. Gemini 브리핑은 생성 후 게시됩니다.'};
+ if(path==='/api/supply-chain/risk-briefing')return {briefing:data.risk?.briefings?.[p.get('issue')]||null};
  if(path==='/api/supply-chain/risk')return riskPublicAnalysis(data,p);
  if(path==='/api/supply-chain/investigation')return data.investigation;
  if(path==='/api/supply-chain/catalog')return c;
