@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {generate,selectAnalysis,validateResult,reserve,release,token,verify,sign,route,boundedText} from './core.mjs';
+import {responseSchema,generate,selectAnalysis,validateResult,reserve,release,token,verify,sign,route,boundedText} from './core.mjs';
 
 const a={issue_id:'ISS-1',analysis_id:'RA-1',input_sha256:'hash-1',title:'공식 이슈',as_of:'2026-12-08',temporal_state:'historical',facts:[{id:'F1',source_ids:['S1'],text:'과거 사실'}],actions:[{id:'A1',source_ids:['S2'],text:'조건별 대응'}],paths:[{company_id:'CO-A',company_name:'A',basis:'issue_subject',edge_ids:[],interpretation:'조사 맥락'}],scope_note:'조건부',gaps:[]};
 const snapshot={version:'version',analyses:{'ISS-1':a},companies:['CO-A','CO-B'],products:['P1','P2'],issue_products:{'ISS-1':['P1']}};
 const input={issue_id:'ISS-1',company_id:'',product_id:'',question:'공식 조건을 설명해 주세요.',input_sha256:'hash-1'};
 const answer=()=>({findings:[{claim_id:'F1',interpretation:'과거 사실의 범위',evidence_ids:['S1']}],priorities:[{action_id:'A1',reason:'조건 대조',evidence_ids:['S2']}],questions:['적용 대상인가요?']});
-const env={GEMINI_API_KEY:'offline-test-secret',SESSION_SECRET:'session-test-secret',GEMINI_MODEL:'gemini-test',AI_ENABLED:'true',ALLOWED_ORIGIN:'https://dkwl1020.github.io',DAILY_CALL_LIMIT:'10',IP_DAILY_LIMIT:'5',RESPONSE_SCHEMA:{type:'object'}};
+const env={GEMINI_API_KEY:'offline-test-secret',SESSION_SECRET:'session-test-secret',GEMINI_MODEL:'gemini-test',AI_ENABLED:'true',ALLOWED_ORIGIN:'https://dkwl1020.github.io',DAILY_CALL_LIMIT:'10',IP_DAILY_LIMIT:'5',RESPONSE_SCHEMA:{type:'object',properties:{}}};
 const response=value=>Response.json({candidates:[{finishReason:'STOP',content:{parts:[{text:JSON.stringify(value)}]}}]});
 function storage(){let state={},queue=Promise.resolve();return{read:()=>structuredClone(state),transaction(fn){const run=queue.then(async()=>{const copy=structuredClone(state),tx={get:async k=>structuredClone(copy[k]),put:async(k,v)=>{copy[k]=structuredClone(v);}};const result=await fn(tx);state=copy;return result;});queue=run.catch(()=>{});return run;}};}
 test('client evidence, unknown IDs and stale versions are rejected before AI',()=>{
@@ -48,4 +48,13 @@ test('public boundary denies foreign origins, local admin routes, missing sessio
  const denied=await route(req('/v1/ask',env.ALLOWED_ORIGIN,{...input,evidence:'injected'},{Authorization:'Bearer '+session.token}),gateway,snapshot);assert.equal(denied.status,400);assert.equal(gateCalls,1);
  const good=await route(req('/v1/ask',env.ALLOWED_ORIGIN,input,{Authorization:'Bearer '+session.token}),gateway,snapshot);assert.equal(good.status,200);assert.equal(gateCalls,2);
  const caps=await route(new Request('https://worker.test/v1/capabilities',{headers:{Origin:env.ALLOWED_ORIGIN}}),gateway,snapshot);const text=await caps.text();assert(!text.includes(env.GEMINI_API_KEY));assert(!text.includes(env.SESSION_SECRET));
+});
+
+test('generation schema binds each fact/action to its exact permitted citations',()=>{
+ const schema=responseSchema(a,{type:'object',properties:{questions:{type:'array'}}});
+ assert.deepEqual(schema.properties.findings.items.anyOf[0].properties.claim_id.enum,['F1']);
+ assert.deepEqual(schema.properties.findings.items.anyOf[0].properties.evidence_ids.items.enum,['S1']);
+ assert.deepEqual(schema.properties.priorities.items.anyOf[0].properties.action_id.enum,['A1']);
+ assert.deepEqual(schema.properties.priorities.items.anyOf[0].properties.evidence_ids.items.enum,['S2']);
+ assert.equal(schema.properties.findings.maxItems,1);
 });
