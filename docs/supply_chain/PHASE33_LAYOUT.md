@@ -21,3 +21,11 @@
 validate exit0/unittest exit0,378 tests OK29.241초. 운영 core 대신 phase32의 온라인 backup 기반 격리 mirror 재사용, exact stage→mirror/hash 일치·JS syntax 통과. 로그 runtime/phase33_20261208/final_validate.log 및 final_unittest.log. 순수 화면 변화에 구현을 반복하는 신규 단위 테스트는 추가하지 않고 실제 브라우저 동작으로 검수했다.
 
 공개 반영 후 별도 smoke/파일 대조 결과를 덧붙인다.
+
+## 최종 공개 반영 및 push 완료
+
+실행 source **21fd4a1b4a91c5a282435a78fb7fa86b471c7b2b**, Pages **8a6ab6f19ddf763d1e11760b44240b27384050ad**. Pages built/익명 HTTPS200/44개 공개 파일 전체 Git blob bytes 일치. 기존 공개 데이터 hash232c5b904f72c4f75f6e63d71e89d1af5bb25d3ce6a2e1a846fa8ed5695e4585 유지. https://dkwl1020.github.io/KOTRA-Supply-Chain-Intelligence/
+
+공개 실제 브라우저 PC1440: 테마 없음/새 layout JS 로드, 맥락85.1875px, 관계도top604px(이전 검수1068px). 메뉴 접힘→로고28px/본문nav12px/메뉴 펼치기 버튼→복원 확인. 모바일390: 문서375px/맥락79.5px/캔버스top518px/viewBox346×400, 스크린샷에서 실제 마이크론·삼성전자·엔비디아·아이다호파워와 연결 표시. 메뉴 열기/Escape 닫기/홈 이동, 홈 리스크top285px, 테마 선택 없음, 가로 넘침/console error0. 공개 origin에는 테스트 질문·보고서·바구니를 추가/가져오기하지 않았다.
+
+새 AI 요청/Worker/한도 변경 없음. 적재시점 비노출. source 및 gh-pages normal push 완료, 후속 기록 commit은 실행 소스와 공개 artifact를 바꾸지 않는다. patch 정·역 check/apply exit0. 최종 패치/증거 runtime 체크포인트 보관. 요청한 범위의 필수 잔여 없음.
