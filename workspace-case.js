@@ -81,7 +81,7 @@ function caseRenderBar(data){
  const heading=document.querySelector('.page-heading');if(heading)heading.after(bar);else $('view').before(bar);
  bar.querySelector('form').onsubmit=e=>{e.preventDefault();try{caseSetQuestion(bar.querySelector('input').value.trim());caseRenderBar(data);notice('조사 질문을 이 브라우저에 저장했습니다.');}catch(err){notice(err.message,true);}};
  bar.querySelector('[data-case-reset]')?.addEventListener('click',()=>{try{const old=caseState();caseWrite(CASE_KEY,{...caseEmpty(),drafts:old.drafts,aiDrafts:old.aiDrafts});caseRenderBar(data);document.querySelectorAll('#sc-network .case-unrelated').forEach(el=>el.classList.remove('case-unrelated'));document.querySelector('.case-network-focus')?.remove();notice('현재 선택을 해제했습니다. 바구니와 기존 메모는 유지됩니다.');}catch(e){notice(e.message,true);}});bar.querySelector('[data-case-basket]').onclick=caseOpenBasket;const path=publicPath(),step=path==='/supply-chain'?'2':path.startsWith('/issues/')?(query().get('tab')==='actions'?'3':'1'):'';bar.querySelectorAll('[data-case-step]').forEach(a=>{if(a.dataset.caseStep===step)a.setAttribute('aria-current','step');});
- const supply=document.querySelector('[data-nav="supply-chain"]');if(supply)supply.setAttribute('href',caseSupplyUrl());
+ const supply=document.querySelector('[data-nav="supply-chain"]');if(supply)supply.setAttribute('href',caseSupplyUrl());if(typeof layoutCompactContext==='function')layoutCompactContext();
 }
 async function caseCompany(dialog,id){
  caseCatalog=caseCatalog||await ivData();if(!dialog.isConnected)return;dialog.querySelector('.case-company-context')?.remove();
