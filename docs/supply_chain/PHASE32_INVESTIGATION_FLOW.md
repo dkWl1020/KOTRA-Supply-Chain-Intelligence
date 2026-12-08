@@ -29,3 +29,11 @@
 모바일390px: 문서375px/맥락340px, 바구니 scrollWidth342px/right366.8px, 검색 input258px. 브라우저 console error0. 전체5개는 격리 저장소에서 수행하여 기존 공개 사이트 사용자의 메모/대응/보고서를 덮어쓰지 않았다. 공식 근거는 기존 공개 snapshot이며 검수 질문·담당/메모는 synthetic 개인 테스트 기록이다.
 
 최종 exact staged source: validate exit0 /378 tests OK(60.159초), 신규7개 Node-vm 기반 Python 계약(질문 전환/바구니 실패·중복/백업 병합·실패복구/보고서 범위/기존관계강조/모델정보 숨김). 기존 provider12 계약 포함. 운영core 온라인backup/integrity_check가 있는 격리 mirror, stdout/stderr/exit/hash runtime final 로그. 새 Python dependency 없음. 공개 반영 후 별도 검수 증거를 덧붙인다.
+
+## 최종 공개 반영
+
+실행 source9ed48d7f0bdde2b7bcf6f13abf51e82f5708e750, Pages514faf72deefbea3b5a655055ef9fbc91db4023f. HTTPS200/Pages built/42개 파일 Git blob bytes 일치. 기존 public-data SHA256232c5b904f72c4f75f6e63d71e89d1af5bb25d3ce6a2e1a846fa8ed5695e4585 유지. 공개 URL https://dkwl1020.github.io/KOTRA-Supply-Chain-Intelligence/
+
+실제 공개 브라우저 reload 후 CHIPS AI 조사→저장 브리핑 열기: 맥락/바구니 존재, 모델 정보 기본 닫힘, 고정 담당자 검토 전 없음. 2 공급망 조사→같은 CHIPS/마이크론 유지·조사 경로 강조 checkbox·실제 network 존재. 3 대응 정리→actions pane만 표시, 현재 단계 표시. 바구니 열림/닫힘·빈 상태/보고서 안내 및 가로 넘침 없음 확인. 공개 origin의 기존 개인 자료에는 검수 항목을 추가/가져오기하지 않았다. 다섯 전체 시나리오/다운로드는 앞의 격리 미리보기 결과이며 공개 smoke와 구분한다.
+
+AI Worker/키/한도10(IP5)은 기존 배포 그대로이며 이번에 외부 생성/추가 비용을 발생시키지 않았다. 개인 질문·담당자·노트·보고서는 브라우저별 저장이며 다른 PC 자동 동기화 기능으로 주장하지 않는다. 최종 기록 commit은 검증한 실행 코드를 바꾸지 않는다. patches/phase_32.patch는 격리 위치에서 정·역 적용 검증해 로컬에 보관. 필수 구현·검수 잔여 없음.
