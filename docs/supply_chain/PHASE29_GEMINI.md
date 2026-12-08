@@ -35,3 +35,9 @@
 공식 참고: https://aistudio.google.com/api-reference/generate-content/generate-content · https://aistudio.google.com/docs/models/gemini-3.5-flash-lite · https://aistudio.google.com/docs/pricing · https://aistudio.google.com/docs/api-key
 
 최종 정확한 staged 실행 소스: Python 3.11, validate exit0 / unittest exit0, **368 tests OK (69.920초)**. Node syntax·Python AST 통과. `final_validate.log`, `final_unittest.log`, `push_verification.json`, `tested_code_manifest.json`에 stdout/stderr/exit·hash 보존. 실제 키가 staged 파일과 공개 데이터에 포함되지 않음을 값 출력 없이 검사했다.
+
+## 공개 배포 확인
+
+공개 URL https://dkwl1020.github.io/KOTRA-Supply-Chain-Intelligence/, source `724eed3f4d62ac88b7c7b47022fef6f4a21567ca`, gh-pages `a728340cf07c1d3bf854e2c1b76fe9c5c8ac9e3c`. GitHub Pages built, 익명 HTTPS200, 공개39개 파일 모두 해당 Git blob bytes 일치. public-data SHA256 `f910fed088ac02354c1d35020a6a3a9a11cce1ca5436a790742294ad8e1e78ec`. 실제 공개 화면에서 새 기업·관계 설명/Esc, Gemini 공식 근거 브리핑·문장별 인용·자유 질문 폼 비노출, AI JSON 다운로드 `kotra-gemini-analysis (1).json` 확인, console errors0. API 키와 개인 DB/질문/메모는 공개 artifact에 포함하지 않았다. 실제 자유 질문은 loopback8020 서버에서 실행하고 공개 Pages에서는 미리 생성한5개 브리핑을 읽는다. 외부 인증 API 서버 배포 완료 주장이 아니다.
+
+복구 패치는 정·역 적용 검증을 통과했다. 소스 branch normal push 및 정적 gh-pages normal push, main/develop 변경 없음. 최종 문서 commit은 실행 소스 변경 없이 배포 증거만 기록한다.
