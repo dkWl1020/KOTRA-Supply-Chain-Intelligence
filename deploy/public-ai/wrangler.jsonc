@@ -1,0 +1,17 @@
+{
+  "name": "kotra-public-risk-ai",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-08",
+  "compatibility_flags": ["fetch_redirect_error"],
+  "workers_dev": true,
+  "observability": {"enabled": false},
+  "vars": {
+    "AI_ENABLED": "false",
+    "ALLOWED_ORIGIN": "https://dkwl1020.github.io",
+    "GEMINI_MODEL": "gemini-3.5-flash-lite",
+    "DAILY_CALL_LIMIT": "10",
+    "IP_DAILY_LIMIT": "5"
+  },
+  "durable_objects": {"bindings": [{"name": "RISK_GATE", "class_name": "RiskGate"}]},
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["RiskGate"]}]
+}

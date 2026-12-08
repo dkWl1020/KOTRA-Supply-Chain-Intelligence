@@ -8,8 +8,17 @@ const publicResearchKey='kotra-public-research-v1';
 const publicNotebook=()=>{try{return JSON.parse(localStorage.getItem(publicResearchKey))||{items:[],reports:[]};}catch{throw Error('이 브라우저의 조사 저장소를 읽을 수 없습니다.');}};
 function publicStore(value){try{localStorage.setItem(publicResearchKey,JSON.stringify(value));}catch{throw Error('브라우저 저장 공간이 부족합니다. 자료를 내보낸 뒤 다시 시도하세요.');}}
 const publicId=()=>crypto.randomUUID().replaceAll('-','');
+let publicAiSession=null;
+async function publicAiCall(path,body,auth=false){
+ const data=await publicBundle,origin=data.services?.risk_ai_origin;if(!origin)throw Error('공개 AI 서버가 아직 연결되지 않았습니다.');
+ if(!/^https:\/\/[a-z0-9.-]+\.workers\.dev$/.test(origin))throw Error('AI 서버 주소 설정 오류');
+ if(auth&&(!publicAiSession||publicAiSession.until<Date.now())){const session=await publicAiCall('/v1/session',{});publicAiSession={token:session.token,until:Date.now()+14*60000};}
+ const response=await fetch(origin+path,{method:body===undefined?'GET':'POST',headers:{...(body===undefined?{}:{'Content-Type':'application/json'}),...(auth?{Authorization:'Bearer '+publicAiSession.token}:{})},body:body===undefined?undefined:JSON.stringify(body),credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(105000)});
+ const result=await response.json();if(!response.ok){if(response.status===401)publicAiSession=null;throw Error(result.error||'AI 서버 연결에 실패했습니다.');}return result;
+}
 async function publicRead(url){
  const data=await publicBundle,c=data.catalog,u=new URL(url,location.origin),p=u.searchParams,path=u.pathname;
+ if(path==='/api/supply-chain/risk-capabilities'&&data.services?.risk_ai_origin){try{return await publicAiCall('/v1/capabilities');}catch{return {configured:false,engine:'static_public',message:'현재 AI 서버 연결이 원활하지 않습니다. 저장된 브리핑을 먼저 이용하세요.'};}}
  if(path==='/api/supply-chain/risk-capabilities')return {configured:false,engine:'static_public',message:Object.keys(data.risk?.briefings||{}).length?'Gemini가 공식 근거로 작성한 AI 브리핑을 제공합니다. 공개본은 미리 생성한 결과이며 자유 질문은 분석 서버에서 실행합니다.':'공개 사이트는 공식 근거 분석을 제공합니다. Gemini 브리핑은 생성 후 게시됩니다.'};
  if(path==='/api/supply-chain/risk-briefing')return {briefing:data.risk?.briefings?.[p.get('issue')]||null};
  if(path==='/api/supply-chain/risk')return riskPublicAnalysis(data,p);
@@ -40,6 +49,7 @@ async function publicRead(url){
  throw Error('이 자료는 로컬 운영 환경에서 제공됩니다. 기업 상세의 공식 원문을 이용하세요.');
 }
 async function publicMutate(url,body,method='POST'){
+ if(new URL(url,location.origin).pathname==='/api/workspace/research/risk-analyses'&&method==='POST')return publicAiCall('/v1/ask',{issue_id:body.issue_id,company_id:body.company_id||'',product_id:body.product_id||'',question:body.question,input_sha256:body.input_sha256},true);
  const data=await publicBundle,c=data.catalog,path=new URL(url,location.origin).pathname,store=publicNotebook(),parts=path.split('/').filter(Boolean),kind=parts[3],id=parts[4];
  if(kind==='analyze'){
   const selected=store.items.filter(i=>!i.deleted&&(body.item_ids||[]).includes(i.id));if(!selected.length||selected.length>50)throw Error('근거를 1~50개 선택하세요.');const terms=String(body.question||'').split(/\s+/).filter(t=>t.length>=2),scores=selected.map(i=>terms.filter(t=>(i.title+' '+(i.snapshot.product_labels||[]).join(' ')).includes(t)).length),best=Math.max(...scores);const rows=best?selected.filter((i,n)=>scores[n]>0):selected;

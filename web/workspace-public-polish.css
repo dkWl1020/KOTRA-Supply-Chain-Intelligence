@@ -1,0 +1,40 @@
+/* Shared reading scale. Relative units retain the visitor's text-size preference. */
+:root{--read-body:1rem;--read-secondary:.875rem;--read-caption:.8rem;--canvas:#f7f7f5;--surface:#fff;--ink:#292e31;--muted:#6d7478;--line:#e2e3df;--accent:#3d5c69;--tint:#f0f2f1}
+.sidebar{background:#f9f9f7;border-right:1px solid #e0e2de}.sidebar .brand,.sidebar nav a{color:#30383c}.sidebar .brand span,.sidebar .nav-label,.sidebar .side-bottom,.sidebar .side-bottom a{color:#727a7c}
+.sidebar nav a:hover{background:#f0f1ed}.sidebar nav a[aria-current="page"],.sidebar nav a.active{background:#e9edeb;color:#293d43;border-color:#d7dfdb;box-shadow:inset 3px 0 #738a82}
+.topbar{background:#fff;border-color:#e2e3df}.primary{background:#344b52;border-color:#344b52}.iv-lead,.iv-geography,.iv-story-feed,.panel,.iv-paper,.risk-analysis{box-shadow:none;border-color:#e0e4df}
+.iv-lead .eyebrow,.risk-desk-heading .eyebrow{color:#7a827f}.iv-status{background:#f0f1eb;color:#6d6d5a;border-color:#e1e3d9}.iv-chips a,.chip{background:#f3f4f0;color:#5b6968;border-color:#e1e5df}
+body{font-size:var(--read-body);line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,h4{line-height:1.4;letter-spacing:-.025em;text-wrap:pretty}
+h1,.page-heading h1{font-size:1.9rem}h2{font-size:1.45rem}h3{font-size:1.18rem}h4{font-size:1.05rem}
+.sidebar .brand{font-size:1.8rem}.sidebar nav a{font-size:1rem}.sidebar .nav-label,.sidebar .side-bottom{font-size:var(--read-secondary)}
+button,.button,input,select,textarea{font-size:.95rem;line-height:1.5}button,.button{min-height:38px}label,.field label{font-size:var(--read-secondary)}
+.iv-lead h2,.risk-desk-heading h2{font-size:clamp(1.7rem,2.5vw,2.2rem);line-height:1.4}
+.iv-section-head h2,.sc-section-heading h2,.risk-analysis>header h2{font-size:1.4rem}
+.iv-issue-row h3,.iv-story-feed h3,.risk-desk-story h3{font-size:1.2rem;line-height:1.5}
+.iv-issue-row p,.risk-desk-story p,.risk-readout p,.risk-action-row h4,.risk-ai-result p,.risk-saved-ai p{font-size:1rem;line-height:1.85}
+.iv-caption,.sc-slim-note,.sc-meta,.risk-scope-note,.risk-analysis-footer,.risk-analysis-status small{font-size:var(--read-caption);line-height:1.7}
+.eyebrow,.iv-status,.chip,.iv-chips,.iv-chips a,.risk-action-kind,.risk-action-controls label,.risk-action-note-label{font-size:var(--read-caption);line-height:1.5}
+.risk-action-saved,.risk-path-chips small,.risk-network-tools,.risk-network-reading,.risk-action-row details{font-size:var(--read-caption)}
+.risk-network .risk-net-node text{font-size:20px}.risk-network .risk-node-root text{font-size:22px}
+.sc25-node-label{font-size:16px}.risk-popover-relations span,.risk-network-popover{font-size:var(--read-secondary)}
+.risk-popover-relations strong{font-size:.95rem}.risk-network-popover h3{font-size:1.2rem}.risk-network-tools>span{font-size:var(--read-secondary)}
+.risk-desk-heading{padding-bottom:22px}.risk-desk-heading p{font-size:1rem}.risk-desk-story{gap:22px}.risk-desk-response>strong{font-size:var(--read-secondary)}
+.risk-tabs button{font-size:.95rem}.risk-analysis-status{background:#f6f4ed;border-left:3px solid #b4a187;padding:12px 16px;border-radius:0 5px 5px 0}
+.risk-analysis-status strong{font-size:.95rem}.risk-ai-result h4,.risk-saved-ai h4{font-size:1.05rem}.risk-ai-review{font-size:var(--read-secondary)}
+.risk-watchline{margin:24px 0 30px;padding:24px 26px 18px;background:#fff;color:#31383a;border-radius:4px;border:1px solid #e2e4de;border-top:2px solid #a68e70}
+.risk-watchline header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.risk-watchline .eyebrow{color:#947b5d;letter-spacing:.08em;margin:0}
+.risk-watchline h2{font-size:1.35rem;margin:0}.risk-watchline header>p:last-child{margin:0;color:#7a817f;font-size:var(--read-secondary)}
+.risk-watchline>div{display:flex;gap:26px;margin-top:20px}.risk-watch-item{flex:1;min-width:0;color:inherit;padding-right:24px;border-right:1px solid #e7e9e4}
+.risk-watch-item:last-child{border-right:0;padding-right:0}.risk-watch-item>span{font-size:var(--read-caption);color:#947b5d}.risk-watch-item h3{font-size:1.1rem;color:#30383c;margin:9px 0 10px}
+.risk-watch-item p{font-size:var(--read-secondary);line-height:1.75;color:#697372;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:0 0 12px}
+.risk-watch-item strong{font-size:var(--read-secondary);font-weight:550;color:#536d6b}.risk-watchline footer{background:none;padding:15px 0 0;margin-top:19px;border-color:#e4e7e0;color:#808882;font-size:var(--read-caption);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.risk-watchline footer a{color:#536d6b}
+.risk-decision-flow{display:flex;align-items:stretch;gap:14px;padding:24px 0 8px}.risk-decision-flow>span{align-self:center;color:#9d822d;font-size:1.5rem}
+.risk-decision-flow section{flex:1;min-width:0;padding:17px 18px;background:#f4f5f1;border-top:2px solid #aab6ac}.risk-decision-flow section:last-child{background:#f8f6ef;border-color:#b5a388}
+.risk-decision-flow section>span{font-size:var(--read-caption);color:#6a7e89}.risk-decision-flow h3{font-size:1.05rem;margin:9px 0}.risk-decision-flow p{font-size:var(--read-secondary);line-height:1.8;margin:8px 0}.risk-decision-flow small{font-size:var(--read-caption);color:#647785;line-height:1.6;display:block}.risk-decision-flow button{margin-top:9px;font-size:var(--read-secondary)}
+.risk-network,.iv-context-network{background:#fafbf8;border-color:#e1e5de}.risk-node-disc,.sc25-node-body{filter:saturate(.55)}.risk-network .risk-node-root .risk-node-disc{fill:#667d7a}.risk-edge-visible{stroke:#a4b3ad}.risk-net-active .risk-edge-visible{stroke:#607c73}
+.iv-dossier-layout>*{min-width:0;max-width:100%}.iv-dossier-main,.iv-dossier-main .iv-paper,.iv-fact>div{min-width:0}.iv-dossier-main .table-scroll{max-width:100%;overflow:auto}.iv-dossier-main small{overflow-wrap:anywhere}
+@media(max-width:1000px){.risk-watchline>div{display:block}.risk-watch-item{display:block;padding:16px 0;border-right:0;border-bottom:1px solid #e4e7e0}.risk-watch-item:last-child{border-bottom:0}.risk-watch-item p{-webkit-line-clamp:2}.risk-decision-flow{gap:8px}.risk-decision-flow section{padding:13px}}
+@media(max-width:650px){h1,.page-heading h1{font-size:1.65rem}.risk-watchline{padding:20px 18px;margin-top:20px}.risk-watchline header{gap:8px}.risk-watchline header .eyebrow{width:100%}.risk-watchline h2{font-size:1.25rem}.risk-decision-flow{display:block}.risk-decision-flow>span{display:block;transform:rotate(90deg);text-align:center;height:30px}.risk-analysis{padding:18px 15px}.risk-tabs{gap:18px}.risk-analysis-status{margin-top:15px}.risk-network-reading{letter-spacing:0}}
+
+.risk-question-lenses{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}.risk-question-lenses button{font-size:.875rem;border-color:#dce2db;background:#f8f9f5;color:#52655d}.risk-question-lenses button:hover{background:#edf1eb}.risk-ai-evidence{font-size:.875rem;color:#65736e;padding:10px 0}.risk-ai-evidence p{font-size:.875rem}.risk-ai-result>h3,.risk-saved-ai>h3{margin-top:24px}.collapsed .sidebar .brand{font-size:1.15rem}.collapsed .sidebar nav a{font-size:1.25rem}

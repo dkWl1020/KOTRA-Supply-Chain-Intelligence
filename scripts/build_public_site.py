@@ -42,7 +42,9 @@ def clean(value):
     return value
 
 
-def build(destination, base_path='/KOTRA-Supply-Chain-Intelligence/', api_origin='http://127.0.0.1:8020'):
+def build(destination, base_path='/KOTRA-Supply-Chain-Intelligence/', api_origin='http://127.0.0.1:8020', ai_origin=''):
+    if ai_origin and not re.fullmatch(r'https://[a-z0-9.-]+\.workers\.dev',ai_origin):
+        raise ValueError('Invalid public AI origin')
     destination = Path(destination).resolve()
     if not destination.is_relative_to(ROOT) or destination in (ROOT, ROOT / 'web'):
         raise ValueError('Build destination must be an isolated directory inside this repository')
@@ -82,6 +84,7 @@ def build(destination, base_path='/KOTRA-Supply-Chain-Intelligence/', api_origin
     dataset = {'risk': risk_bundle(clean(data)), 'investigation': investigation(), 'catalog': data, 'products': public_products,
                'calendar': public_calendar, 'activity': [], 'events': {}, 'boundaries': {}, 'maps': {}, 'facilities': {},
                'industryScopes': industry_catalog(), 'scope': 'reviewed_public_reference'}
+    dataset['services'] = {'risk_ai_origin':ai_origin}
     dataset['risk']['briefings'] = ai_briefings(dataset['risk']['analyses'])
     for region in REGIONS:
         dataset['boundaries'][region] = boundary(ROOT, region)
@@ -186,5 +189,6 @@ if __name__ == '__main__':
     parser.add_argument('--output', default='dist')
     parser.add_argument('--base-path', default='/KOTRA-Supply-Chain-Intelligence/')
     parser.add_argument('--api-origin', default='http://127.0.0.1:8020')
+    parser.add_argument('--ai-origin',default='')
     args = parser.parse_args()
-    build(ROOT / args.output, args.base_path, args.api_origin)
+    build(ROOT / args.output, args.base_path, args.api_origin, args.ai_origin)
