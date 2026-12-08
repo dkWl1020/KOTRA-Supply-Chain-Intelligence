@@ -20,7 +20,7 @@ class PublicAiTests(unittest.TestCase):
         root=Path(__file__).resolve().parents[1]
         result=subprocess.run(['node','--test',str(root/'deploy/public-ai/core.test.mjs')],capture_output=True,text=True,encoding='utf8')
         self.assertEqual(result.returncode,0,result.stdout+result.stderr)
-        self.assertIn('pass 10',result.stdout)
+        self.assertIn('pass 12',result.stdout)
 
     def test_artifact_requires_public_input_isolation_and_excludes_private_stores(self):
         source_root=prepare_public_ai.ROOT

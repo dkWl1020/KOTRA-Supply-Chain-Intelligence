@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {responseSchema,generate,selectAnalysis,validateResult,reserve,release,token,verify,sign,route,boundedText} from './core.mjs';
+import {providerError,publicEvidence,responseSchema,generate,selectAnalysis,validateResult,reserve,release,token,verify,sign,route,boundedText} from './core.mjs';
 
 const a={issue_id:'ISS-1',analysis_id:'RA-1',input_sha256:'hash-1',title:'공식 이슈',as_of:'2026-12-08',temporal_state:'historical',facts:[{id:'F1',source_ids:['S1'],text:'과거 사실'}],actions:[{id:'A1',source_ids:['S2'],text:'조건별 대응'}],paths:[{company_id:'CO-A',company_name:'A',basis:'issue_subject',edge_ids:[],interpretation:'조사 맥락'}],scope_note:'조건부',gaps:[]};
 const snapshot={version:'version',analyses:{'ISS-1':a},companies:['CO-A','CO-B'],products:['P1','P2'],issue_products:{'ISS-1':['P1']}};
@@ -20,7 +20,7 @@ test('actual transport sends server key only to fixed Google endpoint and valida
  const result=await generate(a,input.question,env,async(url,options)=>{assert.match(url,/^https:\/\/generativelanguage.googleapis.com\/v1beta\/models\/gemini-test:generateContent$/);assert(!url.includes(env.GEMINI_API_KEY));assert.equal(options.headers['x-goog-api-key'],env.GEMINI_API_KEY);assert.equal(options.redirect,'error');const body=JSON.parse(options.body);assert(!('tools'in body));assert(!JSON.stringify(body).includes(env.GEMINI_API_KEY));return response(answer());});assert.equal(result.review_state,'needs_review');assert.equal(result.analysis_id,'RA-1');assert.deepEqual(result.result,answer());
 });
 test('503, quota, safety, truncation and wrong output do not silently retry',async()=>{
- for(const status of [403,429,503]){let calls=0;await assert.rejects(generate(a,'질문',env,async()=>{calls++;return new Response('private-error-key',{status});}),e=>!e.message.includes('private-error-key'));assert.equal(calls,1);}
+ for(const status of [400,401,403,404,429,500,503]){let calls=0;await assert.rejects(generate(a,'질문',env,async()=>{calls++;return new Response('private-error-key',{status});}),e=>e.code.startsWith('PROVIDER_HTTP_'+status+'_')&&e.status===(status===429?429:status===503?503:502)&&!e.message.includes('private-error-key'));assert.equal(calls,1);}
  await assert.rejects(generate(a,'질문',env,async()=>Response.json({candidates:[{finishReason:'MAX_TOKENS'}]})));
  await assert.rejects(generate(a,'질문',env,async()=>Response.json({promptFeedback:{blockReason:'SAFETY'}})));
  await assert.rejects(generate(a,'질문',env,async()=>response({invented:true})));
@@ -50,11 +50,28 @@ test('public boundary denies foreign origins, local admin routes, missing sessio
  const caps=await route(new Request('https://worker.test/v1/capabilities',{headers:{Origin:env.ALLOWED_ORIGIN}}),gateway,snapshot);const text=await caps.text();assert(!text.includes(env.GEMINI_API_KEY));assert(!text.includes(env.SESSION_SECRET));
 });
 
-test('generation schema binds each fact/action to its exact permitted citations',()=>{
+test('compact generation schema constrains IDs while server still rejects cross-claim citations',()=>{
  const schema=responseSchema(a,{type:'object',properties:{questions:{type:'array'}}});
- assert.deepEqual(schema.properties.findings.items.anyOf[0].properties.claim_id.enum,['F1']);
- assert.deepEqual(schema.properties.findings.items.anyOf[0].properties.evidence_ids.items.enum,['S1']);
- assert.deepEqual(schema.properties.priorities.items.anyOf[0].properties.action_id.enum,['A1']);
- assert.deepEqual(schema.properties.priorities.items.anyOf[0].properties.evidence_ids.items.enum,['S2']);
+ assert.deepEqual(schema.properties.findings.items.properties.claim_id.enum,['F1']);
+ assert.deepEqual(schema.properties.findings.items.properties.evidence_ids.items.enum,['S1']);
+ assert.deepEqual(schema.properties.priorities.items.properties.action_id.enum,['A1']);
+ assert.deepEqual(schema.properties.priorities.items.properties.evidence_ids.items.enum,['S2']);
  assert.equal(schema.properties.findings.maxItems,1);
+});
+
+test('public evidence deduplicates sources and preserves conditional action meaning',()=>{
+ const source={id:'S1',url:'https://official.test/source',title:'Official',updated_at:'2026-12-01',claim_locations:['Scope'],private_note:'never-send'};
+ const input=structuredClone(a);input.facts[0].sources=[source];input.actions[0]={...input.actions[0],source_ids:['S1'],sources:[source],applicability:'only covered entities',action_type:'conditional_obligation',private_note:'never-send'};
+ const evidence=publicEvidence(input);
+ assert.equal(Object.keys(evidence.sources).length,1);assert.equal(evidence.sources.S1.updated_at,'2026-12-01');
+ assert.equal(evidence.actions[0].applicability,'only covered entities');assert.equal(evidence.actions[0].action_type,'conditional_obligation');
+ assert.equal(evidence.as_of,a.as_of);assert(!JSON.stringify(evidence).includes('never-send'));assert(!('sources'in evidence.facts[0]));
+});
+
+test('provider diagnostics expose only bounded status classifications, never raw bodies',async()=>{
+ const failure=await providerError(Response.json({error:{status:'UNAVAILABLE',message:'High demand private-secret https://private.test'}},{status:503}));
+ assert.equal(failure.code,'PROVIDER_HTTP_503_UNAVAILABLE_CAPACITY');assert(!failure.message.includes('private-secret'));
+ const hostile=await providerError(Response.json({error:{status:'private-secret',message:'private-secret'}},{status:400}));
+ assert.equal(hostile.code,'PROVIDER_HTTP_400_UNKNOWN_OTHER');assert(!JSON.stringify(hostile).includes('private-secret'));
+ const huge=await providerError(new Response('x'.repeat(9000),{status:403}));assert.equal(huge.status,502);assert.equal(huge.code,'PROVIDER_HTTP_403_UNKNOWN_OTHER');
 });

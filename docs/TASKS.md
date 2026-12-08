@@ -1,3 +1,7 @@
+## 2026-12-08 Phase31 공개 AI 오류 진단·밝은 색상·줄바꿈
+
+Google 실제503과400/401/403/404 설정 오류를 구분하도록 수정. 중첩 anyOf를 flat ID enum으로 단순화하고 공식 source metadata 중복 제거, 서버 claim별 인용 검증 유지. 흰색·밝은 파랑·청록/절제된 앰버, 컨테이너 너비 기준 대응 흐름, 줄간격1.65~1.7, 분석 기준/분석ID 화면 제거. 로컬 정적 공개자료 화면718/1440/390px 검수, 모바일375px 문서 폭. 실제 외부 생성은 승인된 당일 검수 여유/한도 확인 후 진행하며 미완료를 완료로 보고하지 않는다. 범위·복구·진행은 docs/supply_chain/PHASE31_AI_RELIABILITY.md.
+
 ## 2026-12-08 Phase30 공개 질문 서버·차분한 색감·리스크 강조
 
 공개 배포·리스크 UI push 완료: source154e88e / Pages c44418f /40개 공개 파일 Git bytes 일치. Cloudflare Secrets2개·AI 활성화·공개 세션/질문 전송은 확인. 실제 외부 Gemini 답변 검수는 Google503으로 미완료이며 성공으로 보고하지 않는다. validate0/371 tests OK, Node gateway10계약. 공개 PC·390px 글씨/넘침·JSON다운로드·로컬서버 종료 후 공개 접속 확인. 한도 완화·counter 초기화 없이 전역10/IP5 유지.
