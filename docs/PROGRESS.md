@@ -1,5 +1,7 @@
 ## 2026-12-07 Phase28 관계도·리스크·대응
 
+공개 검수 완료: 실행 소스 `d379526` / gh-pages `c2c615c` · built/HTTPS200/39개 파일 Git bytes 일치 · validate0/359 tests OK. 기업·관계 설명/Esc/모바일/대응/브리핑 다운로드와 공개 기업 상세 연결 확인. 외부 AI 실호출·Gemini 연결은 사용자 보류. 상세 `docs/supply_chain/PHASE28_ACCEPTANCE.md`.
+
 SVG 객체 경로 오류 복구, 기업/선 호버·포커스 설명·확대·연결 강조·직접/주변 관계 확장·기업 상세 연결. 대표 이슈8/source ID27(원문 URL26)/대응19로 보충하고 공식 절차·적용 조건·조사 권고를 구분했다. 리스크·대응 데스크, 개인 추적/JSON/백업, 동일 분석 스냅샷의 브리핑과 명시적 근거 갱신을 구현했다. 개인 메모·기존 보고서·dirty 변경·운영 core/facility DB 보존, 적재시점 비노출.
 
 외부 AI 설정·실제 호출은 2026-12-07 사용자 지시로 추후 보류. 현재 공개본은 공식 근거/관계 분석이며 AI 실행을 가장하지 않는다. 로컬 bounded job/구조화 adapter는 mock 검증, Gemini 무료 티어 공식 문서 확인은 `docs/supply_chain/GEMINI_CONNECTION_OPTIONS_20261207.md`. 실제 계정 한도/키 발급/결제/LLM 호출 미수행. 구현·시험·배포 증거는 `docs/supply_chain/PHASE28_ACCEPTANCE.md`와 ignored runtime/phase28_20261207, 복구는 patches/phase_28.patch. 전체 산업의 현재 위험 수집 완료 주장이 아님.

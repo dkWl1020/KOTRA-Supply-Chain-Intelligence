@@ -38,3 +38,14 @@ Node 경로/키보드 대상 검사, 과거/미평가/품목 불일치/미래 �
 로컬 API 및 공개 정적 preview에서 방향 곡선과 2-Hop 확장 17개 path, 기업 설명/확대, 관계선 제품·계약 원문, 기업 상세(제품·조달·고객·시설) 연결, Esc/닫기 버튼을 확인했다. 모바일 390px에서 홈 문서 폭 375px, 팝업 좌우 26–349.2px로 넘침 없음. 초기 모바일 min-content 넘침은 grid 자식 min-width와 내부 스크롤로 수정했다. 리스크 데스크·공식 적용 조건·개인 담당/상태 저장, 대응 JSON·브리핑 HTML 실제 다운로드와 분석 ID/관계도/대응/시계열/인용 미리보기를 확인했다. 외부 AI 실호출은 사용자 보류로 수행하지 않았다.
 
 최종 staged 실행 소스: Python 3.11, validate exit 0, unittest exit 0 (359 tests, 42.728초). stdout/stderr는 final_validate.log / final_unittest.log, 실행 내용 hash는 tested_code_manifest.json에 보존했다. Node syntax와 Python AST도 통과했다. 공개 사이트 배포 확인은 후속 릴리스 기록으로 구분한다.
+
+## 공개 배포 확인
+
+- 공개 URL: https://dkwl1020.github.io/KOTRA-Supply-Chain-Intelligence/
+- 실행 소스: `d379526d2da985d458f429383d0e1c25c4817122` (`codex/supply-chain-workspace`)
+- Pages artifact: `c2c615ce6e0b08b428392a765faa984f619714cc` (`gh-pages`), GitHub build `built`, 익명 HTTPS 200.
+- 공개 파일 39개 전부 해당 Git blob과 bytes 일치. public-data SHA256 `a6df8d1e421f032a8ef1b7e2a633b56c72314616d0e8aaa21c82fd75e9e2ecc7`.
+- 실제 공개 화면: 방향 곡선 3개(비어 있지 않은 d/실제 bounds), 기업 설명과 Esc 닫기, 리스크 데스크 8개, 공식 대응/조건/개인 추적 폼, AI 미연결 상태. 전체 공급망 2-Hop 16개 노드에서 기업 설명→SK하이닉스 기업 상세 연결을 확인했다. 해당 공개 검수 console errors 0.
+- 운영 DB/env/원문 캐시·개인 메모·AI job DB는 배포하지 않았다. 로컬 서버를 공개하지 않았다. 사이트는 외부 AI 호출 없이 공식 근거와 조사 연결/대응을 제공한다.
+- 소스 push 후 빌드 최초 직접 script 실행은 Python module 검색 경로 오류로 실패했다. `python -m scripts.build_public_site`로 실행해 성공했다. Pages 생성/권한 재설정 없이 기존 배포 경로를 유지했다.
+- 복구 패치 `patches/phase_28.patch`는 작업 전 bytes 기준 정·역 적용을 검증했다. 기존 dirty 변경을 보존했다.
