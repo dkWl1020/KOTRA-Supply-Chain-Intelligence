@@ -1,6 +1,6 @@
 {
-  "source_commit": "724eed3f4d62ac88b7c7b47022fef6f4a21567ca",
-  "public_data_sha256": "f910fed088ac02354c1d35020a6a3a9a11cce1ca5436a790742294ad8e1e78ec",
+  "source_commit": "8f50776fdf5758b6937e4457a97c055063e3eb5c",
+  "public_data_sha256": "232c5b904f72c4f75f6e63d71e89d1af5bb25d3ce6a2e1a846fa8ed5695e4585",
   "entities": 75,
   "relationships": 61,
   "scope": "reviewed_public_reference",
