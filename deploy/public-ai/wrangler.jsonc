@@ -8,7 +8,7 @@
   "vars": {
     "AI_ENABLED": "false",
     "ALLOWED_ORIGIN": "https://dkwl1020.github.io",
-    "GEMINI_MODEL": "gemini-3.5-flash-lite",
+    "GEMINI_MODEL": "gemini-2.5-flash-lite",
     "DAILY_CALL_LIMIT": "10",
     "IP_DAILY_LIMIT": "5"
   },
