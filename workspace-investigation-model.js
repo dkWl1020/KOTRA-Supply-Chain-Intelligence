@@ -23,7 +23,7 @@ function ivMatch(issue,filters,catalog){
  if(product&&!issue.product_ids?.includes(product))return false;
  if(industry&&!issue.industry_ids?.includes(industry))return false;
  if(company&&!ivPaths(catalog,issue).some(p=>p.company_id===company))return false;
- if(region&&!issue.region_ids?.some(id=>ivRegions(region).includes(id))&&!ivPaths(catalog,issue).some(p=>ivCompanyRegions(catalog,p.company_id).some(id=>ivRegions(region).includes(id))))return false;
+ if(region&&issue.scope_type!=='national_policy_context'&&!issue.region_ids?.some(id=>ivRegions(region).includes(id))&&!ivPaths(catalog,issue).some(p=>ivCompanyRegions(catalog,p.company_id).some(id=>ivRegions(region).includes(id))))return false;
  if(q){const needle=q.toLocaleLowerCase(),companies=catalog.entities.filter(n=>issue.company_ids?.includes(n.id)),products=catalog.products.filter(p=>issue.product_ids?.includes(p.product_id));
   const text=[issue.title,issue.summary,...(issue.facts||[]).map(f=>f.text),...companies.map(n=>n.name+' '+n.name_en),...products.map(p=>p.product_name+' '+(p.related_hs6||''))].join(' ').toLocaleLowerCase();if(!text.includes(needle))return false;}
  return true;
