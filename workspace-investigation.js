@@ -8,7 +8,7 @@ async function renderInvestigationCalendar(token){
  $('iv-calendar-scope').onchange=e=>navigate('/events?'+new URLSearchParams({view:'calendar',month,scope:e.target.value}));
  $('iv-calendar-month').onchange=e=>navigate('/events?'+new URLSearchParams({view:'calendar',month:e.target.value}));
  $('iv-next-date').onclick=()=>{const next=allRows.find(r=>r.days>=0);if(next)navigate('/events?view=calendar&month='+next.date.slice(0,7));else notice('등록된 예정 일정이 없습니다.');};
- $('iv-ics').onclick=()=>{const url=URL.createObjectURL(new Blob([ivIcs(rows)],{type:'text/calendar;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download='kotra-official-calendar.ics';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+ $('iv-ics').onclick=()=>riskDownload(new Blob([ivIcs(rows)],{type:'text/calendar;charset=utf-8'}),'kotra-official-calendar.ics');
  $('iv-note-save').onclick=()=>{const notes=ivStorage('kotra-calendar-notes',{});notes[month]=$('iv-calendar-note').value;ivStore('kotra-calendar-notes',notes);notice('이 브라우저에 메모를 저장했습니다.');};
  document.querySelectorAll('[data-iv-interest]').forEach(b=>b.onclick=()=>{const ids=ivStorage('kotra-sc-dates',[]),id=b.dataset.ivInterest;ivStore('kotra-sc-dates',ids.includes(id)?ids.filter(v=>v!==id):[...ids,id]);renderInvestigationCalendar(token);});
 }

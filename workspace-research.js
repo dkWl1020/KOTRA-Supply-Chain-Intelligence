@@ -11,7 +11,7 @@ async function saveToResearch(item){
  const button=document.activeElement;
  try{if(button?.tagName==='BUTTON')button.disabled=true;
  const parsed=new URL(item.url,location.origin);const entity=decodeURIComponent(parsed.pathname.split('/')[2]||'');
- await mutate(researchApi+'/items',{kind:item.type,entity_id:entity});notice('리서치에 저장했습니다.');
+ const saved=await mutate(researchApi+'/items',{kind:item.type,entity_id:entity});caseRemember(saved.id);notice('조사 바구니에 담았습니다.');
  if(button?.tagName==='BUTTON')button.textContent='저장됨';
  }catch(e){notice(e.message,true);}finally{if(button?.tagName==='BUTTON')button.disabled=false;}
 }
