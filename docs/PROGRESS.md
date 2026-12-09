@@ -1,3 +1,7 @@
+## 2026-12-08 Phase38 AI·보고서 핵심 요약
+
+AI 답변/신규 보고서 핵심 리스크→관련 기업→우선 대응, 직접 인용·접힌 전체 근거/조건·AI답변→요약보고서 구현. 기존 긴 결과는 원본 보존 및 짧은 표시/부록 분리, 기존8브리핑 호환. 로컬 PC/모바일·보고서 preview/HTML·DOCX 다운로드 검수. validate0/386tests OK47.422초. 공개 질문·서버/Pages 후속 검수: docs/supply_chain/PHASE38_AI_BRIEF.md.
+
 ## 2026-12-08 Phase37 공개 검수·push 완료
 
 source1131d25/Pages427baf3 built·공개44파일 Git 바이트 일치. 공개 PC/모바일26화면·대표7기업14상세·13이슈26대응 성공, overflow/console error0. 전체 기업150상세 로컬검수·50개 명사형 소개·34대응 제목과 실행 절차/조건 보존. validate0/385tests OK48.863초. AI 근거 해시 동일·기존 Worker/한도 유지·추가 호출 없음. 상세: docs/supply_chain/PHASE37_EDITORIAL.md. 패치 patches/phase_37.patch, 체크포인트 runtime/phase37_20261208/checkpoint.json.

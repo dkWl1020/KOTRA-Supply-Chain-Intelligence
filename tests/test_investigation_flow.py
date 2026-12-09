@@ -20,6 +20,7 @@ document:{getElementById:()=>null},
 ivName:(c,id)=>c.entities.find(n=>n.id===id)?.name||id,
 ivProductName:(c,id)=>c.products.find(n=>n.product_id===id)?.product_name||id,
 ivPaths:()=>[{edges:[{id:'ISSUE-EDGE'}]}],
+IV_STATUS:{monitoring:'검토'},ivIssueSummary:i=>i.summary||i.title,riskActionTitle:a=>a.text,RISK_ACTION_LABELS:{analyst_recommended:'조사 권고'},
 RISK_TASK_STATES:{acting:'대응 중',done:'완료'},
 esc:s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),
 ivCites:()=>'<a href="https://official.test">원문</a>'};
@@ -67,10 +68,10 @@ assert.throws(()=>run('caseApplyBackup(plan)'));assert.equal(values.get('kotra-i
 
     def test_report_personal_actions_are_scoped_and_separated_from_official_evidence(self):
         self.node(r"""
-run("var data={catalog:{entities:[{id:'CO-ONE',name:'One'}],products:[]},issues:[{id:'ISS-ONE',title:'Official issue',actions:[{id:'a1',text:'Official conditional guidance'}]}]};var records={one:{issue_id:'ISS-ONE',action_id:'a1',status:'acting',owner:'Desk',note:'personal memo'},other:{issue_id:'ISS-TWO',action_id:'a2',note:'unrelated secret'}};var sections=caseReportSections({...caseEmpty(),issue:'ISS-ONE',question:'My question'},[{kind:'sc_risk',entity_id:'ISS-ONE||',snapshot_json:JSON.stringify({issue_id:'ISS-ONE'})}],records,data,true)");
-const sections=read('sections');assert.equal(sections[0].heading,'조사 질문과 범위');assert(sections[1].heading.includes('개인'));
-assert(sections[1].text.includes('Official conditional guidance'));assert(sections[1].text.includes('personal memo'));assert(!JSON.stringify(sections).includes('unrelated secret'));
-assert.equal(run("caseReportSections(caseEmpty(),[],records,data,false).length"),1);
+run("var data={catalog:{entities:[{id:'CO-ONE',name:'One'}],products:[]},issues:[{id:'ISS-ONE',title:'Official issue',status:'monitoring',company_ids:['CO-ONE'],actions:[{id:'a1',text:'Official conditional guidance'}]}]};var records={one:{issue_id:'ISS-ONE',action_id:'a1',status:'acting',owner:'Desk',note:'personal memo'},other:{issue_id:'ISS-TWO',action_id:'a2',note:'unrelated secret'}};var sections=caseReportSections({...caseEmpty(),issue:'ISS-ONE',question:'My question'},[{kind:'sc_risk',entity_id:'ISS-ONE||',snapshot_json:JSON.stringify({issue_id:'ISS-ONE'})}],records,data,true)");
+const sections=read('sections');assert.deepEqual(sections.slice(0,3).map(s=>s.heading),['핵심 리스크','관련 기업','우선 대응']);assert(sections.some(s=>s.heading.includes('개인')));
+assert(sections.find(s=>s.heading.includes('개인')).text.includes('Official conditional guidance'));assert(sections.find(s=>s.heading.includes('개인')).text.includes('personal memo'));assert(!JSON.stringify(sections).includes('unrelated secret'));
+assert.equal(run("caseReportSections(caseEmpty(),[],records,data,false).length"),3);
 """)
 
     def test_product_and_issue_emphasis_use_existing_edge_ids(self):

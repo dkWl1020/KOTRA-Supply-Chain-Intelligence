@@ -13,7 +13,7 @@ def public_run(run, analysis):
         raise ValueError('실제 Gemini 분석 결과만 게시할 수 있습니다.')
     if run.get('analysis_id')!=analysis['analysis_id'] or run.get('input_sha256')!=analysis['input_sha256']:
         raise ValueError('AI 브리핑과 현재 근거가 다릅니다. 현재 근거로 다시 생성하세요.')
-    if run.get('review_state')!='needs_review' or run.get('prompt_version')!=risk_ai.PROMPT_VERSION:
+    if run.get('review_state')!='needs_review' or run.get('prompt_version') not in {'risk-evidence-v2', risk_ai.PROMPT_VERSION}:
         raise ValueError('지원하지 않는 AI 결과 검토 상태/프롬프트입니다.')
     risk_ai.validate(run.get('result'),analysis)
     # Never publish arbitrary fields, user questions, request bodies, jobs or notebooks.
