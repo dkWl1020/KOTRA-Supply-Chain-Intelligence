@@ -29,3 +29,15 @@
 ### 사용자 후속 요청: 기업 소개 문장 정리
 
 허용 범위에 api/supply_chain_data.py, data/supply_chain_reference.json, workspace-case.js 및 workspace-investigation.js 추가. Trident 공식 홈페이지(https://tridentseafoods.com/ 의 Anchored In Alaska/Capabilities/Premium Food Service)를 추가로 읽고 실제 사업 소개로 교체했다. 자동 프로필은 기록의 존재를 설명하는 문장 대신 주요 공급·조달 품목을 표시하고, 실제 검토한 사업 소개는 보존한다. 기업 상세 상단의 반복 주의 문장과 하단의 중복 이슈 블록을 제거했다. 과거 상태 배지·직접/공급망 단계 구분·대응 적용 조건·원문·자료 범위는 보존한다. 현재 사고나 규제 적용을 새로 단정하지 않는다. 후속 수정 후 전체 검증과 PC/모바일 검수를 재수행한다.
+
+## 최종 공개 반영 및 후속 검수
+
+후속 문구 수정까지 검증한 실행 소스 `77c543507218819c33aa7a5ce89ef1f6678eae0b`와 Pages `f778c5f83557ddbe85253a01a0fdcab3dc4a5dee`를 push했다. 공개 build built/HTTP200, public-data SHA256 `efb2057999b5c27af84596f168d8689f95066cb74b4be91fb4cb9d5ec61c4374`; 공개44파일 전부 배포 Git 바이트와 일치했다. source branch는 codex/supply-chain-workspace, 배포는 gh-pages이다. 최종 문구 수정 후 격리 validate exit0, unittest exit0/383 tests OK46.089초. 기존 미커밋 파일은 보존했다.
+
+공개 HTTPS 주소에서5기업×PC1440/모바일390 총10흐름을 다시 실행했다. 각 네트워크→기업 상세→대응3개→조건 펼치기 성공, 가로 넘침0/console error0. Trident는 사업 소개 교체·상단 반복 주의 문장 제거·중복 이슈 블록 제거·과거 사례 배지 보존을 공개 모바일 스크린샷으로 확인했다. 실제 별도 휴대폰 하드웨어에서 수행했다고 주장하지 않는다.
+
+Worker 버전 `3a87e8dc-0957-465f-9ab1-c0592ca20d98`, 공개 capabilities의 configured=true/소스 일치/근거 버전 `cda43644a6004c1a5f98844f41d93cd718a21253bbe42165459603c8031b09ca` 일치 확인. 새5이슈의 서버 selectAnalysis·입력해시 선택 통과. 기존 Secrets/동일 Durable Object 및 global10/network5 한도 유지, 카운터 초기화·새 키·추가 Gemini 생성 호출 없음. 기존8개 실제 생성 AI 브리핑은 그대로 유지되며 새5건의 미리 생성된 AI 브리핑을 만들었다고 주장하지 않는다. 새5건도 공개 질문용 근거에 포함되어 있다.
+
+로컬 원문403인 Lonza2건은 공식 웹 도구 본문 검토와 직접 다운로드 실패를 구분했다. npx --no-install 버전 확인은 루트에 해당 패키지가 없어 exit1(자동 설치 없음), 기존 runtime/phase30 tools의 Wrangler4.171.1로 정상 배포했다. 검증·스냅샷·배포 로그는 ignored runtime/phase36_20261208에 있다.
+
+체크포인트: 요청한 공식5사 보충·조건부 대응·과거/현재 분리·기업 소개 문구 정리·PC/모바일 및 공개 검수·배포 완료. 로컬 운영 DB/개인 기록은 배포하지 않았다. 이슈13/기업75/관계61/기존 AI브리핑8. 후속 수집 때는 각 회사의 더 최신 공식 공시·운항 공지를 대조하고, 입력해시가 바뀌면 Worker evidence를 같이 갱신한다. 신규 사고로 승격하려면 개별 영향 근거가 필요하다. 이 기록만을 근거로 새 수집·호출을 자동 실행하지 않는다.
