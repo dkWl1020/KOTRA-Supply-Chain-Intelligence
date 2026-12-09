@@ -1,5 +1,21 @@
 'use strict';
 let layoutGraphObserver=null;
+// Keep company names and targets readable in CSS pixels even when fitting a graph.
+function scReadableGraph(svg,g,layout,scale){
+ if(g.layout==='flow')return;
+ const unit=1/Math.max(.12,scale);
+ svg.querySelectorAll('[data-node]').forEach(el=>{const p=layout.positions[el.dataset.node],root=el.dataset.node===g.root;p.baseRadius??=p.radius;p.radius=Math.max(p.baseRadius,(root?29:23)*unit);el.querySelector('.sc25-node-body')?.setAttribute('r',p.radius);el.querySelector('.sc25-node-halo')?.setAttribute('r',p.radius+5*unit);const text=el.querySelector('.sc25-node-label');if(text){text.style.fontSize=(root?18:16)*unit+'px';text.setAttribute('y',p.radius+21*unit);text.querySelectorAll('tspan').forEach((t,i)=>t.setAttribute('dy',i?20*unit:0));}const glyph=el.querySelector('.sc25-node-glyph');if(glyph){const factor=Math.max(1,.9*unit);glyph.setAttribute('transform',`translate(${-14*factor},${-14*factor}) scale(${factor})`);}});
+ const pairs=new Map();g.edges.forEach(e=>{const key=e.from+'|'+e.to;if(!pairs.has(key))pairs.set(key,[]);pairs.get(key).push(e.id);});
+ svg.querySelectorAll('[data-edge]').forEach(el=>{const e=g.edges.find(row=>row.id===el.dataset.edge),group=pairs.get(e.from+'|'+e.to),curve=scCurve(layout.positions[e.from],layout.positions[e.to],(group.indexOf(e.id)-(group.length-1)/2)*42,e.from===e.to);el.querySelectorAll('path').forEach(path=>path.setAttribute('d',curve.path));const caption=el.querySelector('.sc24-edge-caption');if(caption)caption.setAttribute('transform',`translate(${curve.label.x},${curve.label.y}) scale(${unit})`);});
+}
+// Keep company names and targets readable in CSS pixels even when fitting a graph.
+function scReadableGraph(svg,g,layout,scale){
+ if(g.layout==='flow')return;
+ const unit=1/Math.max(.12,scale);
+ svg.querySelectorAll('[data-node]').forEach(el=>{const p=layout.positions[el.dataset.node],root=el.dataset.node===g.root;p.baseRadius??=p.radius;p.radius=Math.max(p.baseRadius,(root?29:23)*unit);el.querySelector('.sc25-node-body')?.setAttribute('r',p.radius);el.querySelector('.sc25-node-halo')?.setAttribute('r',p.radius+5*unit);const text=el.querySelector('.sc25-node-label');if(text){text.style.fontSize=(root?18:16)*unit+'px';text.setAttribute('y',p.radius+21*unit);text.querySelectorAll('tspan').forEach((t,i)=>t.setAttribute('dy',i?20*unit:0));}const glyph=el.querySelector('.sc25-node-glyph');if(glyph){const factor=Math.max(1,.9*unit);glyph.setAttribute('transform',`translate(${-14*factor},${-14*factor}) scale(${factor})`);}});
+ const pairs=new Map();g.edges.forEach(e=>{const key=e.from+'|'+e.to;if(!pairs.has(key))pairs.set(key,[]);pairs.get(key).push(e.id);});
+ svg.querySelectorAll('[data-edge]').forEach(el=>{const e=g.edges.find(row=>row.id===el.dataset.edge),group=pairs.get(e.from+'|'+e.to),curve=scCurve(layout.positions[e.from],layout.positions[e.to],(group.indexOf(e.id)-(group.length-1)/2)*42,e.from===e.to);el.querySelectorAll('path').forEach(path=>path.setAttribute('d',curve.path));const caption=el.querySelector('.sc24-edge-caption');if(caption)caption.setAttribute('transform',`translate(${curve.label.x},${curve.label.y}) scale(${unit})`);});
+}
 function layoutCompactContext(){
  const bar=$('case-context');if(!bar||bar.querySelector('.layout-context-details'))return;
  const main=bar.querySelector('.case-context-main'),editor=main.querySelector('details'),tags=bar.querySelector('.case-context-tags'),settings=document.createElement('details');settings.className='layout-context-details';settings.innerHTML='<summary>조사 설정</summary>';
@@ -34,7 +50,8 @@ function layoutAfterRender(route){
   if(options){const more=document.createElement('details');more.className='layout-network-options';more.innerHTML='<summary>관계 표시 설정</summary>';options.before(more);more.append(options);}
   const form=$('sc-filters');if(form){const extra=document.createElement('details');extra.className='layout-supply-filters';extra.innerHTML='<summary>방향·깊이·관계 범위</summary><div></div>';form.append(extra);form.querySelectorAll(':scope > .field:not(.grow)').forEach(f=>extra.lastElementChild.append(f));}
   const tools=view.querySelector('.sc24-tools');if(tools){const extra=document.createElement('details');extra.className='layout-graph-tools';extra.innerHTML='<summary>찾기·배치·다운로드</summary><div></div>';tools.append(extra);['sc-node-find','sc-node-options','sc-find-node','sc-layout','sc-labels','sc-readable','sc-export-svg','sc-export-png'].forEach(id=>{const el=$(id);if(el){const label=tools.querySelector('label[for="'+id+'"]');if(label)extra.lastElementChild.append(label);extra.lastElementChild.append(el);}});}
+  if($('sc-labels'))$('sc-labels').textContent='선택 관계명 표시';
   const back=view.querySelector(':scope > .iv-anchor-nav');if(back)back.classList.add('layout-back-context');
-  const canvas=$('sc-network');if(canvas&&typeof ResizeObserver!=='undefined'){let last='';layoutGraphObserver=new ResizeObserver(()=>{if(!canvas.isConnected){layoutGraphObserver?.disconnect();return;}const rect=canvas.getBoundingClientRect(),size=Math.round(rect.width)+'x'+Math.round(rect.height);if(size!==last){last=size;$('sc-fit')?.click();}});layoutGraphObserver.observe(canvas);}
+  const canvas=$('sc-network');if(canvas&&typeof ResizeObserver!=='undefined'){let last='';layoutGraphObserver=new ResizeObserver(()=>{if(!canvas.isConnected){layoutGraphObserver?.disconnect();return;}const rect=canvas.getBoundingClientRect(),size=Math.round(rect.width)+'x'+Math.round(rect.height);if(size!==last){last=size;canvas.dispatchEvent(new Event('sc-frame-readable'));}});layoutGraphObserver.observe(canvas);}
  }
 }
