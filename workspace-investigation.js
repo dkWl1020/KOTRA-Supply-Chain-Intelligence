@@ -79,6 +79,6 @@ async function renderInvestigationProduct(token){
 }
 async function ivEnhanceCompany(dialog,company){
  const d=await ivData();if(!dialog.isConnected)return;const c=d.catalog,related=d.issues.filter(i=>i.company_ids.includes(company)||ivPaths(c,i).some(p=>p.company_id===company)),context={...ivContext};
- const area=document.createElement('section');area.className='iv-company-context';area.innerHTML=`<p class="eyebrow">조사 맥락</p>${context.product?`<p>${link(ivProduct(context.product),ivProductName(c,context.product))}에서 이 기업의 역할을 살펴보고 있습니다.</p>`:''}<h3>관련 이슈와 조사 연결</h3>${related.map(i=>`<p>${ivBadge(i)}${link(ivUrl(i.id,{company,...(context.product?{product:context.product}:{})}),i.title)}</p>`).join('')||`<p>${source(company==='CO-MICRON'?'https://investors.micron.com/':'https://www.sec.gov/edgar/search/','기업 공시·사업 원문에서 조사')}</p>`}<p class="iv-caption">관련 사건·관계가 이 기업의 피해를 입증하지는 않습니다.</p>`;dialog.querySelector('#sc-tab-rel').prepend(area);
+
  const financials=document.createElement('div');financials.className='iv-financial-sources';financials.innerHTML=`<h3>재무·분기보고서 원문</h3><p class="iv-caption">회계기간·통화·연결 범위를 맞춰 매출·환율·물량 요인을 비교하세요.</p>${source('https://www.sec.gov/edgar/search/#/q='+encodeURIComponent(ivName(c,company)),'SEC 공시 검색')}`;dialog.querySelector('#sc-tab-sources').append(financials);
 }
