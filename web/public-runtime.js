@@ -100,9 +100,9 @@ async function publicDiscovery(kind,token){
 }
 async function publicMap(token){
  const data=await publicBundle,region=query().get('region')||'US-WA';if(token!==generation)return;
- title('시설과 사업장','공식 등록 좌표와 기업이 공개한 사업장 자료를 살펴보세요.');
+ title('시설과 사업장','');
  $('view').innerHTML=`<section class="panel"><div id="public-facility-map" style="height:470px"></div></section><section class="section-gap"><h2>기업별 사업장 원문</h2><div class="sc-company-grid">${data.catalog.entities.filter(n=>data.catalog.facilities.some(f=>[f.operator_company_id,f.owner_company_id,f.related_company_id].includes(n.id))).map(scCompanyCard).join('')}</div></section>`;
- if(window.L){const map=workspaceMap=L.map('public-facility-map').setView(region==='US-AK'?[63,-153]:[44,-120],5);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors'}).addTo(map);const boundary=data.boundaries[region];if(boundary?.ready){const layer=L.geoJSON(boundary).addTo(map);map.fitBounds(layer.getBounds());}
+ if(window.L){const map=workspaceMap=L.map('public-facility-map',{zoomAnimation:false,fadeAnimation:false,markerZoomAnimation:false}).setView(region==='US-AK'?[63,-153]:[44,-120],5);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors'}).addTo(map);const boundary=data.boundaries[region];if(boundary?.ready){const layer=L.geoJSON(boundary).addTo(map);map.fitBounds(layer.getBounds(),{animate:false});}
  for(const r of data.maps[region]?.markers||[]){const url=r.registry_id?'https://frs-public.epa.gov/ords/frs_public2/fii_query_detail.disp_program_facility?p_registry_id='+encodeURIComponent(r.registry_id):null;L.circleMarker([r.latitude,r.longitude],{radius:r.count>1?7:5,color:'#367f9f',fillOpacity:.6}).bindPopup(`<strong>${esc(r.name||'시설 묶음')}</strong>${url?'<p>'+source(url,'EPA 시설 원문')+'</p>':''}`).addTo(map);}}
  scBindCompanies($('view'));
 }
@@ -149,10 +149,10 @@ function publicZip(files){
 function publicStart(){
  document.querySelector('.skip').onclick=e=>{e.preventDefault();$('main').focus();$('main').scrollIntoView();};
  discovery=publicDiscovery;renderMap=publicMap;
- supplyView=async token=>{const d=await publicBundle;if(token!==generation)return;title('공급망 원문','기업·제품 관계를 뒷받침하는 공식 발표와 기업 자료입니다.');$('view').innerHTML='<section class="panel panel-pad">'+scSources([...d.catalog.entities.flatMap(n=>n.source_links||[]),...d.catalog.relationships.flatMap(e=>e.evidence||[])])+'</section>';};
+ supplyView=async token=>{const d=await publicBundle;if(token!==generation)return;title('공급망 원문','');$('view').innerHTML='<section class="panel panel-pad">'+scSources([...d.catalog.entities.flatMap(n=>n.source_links||[]),...d.catalog.relationships.flatMap(e=>e.evidence||[])])+'</section>';};
  renderEconomy=async token=>publicDiscovery('companies',token);
  renderDashboard=async token=>renderSupplyHome(token);
- renderAdmin=async()=>{title('공개 자료 안내','이 사이트에는 운영자용 공유 데이터 수정 기능이 없습니다.');$('view').innerHTML='<section class="panel panel-pad"><h2>공식 원문으로 조사하기</h2><a href="'+publicHref('/discovery')+'">기업·제품 탐색</a></section>';};
+ renderAdmin=async()=>{title('공개 자료 안내','');$('view').innerHTML='<section class="panel panel-pad"><h2>공식 원문으로 조사하기</h2><a href="'+publicHref('/discovery')+'">기업·제품 탐색</a></section>';};
  const oldResearch=renderResearch;renderResearch=async token=>{await oldResearch(token);if(token===generation){const p=document.createElement('p');p.className='note';p.textContent='조사 메모와 보고서는 이 브라우저에만 저장됩니다. 공유 링크로 다른 사람에게 공개되지 않습니다.';$('view').prepend(p);}};
  const fixLinks=()=>{document.querySelectorAll('a[href^="/"]').forEach(a=>{const value=a.getAttribute('href');if(/^\/(dashboard|discovery|supply-chain|research|companies|facilities|events|issues|map|industries|regions)(\/|\?|$)/.test(value))a.href=publicHref(value);});document.querySelectorAll('a[href*="/export?format=pdf"]').forEach(a=>{if(a.textContent!=='PDF 인쇄·저장')a.textContent='PDF 인쇄·저장';a.removeAttribute('download');});};
  new MutationObserver(fixLinks).observe(document.body,{childList:true,subtree:true});fixLinks();

@@ -1,6 +1,6 @@
 'use strict';
 async function renderEconomy(token){
- title('산업·지역 비교','동일한 산업코드·연도·단위로 지역과 기간을 비교합니다.');
+ title('산업·지역 비교','');
  const p=query(),code=p.get('naics')||'00',year=Number(p.get('year'))||2023,metric=p.get('metric')||'establishments';
  const metrics={establishments:'사업체 수',employment:'고용 인원',annual_payroll_thousands:'연간 급여 (천 USD)'};
  if(!metrics[metric]||!/^\d{2,6}$/.test(code))throw Error('산업코드 또는 지표를 확인하세요.');

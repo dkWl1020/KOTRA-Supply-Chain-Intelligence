@@ -41,3 +41,6 @@ function ivIcs(rows){
   lines.push('BEGIN:VEVENT','UID:'+escape(row.id)+'@kotra-research','DTSTAMP:'+stamp,'DTSTART;VALUE=DATE:'+row.date.replaceAll('-',''),'DTEND;VALUE=DATE:'+end.toISOString().slice(0,10).replaceAll('-',''),'SUMMARY:'+escape(row.title),'DESCRIPTION:'+escape([row.kind,row.scope_note,...(row.sources||[]).map(s=>s.url)].filter(Boolean).join('\n')),'END:VEVENT');}
  return [...lines,'END:VCALENDAR'].map(fold).join('\r\n')+'\r\n';
 }
+
+const IV_ISSUE_SUMMARIES={"ISS-BOEING-IAM-2024":"2024년 IAM 파업 종료·생산 재개 경과","ISS-FAA-7379-2024":"특정 737-9 검사·시정조치 및 증산 제한 경과","ISS-MICRON-IDAHO-CAPACITY-ENERGY":"Boise 신규 fab 전력 계약·승인 요금표·증설 일정","ISS-CHIPS-GUARDRAILS":"CHIPS 협약 수혜자의 해외 투자·기술협력 요건","ISS-FDA-FOOD-TRACEABILITY":"대상 식품·사업자 추적기록 및 집행 유예 기준","ISS-BIS-REMOTE-ACCESS-2026":"첨단 반도체·해외 데이터센터 원격 접근 수출통제","ISS-FAA-SUPPLIER-OVERSIGHT-2026":"항공기 제조·공급사 품질보증 감독 및 의심 부품 대응","ISS-FAA-737-STRUCTURE-2026":"특정 737 MAX 기체 구조 검사·조치 요건","ISS-VESTAS-OFFSHORE-QUALITY":"해상풍력 프로젝트 운영비 증가·공급사 품질 조건","ISS-LONZA-SUPPLY-CONTINUITY":"핵심 원료·대체 공급사·제조거점의 공급 연속성","ISS-TRIDENT-RECALL-2021":"2021년 연어버거 특정 로트의 금속 이물 가능성·자발적 회수","ISS-AMD-EXPORT-LICENSES":"Instinct MI308·MI325 제품별 수출 허가·출하 조건","ISS-MAERSK-SUEZ-ROUTING":"AE1·AE2·AE3 수에즈 경유 전환 계획·보안 조건"};
+const ivIssueSummary=issue=>IV_ISSUE_SUMMARIES[issue.id||issue.issue_id]||issue.summary||'';

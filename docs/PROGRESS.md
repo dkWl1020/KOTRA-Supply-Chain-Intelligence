@@ -1,3 +1,7 @@
+## 2026-12-08 Phase37 명사형 소개·화면 정리
+
+75기업 검토·긴 소개50개 명사형 축약,13이슈/34대응 제목 축약·원래 실행 절차/적용조건 접힘 보존. 중복 안내 제거/자료 기준19문단 접기, 공개 주요/기존 페이지 문구 정리. PC/모바일 기업 상세150건·대응26건·주요화면26건 검수. 지도 transition 오류 수정 후 캐시 분리26화면 오류/넘침0. 격리 validate0/385tests OK48.863초. 공식 근거·13분석·8AI브리핑·운영DB/키/한도 보존. 공개 반영 후속: docs/supply_chain/PHASE37_EDITORIAL.md.
+
 ## 2026-12-08 Phase36 공개 반영 완료
 
 공식5기업 이슈/대응 및 사업 중심 소개 반영 완료. 최종383tests OK46.089초/validate0. 공개 PC·모바일5기업×2동선 및44파일 Git바이트 일치, Pages77c5435소스/f778c5f배포 확인. Worker3a87e8dc·13이슈 근거 버전 일치, global10/network5 유지. 과거 리콜1건과 현재 검토4건 구분. 자료·실제 검수 범위·한계·후속 절차: docs/supply_chain/PHASE36_COMPANY_RISK.md. 패치 patches/phase_36.patch 및 로그 runtime/phase36_20261208 보존.
