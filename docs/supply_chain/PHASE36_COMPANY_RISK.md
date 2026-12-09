@@ -25,3 +25,7 @@
 신규2개 테스트는5기업 직접 연결·공식 출처·대응 링크·적용조건·미평가/비경보 및 리콜 로트/계획 날짜/미확인 발행일 보존을 검사한다. 기존 historical 개수 고정2 단언을 기존2+추가사례 포함 조건으로 수정했다. 7개 표적 테스트 exit0. 전체 격리 검증·공개 배포 결과는 후속 기록한다.
 
 전체 격리 검증: validate exit0, unittest exit0 /383 tests OK61.099초. 실제 Python3.11 설치 실행 파일 사용. stdout+stderr는 runtime/phase36_20261208/final_validate.log 및 final_unittest.log에 저장. 기존 Phase32 온라인 SQLite 백업을 둔 격리 mirror에 staged 소스를 반영했으며 운영 DB 쓰기는 없다. JS syntax/diff whitespace 검사 통과. 공개 반영은 다음 절에 기록한다.
+
+### 사용자 후속 요청: 기업 소개 문장 정리
+
+허용 범위에 api/supply_chain_data.py, data/supply_chain_reference.json, workspace-case.js 및 workspace-investigation.js 추가. Trident 공식 홈페이지(https://tridentseafoods.com/ 의 Anchored In Alaska/Capabilities/Premium Food Service)를 추가로 읽고 실제 사업 소개로 교체했다. 자동 프로필은 기록의 존재를 설명하는 문장 대신 주요 공급·조달 품목을 표시하고, 실제 검토한 사업 소개는 보존한다. 기업 상세 상단의 반복 주의 문장과 하단의 중복 이슈 블록을 제거했다. 과거 상태 배지·직접/공급망 단계 구분·대응 적용 조건·원문·자료 범위는 보존한다. 현재 사고나 규제 적용을 새로 단정하지 않는다. 후속 수정 후 전체 검증과 PC/모바일 검수를 재수행한다.

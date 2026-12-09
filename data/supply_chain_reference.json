@@ -606,7 +606,14 @@
       "source_ids": [
         "site-co-trident"
       ],
-      "official_url": "https://tridentseafoods.com/"
+      "official_url": "https://tridentseafoods.com/",
+      "profile": {
+        "overview": "알래스카 자연산 수산물을 가공·공급하며, 글로벌 식품 서비스 시장에 수산가공제품을 제공한다.",
+        "source_ids": [
+          "site-co-trident"
+        ],
+        "basis": "official_company_review"
+      }
     },
     {
       "id": "CO-SILVERBAY",

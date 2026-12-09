@@ -135,8 +135,8 @@ def company_profile(entity,edges,names):
                           'relationship_id':edge['id'],'realization':edge.get('realization')})
         if len(portfolio)==3:break
     overview=entity.get('role','')
-    if portfolio:overview=(overview+' · 'if overview else'')+'공식 자료에 '+', '.join(p['name']for p in portfolio)+' 관련 관계가 기록되어 있다.'
-    if not overview:overview=entity['name']+'의 공식 사업·기관 자료와 관련 원문을 연결했다.'
+    if not overview and portfolio:
+        overview=('주요 공급 품목: ' if outputs else '주요 조달 품목: ')+', '.join(p['name'] for p in portfolio)
     return {'overview':overview,'portfolio':portfolio,'source_ids':entity.get('source_ids',[]),'basis':'attributed_relationship_summary'}
 
 

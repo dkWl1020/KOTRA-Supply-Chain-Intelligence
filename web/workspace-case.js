@@ -89,7 +89,7 @@ async function caseCompany(dialog,id){
  row.innerHTML=state.issue?link(caseIssueUrl(state),'선택 이슈로 돌아가기')+link(caseIssueUrl(state,'actions'),'이 기업의 적용·대응 검토'):link('/issues','관련 이슈 조사');
  const related=caseCatalog.issues.map(issue=>({issue,direct:issue.company_ids.includes(id),path:ivPaths(caseCatalog.catalog,issue).find(p=>p.company_id===id)})).filter(item=>item.direct||item.path);
  dialog.querySelector('.case-company-risks')?.remove();
- if(related.length){const links=document.createElement('section');links.className='case-company-risks';links.innerHTML='<h3>이 기업에서 살펴볼 이슈·대응</h3>'+related.map(({issue,direct,path})=>'<article><span>'+esc(direct?'직접 연결 이슈':'공급망 '+path.hops+'단계 조사 연결')+' · '+esc(IV_STATUS[issue.status])+'</span>'+link(caseIssueUrl({...state,issue:issue.id}),issue.title)+link(caseIssueUrl({...state,issue:issue.id},'actions'),'적용·대응 검토 →')+'</article>').join('')+'<p class="iv-caption">조사 연결은 이 기업의 피해나 규정 적용을 뜻하지 않습니다.</p>';dialog.querySelector('.sc25-profile-actions')?.after(links);}
+ if(related.length){const links=document.createElement('section');links.className='case-company-risks';links.innerHTML='<h3>이 기업에서 살펴볼 이슈·대응</h3>'+related.map(({issue,direct,path})=>'<article><span>'+esc(direct?'직접 연결 이슈':'공급망 '+path.hops+'단계 조사 연결')+' · '+esc(IV_STATUS[issue.status])+'</span>'+link(caseIssueUrl({...state,issue:issue.id}),issue.title)+link(caseIssueUrl({...state,issue:issue.id},'actions'),'적용·대응 검토 →')+'</article>').join('')+'';dialog.querySelector('.sc25-profile-actions')?.after(links);}
  dialog.querySelector('.sc25-profile-actions')?.after(row);const network=dialog.querySelector('.sc25-profile-actions a.primary');if(network)network.setAttribute('href',caseSupplyUrl(state));
 }
 
