@@ -1,3 +1,7 @@
+## 2026-12-08 Phase38 실제 공개 AI 검수 완료
+
+source3c7af90/Pages890d9de·44파일 bytes 일치, Worker1311bee5/v4·global10/IP5 유지. 실제 공개 AMD 질문1회 정상, 핵심2/대응2·관련기업·공식 claim/action별 인용 검증 및 AMD/BIS 원문 열기 확인. PC/모바일 응답·AI→요약보고서·미리보기 검수, overflow/console0. HTML/DOCX 로컬 실제 다운로드 검수. validate0/386tests OK47.422초. 기존8브리핑·개인기록 보존. 문서 docs/supply_chain/PHASE38_AI_BRIEF.md, 패치 patches/phase_38.patch.
+
 ## 2026-12-08 Phase38 AI·보고서 핵심 요약
 
 AI 답변/신규 보고서 핵심 리스크→관련 기업→우선 대응, 직접 인용·접힌 전체 근거/조건·AI답변→요약보고서 구현. 기존 긴 결과는 원본 보존 및 짧은 표시/부록 분리, 기존8브리핑 호환. 로컬 PC/모바일·보고서 preview/HTML·DOCX 다운로드 검수. validate0/386tests OK47.422초. 공개 질문·서버/Pages 후속 검수: docs/supply_chain/PHASE38_AI_BRIEF.md.
