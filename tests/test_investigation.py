@@ -45,7 +45,7 @@ assert.throws(()=>ivIcs([{date:'2026-02-30'}]));console.log('OK');
         self.assertIn('집행', food['calendar'][0]['title'])
         self.assertIn('제안', food['facts'][1]['text'])
         historic = [i for i in data['issues'] if i['status'] == 'historical']
-        self.assertEqual(len(historic), 2)
+        self.assertTrue({'ISS-BOEING-IAM-2024','ISS-FAA-7379-2024','ISS-TRIDENT-RECALL-2021'} <= {i['id'] for i in historic})
         self.assertTrue(all('현재 경보에서 제외' in i['assessment']['reason'] for i in historic))
         self.assertTrue(all(i['documented_historical_impacts'][0]['sources'] for i in historic))
 

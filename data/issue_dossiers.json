@@ -317,6 +317,126 @@
       "status": "verified",
       "review_method": "official_notice_web_content_review_dates",
       "reviewed_on": "2026-12-07"
+    },
+    {
+      "id": "P36-VESTAS-Q3",
+      "source_id": "P36-VESTAS-Q3",
+      "title": "Vestas - Interim Report, Third Quarter 2026",
+      "publisher": "Vestas / Nasdaq issuer announcement",
+      "url": "https://view.news.eu.nasdaq.com/view?id=b8d3f7369bbe44747fe2fc91227c2e29e&lang=en",
+      "published_at": "2026-11-11",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-08",
+      "claim_locations": "CEO statement: operating costs at a European offshore project"
+    },
+    {
+      "id": "P36-VESTAS-SUPPLIERS",
+      "source_id": "P36-VESTAS-SUPPLIERS",
+      "title": "Supplier quality manual and purchasing terms",
+      "publisher": "Vestas",
+      "url": "https://www.vestas.com/en/about/our-partners/Suppliers",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-08",
+      "claim_locations": "General Purchasing Terms; Supplier Quality Manual revision 3.0; 8D downloads"
+    },
+    {
+      "id": "P36-LONZA-OPS",
+      "source_id": "P36-LONZA-OPS",
+      "title": "Annual Report 2025 / Group Operations",
+      "publisher": "Lonza",
+      "url": "https://www.lonza.com/annualreport/2025/pages/group-operations",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-08",
+      "claim_locations": "Simplifying Procurement Processes / alternative sites and suppliers; reporting year 2025"
+    },
+    {
+      "id": "P36-LONZA-RISK",
+      "source_id": "P36-LONZA-RISK",
+      "title": "Compliance and Integrity / Risk Management",
+      "publisher": "Lonza",
+      "url": "https://www.lonza.com/sustainability/compliance-integrity",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-08",
+      "claim_locations": "Site/supply-chain/quality risk analysis; mitigation and escalation"
+    },
+    {
+      "id": "P36-TRIDENT-RECALL",
+      "source_id": "P36-TRIDENT-RECALL",
+      "title": "Trident Seafoods Recalling Pacific Salmon Burger - Public Notice",
+      "publisher": "Trident Seafoods / FDA",
+      "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/trident-seafoods-recalling-pacific-salmon-burger-public-notice",
+      "published_at": "2021-03-27",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-08",
+      "claim_locations": "Company Announcement / single lot GC101431; distribution and exclusions"
+    },
+    {
+      "id": "P36-FDA-RECALL-GUIDANCE",
+      "source_id": "P36-FDA-RECALL-GUIDANCE",
+      "title": "Initiation of Voluntary Recalls Under 21 CFR Part 7, Subpart C",
+      "publisher": "FDA",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/initiation-voluntary-recalls-under-21-cfr-part-7-subpart-c",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-08",
+      "claim_locations": "March 2022 final guidance; preparation, communications, timely response (day not stated)"
+    },
+    {
+      "id": "P36-AMD-10Q",
+      "source_id": "P36-AMD-10Q",
+      "title": "AMD 10-Q for quarter ended September 26, 2026",
+      "publisher": "AMD",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/amd-20260926.htm",
+      "published_at": "2026-11-04",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-08",
+      "claim_locations": "Risk Factors / Uncertainties involving ordering and shipment / printed page46"
+    },
+    {
+      "id": "P36-BIS-748",
+      "source_id": "P36-BIS-748",
+      "title": "EAR Part 748 / Applications and Documentation",
+      "publisher": "BIS",
+      "url": "https://www.bis.gov/regulations/ear/748",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-08",
+      "claim_locations": "748.1 applications; 748.3 classification and advisory opinions; current displayed 2026-12-08"
+    },
+    {
+      "id": "P36-MAERSK-ROUTE",
+      "source_id": "P36-MAERSK-ROUTE",
+      "title": "Structural changes to AE1, AE2 and AE3 Gemini services",
+      "publisher": "Maersk",
+      "url": "https://www.maersk.com/news/articles/2026/11/16/structural-changes-ae1-ae2-ae3-gemini-trans-suez",
+      "published_at": "2026-11-16",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-08",
+      "claim_locations": "First load port / ETB table; changes dependent on Red Sea stability"
+    },
+    {
+      "id": "P36-MAERSK-UPDATE",
+      "source_id": "P36-MAERSK-UPDATE",
+      "title": "India, Middle East and Africa market update - December 2026",
+      "publisher": "Maersk",
+      "url": "https://www.maersk.com/news/articles/2026/12/02/india-middle-east-and-africa-market-update-december",
+      "published_at": "2026-12-02",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-08",
+      "claim_locations": "Ocean update / Red Sea and Suez Canal; AE1 January2027; shipment planning"
     }
   ],
   "issues": [
@@ -1154,6 +1274,457 @@
       "documented_historical_impacts": [],
       "scope_note": "확인 범위는 공표된 최종 규칙과 FAA 일반 적용 안내입니다. 2026-12-07 현재 모든 후속 AD·AMOC·개별 기체 상태를 전수 확인한 것은 아닙니다. 보잉 고객·한국 기업에 대한 납기 피해나 해당 기체 보유를 기업 관계만으로 확정하지 않습니다.",
       "scope_type": "national_policy_context"
+    },
+    {
+      "id": "ISS-VESTAS-OFFSHORE-QUALITY",
+      "title": "베스타스 해상풍력 프로젝트·품질 조건 점검",
+      "summary": "유럽 해상풍력 프로젝트의 비용 증가 공시와 공급사 품질 절차를 함께 살펴봅니다.",
+      "status": "monitoring",
+      "kind": "quality",
+      "company_ids": [
+        "CO-VESTAS"
+      ],
+      "product_ids": [
+        "PRD-WIND"
+      ],
+      "industry_ids": [
+        "IND-POWER",
+        "IND-MFG"
+      ],
+      "region_ids": [],
+      "entity_link_basis": "Named issuer/company in the official publication. No individual Northwest facility impact inferred.",
+      "facts": [
+        {
+          "text": "베스타스는 2026년 3분기 발표에서 유럽 해상풍력 프로젝트의 운영비 증가가 실적에 부정적으로 작용했다고 설명했습니다.",
+          "source_ids": [
+            "P36-VESTAS-Q3"
+          ]
+        },
+        {
+          "text": "공식 공급사 포털은 품질 매뉴얼, PPAP 관련 개정 내용과 8D 지침·양식을 제공합니다. 구매 조건은 별도 계약 여부와 발주 법인에 따라 대조해야 합니다.",
+          "source_ids": [
+            "P36-VESTAS-SUPPLIERS"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-11",
+          "title": "3분기 공시: 유럽 해상풍력 프로젝트 운영비 증가",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P36-VESTAS-Q3"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT-VESTAS-SCOPE",
+          "text": "발주 법인·계약·제품에 적용되는 구매 조건과 품질 매뉴얼을 원문에서 대조하세요.",
+          "applicability": "베스타스와 실제 거래하는 공급사. 별도 계약이 있는지 먼저 확인",
+          "source_ids": [
+            "P36-VESTAS-SUPPLIERS"
+          ],
+          "verification_url": "https://www.vestas.com/en/about/our-partners/Suppliers",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT-VESTAS-QUALITY",
+          "text": "품질 문제가 확인되면 공급사 담당자와 봉쇄·원인 분석·시정 조치를 정리하고 공식 8D 지침과 양식을 대조하세요.",
+          "applicability": "문제가 확인된 해당 품목·서비스에 한함. 8D 적용 여부와 제출 방식은 계약·담당자와 확정",
+          "source_ids": [
+            "P36-VESTAS-SUPPLIERS"
+          ],
+          "verification_url": "https://www.vestas.com/en/about/our-partners/Suppliers",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT-VESTAS-PROJECT",
+          "text": "대상 프로젝트의 납기·검수·보증 조건을 점검하고 비용·일정 변경이 자사 계약에 미치는 영향을 별도 기록하세요.",
+          "applicability": "해당 프로젝트 참여가 계약으로 확인된 경우. 공시만으로 개별 공급사 지연·불량을 확정하지 않음",
+          "source_ids": [
+            "P36-VESTAS-Q3",
+            "P36-VESTAS-SUPPLIERS"
+          ],
+          "verification_url": "https://view.news.eu.nasdaq.com/view?id=b8d3f7369bbe44747fe2fc91227c2e29e&lang=en",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "공시는 유럽 프로젝트의 비용 증가를 설명합니다. 특정 사고 원인·설비 결함·미국 서북부 시설 중단이나 기존 공급사의 귀책은 이 자료로 확인되지 않습니다.",
+      "scope_type": "company_disclosed_context"
+    },
+    {
+      "id": "ISS-LONZA-SUPPLY-CONTINUITY",
+      "title": "론자 원료·생산거점의 공급 연속성 점검",
+      "summary": "공개된 대체 생산거점·공급사 확보와 위험관리 체계를 바탕으로 조달 조건을 점검합니다.",
+      "status": "monitoring",
+      "kind": "continuity",
+      "company_ids": [
+        "CO-LONZA"
+      ],
+      "product_ids": [
+        "PRD-BIO"
+      ],
+      "industry_ids": [
+        "IND-BIO"
+      ],
+      "region_ids": [],
+      "entity_link_basis": "Named issuer/company in the official publication. No individual Northwest facility impact inferred.",
+      "facts": [
+        {
+          "text": "론자의 2025년 연차보고서는 공급망 기후 위험 분석, 기존 네트워크 내 대체 제조거점의 적격성 확보와 대체 공급사 도입을 설명합니다.",
+          "source_ids": [
+            "P36-LONZA-OPS"
+          ]
+        },
+        {
+          "text": "론자의 위험관리 안내에는 거점의 자연재해·사업중단, 공급망·품질 위험 분석과 필요시 대응·에스컬레이션 절차가 포함됩니다.",
+          "source_ids": [
+            "P36-LONZA-RISK"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-12-31",
+          "title": "2025년 보고기간 종료: 공급 연속성 활동 기록",
+          "kind": "보고기간 말일 · 발행일 아님",
+          "source_ids": [
+            "P36-LONZA-OPS"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT-LONZA-INPUTS",
+          "text": "계약 제품의 핵심 원료·공급 거점·안전재고·재조달 기간을 담당자와 대조해 단일 의존 구간부터 정리하세요.",
+          "applicability": "론자 관련 실제 계약·품목 정보를 보유한 조달 담당자. 공개 보고서의 일반 관리 활동을 특정 품목 부족으로 해석하지 않음",
+          "source_ids": [
+            "P36-LONZA-OPS",
+            "P36-LONZA-RISK"
+          ],
+          "verification_url": "https://www.lonza.com/annualreport/2025/pages/group-operations",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT-LONZA-ALTERNATIVE",
+          "text": "대체 공급사·생산거점이 해당 제품에 적격한지 품질·변경관리 담당자와 먼저 확인하고 전환 절차를 정리하세요.",
+          "applicability": "제품별 승인·검증 및 계약 조건을 충족한 대안에 한함. 다른 거점으로 즉시 전환 가능하다는 뜻 아님",
+          "source_ids": [
+            "P36-LONZA-OPS"
+          ],
+          "verification_url": "https://www.lonza.com/annualreport/2025/pages/group-operations",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT-LONZA-ESCALATE",
+          "text": "중단 징후가 실제 확인되면 해당 거점·품목·복구 일정과 의사결정 담당자를 묶어 후속 조사에 남기세요.",
+          "applicability": "실제 징후가 있을 때 수행하는 조사 제안. 현재 론자 사고 발생을 주장하지 않음",
+          "source_ids": [
+            "P36-LONZA-RISK"
+          ],
+          "verification_url": "https://www.lonza.com/sustainability/compliance-integrity",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "2025년 보고된 예방·복원력 활동을 현재 조달 검토에 연결한 것입니다. 현재 원료 부족·시설 중단·기후 피해가 발생했다는 경보가 아닙니다. 보고서 발행 일자는 추정하지 않았습니다.",
+      "scope_type": "company_disclosed_context"
+    },
+    {
+      "id": "ISS-TRIDENT-RECALL-2021",
+      "title": "트라이던트 2021년 특정 연어버거 로트 리콜",
+      "summary": "당시 특정 로트의 금속 이물 가능성으로 발표된 회수 사례입니다. 현재 경보와 분리해 추적·대응 절차를 살펴봅니다.",
+      "status": "historical",
+      "kind": "food",
+      "company_ids": [
+        "CO-TRIDENT"
+      ],
+      "product_ids": [
+        "PRD-SEAFOOD"
+      ],
+      "industry_ids": [
+        "IND-FISH"
+      ],
+      "region_ids": [],
+      "entity_link_basis": "Named issuer/company in the official publication. No individual Northwest facility impact inferred.",
+      "facts": [
+        {
+          "text": "2021년 3월 27일 공지는 Pacific Salmon Burgers 3lb, Costco 품목 502497 중 로트 GC101431·표시기한 2023-01-14 제품의 금속 조각 가능성을 이유로 자발적 회수를 안내했습니다.",
+          "source_ids": [
+            "P36-TRIDENT-RECALL"
+          ]
+        },
+        {
+          "text": "당시 공지는 지정된 Costco 유통 지역에 한정했으며 Costco 16594 제품은 제외했습니다. 회사 전체·현재 전 제품의 회수 공지가 아닙니다.",
+          "source_ids": [
+            "P36-TRIDENT-RECALL"
+          ]
+        },
+        {
+          "text": "FDA의 2022년 3월 지침은 회수 개시 절차 준비, 제품 문제 식별, 신속한 공지와 유통 단계의 대응을 권고합니다. 이 지침은 새로운 트라이던트 사고 공지가 아닙니다.",
+          "source_ids": [
+            "P36-FDA-RECALL-GUIDANCE"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2021-03-27",
+          "title": "특정 로트 자발적 회수 공지",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P36-TRIDENT-RECALL"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT-TRIDENT-HISTORICAL",
+          "text": "당시 회수 범위를 조사할 때 로트 GC101431·표시기한·Costco 품목 번호와 공지의 유통 지역·제외 제품을 대조하세요.",
+          "applicability": "2021년 과거 사례 조사에 한함. 당시 사용 중단·반품 지시를 현재 모든 제품에 적용하지 않음",
+          "source_ids": [
+            "P36-TRIDENT-RECALL"
+          ],
+          "verification_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/trident-seafoods-recalling-pacific-salmon-burger-public-notice",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT-TRIDENT-PREPARE",
+          "text": "자사 대상 제품의 로트 식별·유통처 연락·회수 의사결정과 공지 절차를 점검하세요.",
+          "applicability": "현재 제조·유통 업무의 예방적 점검. FDA 지침의 권고이며 이 사례로 새 법적 의무를 단정하지 않음",
+          "source_ids": [
+            "P36-FDA-RECALL-GUIDANCE"
+          ],
+          "verification_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/initiation-voluntary-recalls-under-21-cfr-part-7-subpart-c",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT-TRIDENT-EXERCISE",
+          "text": "로트별 회수 모의훈련으로 연락 담당자·거래처 범위·수량 대사에 걸리는 시간을 기록하세요.",
+          "applicability": "실제 제품·거래 기록으로 수행하는 조사 제안. 현재 사고·피해 또는 리콜 존속을 가정하지 않음",
+          "source_ids": [
+            "P36-FDA-RECALL-GUIDANCE"
+          ],
+          "verification_url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/initiation-voluntary-recalls-under-21-cfr-part-7-subpart-c",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [
+        {
+          "text": "당시 공지는 지정 로트 제품의 사용 중단과 Costco 반품·환불을 안내했습니다. 금속 조각의 출처는 당시 조사 중이라고 밝혔습니다.",
+          "source_ids": [
+            "P36-TRIDENT-RECALL"
+          ]
+        }
+      ],
+      "scope_note": "과거 사건 참고용입니다. 로트·당시 유통 지역만이 회수 범위이며 생산 거점 소재지나 현재 공급망 피해로 확대하지 않습니다. 2023년 표시기한은 새 시행일·마감일로 달력에 등록하지 않습니다.",
+      "scope_type": "company_disclosed_context"
+    },
+    {
+      "id": "ISS-AMD-EXPORT-LICENSES",
+      "title": "AMD Instinct 제품의 수출 허가·출하 조건",
+      "summary": "MI308·MI325 관련 회사 공시를 바탕으로 제품·고객·목적지별 허가 조건을 점검합니다.",
+      "status": "monitoring",
+      "kind": "policy",
+      "company_ids": [
+        "CO-AMD"
+      ],
+      "product_ids": [
+        "PRD-GPU"
+      ],
+      "industry_ids": [
+        "IND-SEMI"
+      ],
+      "region_ids": [],
+      "entity_link_basis": "Named issuer/company in the official publication. No individual Northwest facility impact inferred.",
+      "facts": [
+        {
+          "text": "AMD의 2026년 11월 4일 10-Q는 2025년 4월 도입된 MI308 관련 허가 요건과 일부 중국 고객용 허가 취득·2025년 말 출하 시작을 함께 설명합니다.",
+          "source_ids": [
+            "P36-AMD-10Q"
+          ]
+        },
+        {
+          "text": "같은 공시는 2026년 상반기 일부 중국 고객용 MI325 수출 허가와 중국 출하 전 미국 내 검사 조건을 설명합니다. AMD 전 제품·전 고객에 대한 일괄 출하 금지 공시가 아닙니다.",
+          "source_ids": [
+            "P36-AMD-10Q"
+          ]
+        },
+        {
+          "text": "BIS EAR Part 748은 분류·자문·허가 신청 절차와 필요한 사실·서류를 설명합니다. 특정 거래의 적용 여부는 제품 사양·최종 사용자·용도·목적지 등 거래 조건에 따라 검토해야 합니다.",
+          "source_ids": [
+            "P36-BIS-748"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-04",
+          "title": "3분기 10-Q: 일부 허가·출하 조건 공시",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P36-AMD-10Q"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT-AMD-CLASSIFY",
+          "text": "SKU·기술 사양·관할·ECCN과 최종 사용자·모회사·목적지·용도를 모아 거래별 허가 검토 자료를 준비하세요.",
+          "applicability": "수출·재수출 등 해당 거래 검토 담당자. 회사명이나 GPU 품목명만으로 적용 여부 확정 불가",
+          "source_ids": [
+            "P36-BIS-748",
+            "P36-AMD-10Q"
+          ],
+          "verification_url": "https://www.bis.gov/regulations/ear/748",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT-AMD-LICENSE",
+          "text": "해당 거래가 허가 대상이면 실제 허가서의 대상 고객·유효 조건·검사 등 출하 조건을 대조하고 필요한 분류·자문·신청 절차를 진행하세요.",
+          "applicability": "EAR 관할·거래별 적용이 확인된 경우에 한함. 공시의 일부 허가는 타사·타거래의 허가가 아님",
+          "source_ids": [
+            "P36-BIS-748",
+            "P36-AMD-10Q"
+          ],
+          "verification_url": "https://www.bis.gov/regulations/ear/748",
+          "action_type": "official_required_if_applicable"
+        },
+        {
+          "id": "ACT-AMD-PLAN",
+          "text": "허가·검사·통관에 걸리는 시간을 실제 출하 계획과 대조하고 납기·대체 사양의 승인 가능성을 고객과 확인하세요.",
+          "applicability": "조건이 관련된 실제 주문에 대한 운영 제안. 지연 발생이나 대체품 즉시 조달을 단정하지 않음",
+          "source_ids": [
+            "P36-AMD-10Q",
+            "P36-BIS-748"
+          ],
+          "verification_url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000191/amd-20260926.htm",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "회사 공시는 발표 시점의 제품·거래 조건을 설명하며 개별 허가서나 최신 법적 적용 판정의 대체물이 아닙니다. 현재 피해·납기 지연·모든 중국 거래 금지를 추정하지 않았습니다.",
+      "scope_type": "company_disclosed_context"
+    },
+    {
+      "id": "ISS-MAERSK-SUEZ-ROUTING",
+      "title": "머스크 AE1·AE2·AE3 항로 전환과 납기 점검",
+      "summary": "특정 서비스의 수에즈 경유 전환 계획과 보안 조건을 화물별 일정·연결 운송에 대조합니다.",
+      "status": "monitoring",
+      "kind": "logistics",
+      "company_ids": [
+        "CO-MAERSK"
+      ],
+      "product_ids": [
+        "PRD-CONTAINER"
+      ],
+      "industry_ids": [
+        "IND-LOGISTICS"
+      ],
+      "region_ids": [],
+      "entity_link_basis": "Named issuer/company in the official publication. No individual Northwest facility impact inferred.",
+      "facts": [
+        {
+          "text": "머스크는 2026년 11월 16일 AE1·AE2·AE3 서비스의 희망봉 대신 수에즈 경유 전환을 발표했고, 12월 2일 시장 업데이트에서도 해당 계획을 안내했습니다.",
+          "source_ids": [
+            "P36-MAERSK-ROUTE",
+            "P36-MAERSK-UPDATE"
+          ]
+        },
+        {
+          "text": "발표된 최초 적용 계획은 AE2 닝보 2026-12-04, AE3 상하이 2026-12-20, AE1 상하이 2027-01-14입니다. 이는 발표된 첫 적재항 ETB 계획이며 실제 운항 완료 기록이 아닙니다.",
+          "source_ids": [
+            "P36-MAERSK-ROUTE",
+            "P36-MAERSK-UPDATE"
+          ]
+        },
+        {
+          "text": "서비스 변경은 홍해 지역의 안정성에 달려 있다고 안내했습니다. 전 항로의 운항 중단이나 기존 고객 화물 피해를 의미하지 않습니다.",
+          "source_ids": [
+            "P36-MAERSK-ROUTE"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-16",
+          "title": "특정 3개 서비스 항로 전환 계획 발표",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P36-MAERSK-ROUTE"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "12월 시장 업데이트에서 계획 재안내",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P36-MAERSK-UPDATE"
+          ]
+        }
+      ],
+      "calendar": [
+        {
+          "date": "2026-12-20",
+          "title": "AE3 상하이 첫 적용 ETB 계획 · 보안 상황에 따라 변경",
+          "kind": "운항 계획 · 법정 기한 아님",
+          "source_ids": [
+            "P36-MAERSK-UPDATE",
+            "P36-MAERSK-ROUTE"
+          ]
+        },
+        {
+          "date": "2027-01-14",
+          "title": "AE1 상하이 첫 적용 ETB 계획 · 보안 상황에 따라 변경",
+          "kind": "운항 계획 · 법정 기한 아님",
+          "source_ids": [
+            "P36-MAERSK-UPDATE",
+            "P36-MAERSK-ROUTE"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "ACT-MAERSK-VOYAGE",
+          "text": "예약한 서비스·선박·항차와 적재항 ETB, 도착 예정·내륙 연결 일정을 머스크 담당자와 대조하세요.",
+          "applicability": "AE1·AE2·AE3 관련 실제 예약 화물. 다른 항로·고객에 동일 변경을 적용하지 않음",
+          "source_ids": [
+            "P36-MAERSK-ROUTE",
+            "P36-MAERSK-UPDATE"
+          ],
+          "verification_url": "https://www.maersk.com/news/articles/2026/11/16/structural-changes-ae1-ae2-ae3-gemini-trans-suez",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT-MAERSK-SECURITY",
+          "text": "새 출하·환적 전에 최신 운항 공지와 담당자의 확인을 받고 변경된 일정·연락 내용을 보관하세요.",
+          "applicability": "보안 상황으로 항로·일정이 변경될 수 있는 화물. 발표 예정일은 출항·입항 실적이 아님",
+          "source_ids": [
+            "P36-MAERSK-ROUTE"
+          ],
+          "verification_url": "https://www.maersk.com/news/articles/2026/11/16/structural-changes-ae1-ae2-ae3-gemini-trans-suez",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT-MAERSK-BUFFER",
+          "text": "실제 납품 약정과 재고를 기준으로 연결 운송 여유·대체 경로·비용을 비교해 선택안을 기록하세요.",
+          "applicability": "해당 화물의 서비스 가용성·계약·통관 조건에 맞는 대안만 검토. 일률적 지연 일수 제시 없음",
+          "source_ids": [
+            "P36-MAERSK-UPDATE"
+          ],
+          "verification_url": "https://www.maersk.com/news/articles/2026/12/02/india-middle-east-and-africa-market-update-december",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "아시아–유럽 등 해당 서비스의 운항 계획입니다. 미국 서북부의 항만 폐쇄·시설 피해나 카탈로그 고객 화물의 해당 항차 이용을 확인한 자료가 아닙니다. 예정 운항 날짜는 법정 시행·마감일이 아닙니다.",
+      "scope_type": "company_disclosed_context"
     }
   ]
 }
