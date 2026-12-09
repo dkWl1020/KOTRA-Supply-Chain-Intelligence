@@ -87,6 +87,8 @@ async function caseCompany(dialog,id){
  caseCatalog=caseCatalog||await ivData();if(!dialog.isConnected)return;dialog.querySelector('.case-company-context')?.remove();
  const state={...caseState(),company:id},row=document.createElement('nav');row.className='case-company-context';
  row.innerHTML=state.issue?link(caseIssueUrl(state),'선택 이슈로 돌아가기')+link(caseIssueUrl(state,'actions'),'이 기업의 적용·대응 검토'):link('/issues','관련 이슈 조사');
+ const related=caseCatalog.issues.filter(issue=>issue.company_ids.includes(id));
+ if(related.length){const links=document.createElement('div');links.className='case-company-risks';links.innerHTML='<h3>이 기업에서 살펴볼 리스크·대응</h3>'+related.map(issue=>'<article><span>'+esc(IV_STATUS[issue.status])+'</span>'+link(caseIssueUrl({...state,issue:issue.id}),issue.title)+link(caseIssueUrl({...state,issue:issue.id},'actions'),'대응 보기 →')+'</article>').join('');dialog.querySelector('.case-company-risks')?.remove();dialog.querySelector('.sc25-profile-actions')?.after(links);}
  dialog.querySelector('.sc25-profile-actions')?.after(row);const network=dialog.querySelector('.sc25-profile-actions a.primary');if(network)network.setAttribute('href',caseSupplyUrl(state));
 }
 
