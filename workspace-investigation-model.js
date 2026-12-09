@@ -4,6 +4,12 @@ const IV_STATUS={historical:'과거 사례',resolved:'종료',monitoring:'정책
 const IV_KINDS={labor:'노사·생산',safety:'안전·검사',policy:'정책·규제',energy:'전력·인프라',food:'식품·추적',weather:'기상·재난',quality:'품질·프로젝트',continuity:'공급 연속성',logistics:'운항·물류'};
 function ivIssueRisk(issue){return issue.status==='historical'||issue.status==='resolved'?null:issue.assessment?.level||null;}
 function ivRegions(region){return region==='US-CA-NORTH'?['US-CA-NORTH','US-CA-BAY9']:[region];}
+// Keep Aleutian coordinates beside mainland Alaska across the date line.
+function ivMapCoordinate(coordinates,region){const [lon,lat,alt]=coordinates;return [lat,region==='US-AK'&&lon>0?lon-360:lon,...(alt===undefined?[]:[alt])];}
+function ivHomeTopicOptions(c,p){
+ const product=p.get('product'),industry=p.get('industry');
+ return `<option value="">전체 산업·품목</option>${c.industries.map(i=>`<option value="${i.industry_id}" ${industry===i.industry_id&&!product?'selected':''}>${esc(i.industry_name)}</option>`).join('')}${product?`<option value="${esc(product)}" selected>세부 품목 · ${esc(ivProductName(c,product))}</option>`:''}`;
+}
 function ivCompanyRegions(catalog,id){return [...new Set(catalog.facilities.filter(f=>[f.related_company_id,f.owner_company_id,f.operator_company_id].includes(id)).map(f=>f.region_id).filter(Boolean))];}
 function ivPaths(catalog,issue,maxHops=2){
  const names=new Set(catalog.entities.map(n=>n.id)),paths=new Map(),queue=[];
