@@ -22,6 +22,13 @@ const html=riskAiMarkup(run,a);for(const heading of ['핵심 리스크','관련 
 assert(html.indexOf('핵심 리스크')<html.indexOf('관련 기업'));assert(html.indexOf('관련 기업')<html.indexOf('우선 대응'));
 assert(html.includes('https://official.test/source'));assert(html.includes('Full procedure'));assert(html.includes('Conditional only'));assert(html.includes('ai-long-text'));assert(html.includes('과거 사례'));assert(!html.includes('<unsafe>'));assert(html.includes('&lt;unsafe&gt;'));
 function ivIssueSummary(){return '과거 로트 리콜';}const sections=riskAiReportSections(run,a);assert.deepEqual(sections.slice(0,3).map(s=>s.heading),['핵심 리스크','관련 기업','우선 대응']);assert(sections[0].text.length<100);assert(sections[3].text.includes(run.result.findings[0].interpretation));assert(sections[3].text.includes('https://official.test/source'));assert(!sections[2].text.includes('조건부 대응'));
+const policy={...a,company_id:'CO-NVIDIA',paths:[]},catalog={entities:[{id:'CO-NVIDIA',name:'엔비디아'}]},before=JSON.stringify(policy);
+const chosen=riskAiCompanies(policy,catalog);assert.equal(chosen[0].company_name,'엔비디아');assert.equal(chosen[0].basis,'selected_subject');assert.equal(chosen[0].context_label,'거래별 적용 검토');assert(!chosen[0].edges);assert(!chosen[0].hops);
+const scoped=riskAiMarkup(run,policy,catalog);assert(scoped.includes('엔비디아'));assert(scoped.includes('거래별 적용 검토'));assert(!scoped.includes('기업 미지정'));
+assert(riskAiReportSections(run,policy,catalog)[1].text.includes('엔비디아'));assert.equal(JSON.stringify(policy),before);
+assert.deepEqual(riskAiCompanies({...policy,company_id:'CO-UNKNOWN'},catalog),[]);
+assert.equal(riskAiCompanies({...a,company_id:'CO-X'},catalog)[0].company_name,'X');
+
 
 """
         run=subprocess.run(['node','-e',script],cwd=ROOT,capture_output=True,text=True,encoding='utf8')
