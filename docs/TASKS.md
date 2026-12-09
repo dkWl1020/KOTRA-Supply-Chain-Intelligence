@@ -1,3 +1,7 @@
+## 2026-12-08 Phase37 공개 검수·push 완료
+
+source1131d25/Pages427baf3 built·공개44파일 Git 바이트 일치. 공개 PC/모바일26화면·대표7기업14상세·13이슈26대응 성공, overflow/console error0. 전체 기업150상세 로컬검수·50개 명사형 소개·34대응 제목과 실행 절차/조건 보존. validate0/385tests OK48.863초. AI 근거 해시 동일·기존 Worker/한도 유지·추가 호출 없음. 상세: docs/supply_chain/PHASE37_EDITORIAL.md. 패치 patches/phase_37.patch, 체크포인트 runtime/phase37_20261208/checkpoint.json.
+
 ## 2026-12-08 Phase37 명사형 소개·화면 정리
 
 75기업 검토·긴 소개50개 명사형 축약,13이슈/34대응 제목 축약·원래 실행 절차/적용조건 접힘 보존. 중복 안내 제거/자료 기준19문단 접기, 공개 주요/기존 페이지 문구 정리. PC/모바일 기업 상세150건·대응26건·주요화면26건 검수. 지도 transition 오류 수정 후 캐시 분리26화면 오류/넘침0. 격리 validate0/385tests OK48.863초. 공식 근거·13분석·8AI브리핑·운영DB/키/한도 보존. 공개 반영 후속: docs/supply_chain/PHASE37_EDITORIAL.md.

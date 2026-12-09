@@ -27,3 +27,13 @@
 Python3.11 설치 실행 파일, Phase32 온라인 백업 DB를 둔 격리 mirror의 staged source로 validate exit0 / unittest exit0,385 tests OK48.863초. stdout/stderr: runtime/phase37_20261208/final_validate.log 및 final_unittest.log. 신규2테스트는 사업 소개 명사형 및 전체34대응의 제목/원래 절차/조건/소스 접근 보존을 검사한다. 중간 검수 중 추가 편집으로 source/index 해시 불일치 gate exit1 발생(그때385 unittest는 OK57.969초); 변경을 고정하고 전체 gate를 재실행해 최종 통과했다. 제품 실패를 테스트 성공으로 덮지 않는다. JS syntax와 whitespace 검사 통과. 운영 DB 쓰기·새 외부 데이터 수집·AI 호출·한도 변경 없음.
 
 Phase36 공개 snapshot의 catalog/products 기업 프로필과 검증한 UI만 바꿨다. risk 객체와 원래13분석/8AI브리핑은 원본과 JSON 동등성을 확인했다. 공개 AI 입력이 동일하므로 Worker 재배포는 필요하지 않다. 원문 provenance/과거와 현재 구분은 그대로 유지한다. 공개 배포 검수는 후속 절에 기록한다.
+
+## 최종 공개 반영
+
+실행 소스 `1131d2597fef3e20ae22942baebbf55abf86e460`, Pages `427baf37236451bb3f2ab1a2c4aa172c60f26fe6` push 및 built/HTTP200 확인. 공개 데이터 SHA256 `af902ccc2abf82627fc2265c19311c5ca8acef8a87e4de4d0792bc9fd65ee42e`. 공개44파일을 배포 Git의 바이트와 대조해 모두 일치했다.
+
+최종 공개 HTTPS 사이트에서 PC1440/모바일390 주요13경로×2=26건, 대표7기업(엔비디아·보잉·론자·트라이던트·베스타스·AMD·머스크)×2 상세14건, 이슈13×2 대응26건 재검수 성공. 명사형 소개/제목·원래 실행 절차/적용 조건 펼치기·공식 절차 링크 확인. 페이지 가로 넘침0, console error0. 공개 지도 전환도 오류 없이 통과했다. 원래 과거 리콜·과거 노사/항공 사례 상태와 계획/현재 검토 상태는 보존했다. 키·운영 DB·개인 기록·적재시점 공개 없음.
+
+공개 AI capabilities configured=true/global10 확인, Worker 근거 버전 `cda43644a6004c1a5f98844f41d93cd718a21253bbe42165459603c8031b09ca`는 이번 공개 자료에서 계산한 버전과 동일. 따라서 Worker는 Phase36 배포를 유지했다. 질문 생성 테스트·새 AI 브리핑 생성·한도 변경 없음. risk 객체13분석·8기존 브리핑은 Phase36과 동일하다.
+
+체크포인트: 요청한 전체 문구 검토·명사형 축약·자료 기준 접기·사업/제품/리스크/대응 우선 정리·실제 PC/모바일 및 공개 검수·push 완료. 사업 소개가 없는7기업은 기존 빈 상태를 유지한다. 추가 사실 수집은 별도 범위이며 임의 소개를 작성하지 않는다. 로컬 격리 로그·백업·전체21소스 변경 목록은 runtime/phase37_20261208, 복원 패치는 patches/phase_37.patch. 후속 수정 시 명사형 제목은 표시용 매핑으로 유지하고 공식 실행 절차·조건/인용을 삭제하지 않는다. 리스크 근거를 변경하는 경우 공개 AI 근거 버전도 함께 갱신한다.
