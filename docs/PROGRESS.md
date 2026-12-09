@@ -1,3 +1,7 @@
+## 2026-12-09 Phase41 지도·관심 산업
+
+알래스카 날짜변경선 지도 범위 수정, 홈13산업 우선·기존 세부품목 링크/상위산업 전환 유지. 지역 사건 부재 간결화·전체범위 탐색, 전국 정책과 지역 사건 구분. PC1440/모바일390 검수·overflow/console0, 격리 validate0/387tests OK46.763초. 공개자료13이슈 유지로 수집 공백은 여전히 존재. Phase40 실제 AI4기업은 한도 승인 대기, 완료 아님. docs/supply_chain/PHASE41_MAP_TOPICS.md.
+
 ## 2026-12-09 Phase39 공개 검수·push 완료
 
 세 기업 실제4요청/3성공·NVIDIA첫5031기록.6사실/6대응 인용 귀속 검증, 과거 보잉파업 현재오인 없음. 선택기업 누락 수정 source16b06d4/Pagesa621ee7·44파일 bytes일치. 실제질문 보고서3개×PC/모바일 및preview 총12건·overflow/console0, NVIDIA검수보고서 기업정보만 교정·실제저장BIS브리핑 자동생성 경로도 공개확인. validate0/386tests OK44.669초. 추가 AI호출/한도변경/운영DB수정 없음. 문서 docs/supply_chain/PHASE39_LIVE_AI_AUDIT.md·패치 patches/phase_39.patch.
