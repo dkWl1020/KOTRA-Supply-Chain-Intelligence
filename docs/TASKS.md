@@ -1,6 +1,6 @@
 ## 2026-12-08 Phase34 관계도 읽기 크기·기업 리스크 연결
 
-관계도 기업명 화면16–18px/노드 최소46–58px/선2.8px 유지, 실제 점유 범위 fit·복잡한 관계는 읽기 배율 중심 기본/전체 보기 별도. 선택 관계명으로 겹침 축소, 이슈 관계도 읽기 폭 확보. 보조 설명11.2px·옅은 회색, 기업 상세의 공식 연결 이슈·대응 바로가기 구현. PC1440/모바일390 마이크론 기업→CHIPS·전력 이슈→대응→관계망 실제 검수, 넘침/console error0. 격리 validate/unittest0. 공개 검수 후 docs/supply_chain/PHASE34_GRAPH_READABILITY.md에 최종 증거 추가. 운영DB/AI키/한도·데이터 수집 변경 없음.
+관계도 기업명16–18px/노드 최소46–58px/선2.8px 유지, 읽기 배율·선택 관계명·보조 설명11.2px 및 기업별 리스크·대응 바로가기 완료. PC1440/모바일390 실제 기업→상세→CHIPS·전력 리스크→대응→관계망 및 공개 동선 검수, 넘침/console error0. 격리 validate0/378 tests OK239.432초. sourcefb7103c/Pagesca88e54,44개 공개 파일 Git bytes 일치·push 완료. 운영DB/AI키/한도/자료 변경 없음. docs/supply_chain/PHASE34_GRAPH_READABILITY.md 참조.
 
 ## 2026-12-08 Phase33 코발트·메뉴 복원·리스크/관계도 우선
 

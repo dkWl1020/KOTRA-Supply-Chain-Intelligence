@@ -15,3 +15,11 @@ PC: 엔비디아 네트워크의 마이크론 선택→근거 패널 기업 상�
 모바일 이슈 관계도 width768/viewBox960으로 root22px→17.6px, 가로 넘침은 내부에서 처리/문서375px 유지. 홈 보조 설명11.2px/rgb133,146,163, 제목19.2px로 위계 분리. browser console errors0. 실제 검수는 port8034의 별도 저장소, 공개 사용자의 개인 기록을 바꾸지 않았다.
 
 필수 validate exit0/unittest exit0·JS syntax·stage/mirror hash 일치. runtime final_validate.log/final_unittest.log에 stdout/stderr/exit와 실제 테스트 수·시간 저장. phase32 온라인 backup 기반 격리 mirror 재사용, 운영 DB 미접근. 공개 배포 결과는 아래 후속 기록으로 구분한다.
+
+## 공개 반영·최종 검수 완료
+
+실행 source fb7103ca2eb54b5e7dadd79c0301bcfde812c389 / Pages ca88e54b8f7c5f85874769eaf9e2b0a2257d7d03. Pages built/HTTPS200/44개 공개 파일 Git bytes 일치. public-data hash232c5b904f72c4f75f6e63d71e89d1af5bb25d3ce6a2e1a846fa8ed5695e4585 유지. 공개 URL https://dkwl1020.github.io/KOTRA-Supply-Chain-Intelligence/
+
+실제 공개 PC1440 reload: 보조 설명11.2px/rgb133,146,163. 마이크론 관계도 scale1.15/글씨15.6522px→화면18px/비축척 선2.8px→기업 상세→CHIPS 리스크→대응(actions 표시, 마이크론 유지)→관계망 복귀. 모바일390에서 scale0.54545/33.0003px→화면18px·root노드57.93px·선2.8px/문서375px, 스크린샷에서 기업명·연결선 명확히 확인. 마이크론→기업 상세 열기→전력 이슈 대응 보기→해당 이슈/actions 표시. 공개 console error0, 가로 넘침 없음. 개인 메모/질문/보고서/바구니 추가 없음.
+
+최종 exact source validate0/unittest0,378 tests OK239.432초. JS syntax/manifest 일치. 새 AI 호출·요금·Worker/한도 변경 없음. source 및 gh-pages normal push, 이후 문서 기록 commit은 실행 코드를 바꾸지 않는다. patches/phase_34.patch 정·역 check/apply exit0, 기존 dirty/개인 기록 보존. 요청 범위의 잔여 필수 작업 없음.
