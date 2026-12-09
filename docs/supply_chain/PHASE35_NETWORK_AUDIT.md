@@ -21,3 +21,11 @@
 추가2–3Hop: 보잉7nodes/8edges, 엔비디아2Hop20/22·3Hop23/25, PC1440 및 모바일390×900 총8건, 표시 이름 겹침/노드 침범/선 누락/페이지 넘침0. 반도체 생태계21nodes/22edges 및 항공우주7/8 표본 검수. 보잉 이슈에서 반도체로 이동 후 관련 경로가 없을 때 dimmed0/focus control 없음 확인. 최종 PC 보잉/모바일 엔비디아 screenshot 및 console errors0.
 
 validate exit0/unittest exit0·381 tests OK51.297초. 신규3 Node 기반 배치 계약: 이름/다른 노드 회피, 가장자리·결정성, 화면 밖 노드 간섭 방지. 최종 stage→격리 mirror/JS syntax/hash 일치. 운영core는 기존 phase32 온라인 backup 기반 mirror 재사용, 새 DB 쓰기/외부 자료 수집/AI 호출 없음. 로그 runtime/phase35_20261208/final_validate.log/final_unittest.log. 공개 반영 검수는 아래 후속 기록으로 분리한다.
+
+## 최종 공개 반영
+
+실행 source f8b8de6c3a2b919cb38fc5dc29044ac5a7bfc398 / Pages444e249d71ebf643f2cc37be35238950e5127878. Pages built/익명 HTTPS200/44개 공개 파일 Git blob bytes 일치. 기존 public-data hash232c5b904f72c4f75f6e63d71e89d1af5bb25d3ce6a2e1a846fa8ed5695e4585 유지. URL https://dkwl1020.github.io/KOTRA-Supply-Chain-Intelligence/
+
+실제 공개 브라우저 PC/모바일 엔비디아·보잉: 기업 선택→상세→기업별 직접 또는 공급망 조사 연결 구분→적용·대응(actions 표시)→같은 회사 관계망 복귀 확인. 공개 기업명 겹침/선 렌더/넘침과 모바일 팝업 버튼 가림 회귀 확인, console error0. 전체150건 검수는 앞의 격리 정적 공개자료 미리보기이며 공개에서는 대표 핵심 동선을 확인했다. 모든 기업의 모든 줌/시점/필터 조합을 확인했다고 주장하지 않는다.
+
+개인 공개 origin에 테스트 메모/질문/바구니/보고서를 쓰거나 새 AI 호출을 하지 않았다. 적재시점 비노출·키/Worker/한도/운영DB 유지. 381 tests OK51.297초·validate0, stage와 테스트 mirror hash 일치. patches/phase_35.patch 정·역 check/apply exit0. source 및 gh-pages normal push 후 검수 기록 commit은 실행 소스 불변. 기존 dirty/개인 기록 보존, 요청 범위 필수 잔여 없음.
