@@ -1,6 +1,6 @@
 'use strict';
 // Public hosting adapter. Official read models are bundled; visitor research stays on this device.
-const publicBundle=fetch(new URL('public-data.json',document.baseURI)).then(r=>{if(!r.ok)throw Error('공개 자료를 불러오지 못했습니다.');return r.json();});
+const publicBundle=fetch(new URL('public-data.json',document.baseURI),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('공개 자료를 불러오지 못했습니다.');return r.json();});
 const publicPath=()=>{const path=location.hash.slice(1).split('?')[0];return path.startsWith('/')?path:'/dashboard';};
 const publicSearch=()=>location.hash.includes('?')?'?'+location.hash.split('?').slice(1).join('?'):'';
 const publicHref=path=>new URL('./',document.baseURI).href+'#'+path;

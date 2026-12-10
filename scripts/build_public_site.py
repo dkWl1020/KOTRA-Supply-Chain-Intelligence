@@ -22,6 +22,16 @@ ROOT = Path(__file__).resolve().parents[1]
 REGIONS = ('US-CA-NORTH', 'US-WA', 'US-OR', 'US-ID', 'US-WY', 'US-MT', 'US-AK')
 
 
+def versioned_assets(markup, destination, base_path):
+    """Changed public assets get new URLs without clearing visitor research."""
+    pattern = r'((?:src|href)=")(' + re.escape(base_path) + r'[^"?#]+\.(?:js|css))(")'
+    def replace(match):
+        asset = Path(destination) / match[2][len(base_path):]
+        digest = hashlib.sha256(asset.read_bytes()).hexdigest()[:16]
+        return match[1] + match[2] + '?v=' + digest + match[3]
+    return re.sub(pattern, replace, markup)
+
+
 def public_product(data, item):
     edges = [e for e in data['relationships'] if e.get('product_id') == item['product_id']]
     peers = {e[k] for e in edges for k in ('from', 'to')}
@@ -175,6 +185,9 @@ def build(destination, base_path='/KOTRA-Supply-Chain-Intelligence/', api_origin
     with (destination / 'workspace.css').open('a', encoding='utf8') as f:
         f.write('\n#public-print{display:none}@media print{body:has(#public-print)>*:not(#public-print){display:none!important}#public-print{display:block!important;padding:20px}#public-print table{border-collapse:collapse;width:100%}#public-print td,#public-print th{border:1px solid #ccd5df;padding:8px}}\n')
     (destination / '.nojekyll').write_text('', encoding='utf8')
+    for name in ('index.html', '404.html'):
+        page = destination / name
+        page.write_text(versioned_assets(page.read_text(encoding='utf8'), destination, base_path), encoding='utf8')
     record = {'source_commit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT).decode().strip(),
               'public_data_sha256': hashlib.sha256(payload).hexdigest(), 'entities': len(data['entities']),
               'relationships': len(data['relationships']), 'scope': 'reviewed_public_reference',

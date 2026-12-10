@@ -51,3 +51,9 @@ Fluor→X-energy 설계 서비스는 양 당사자2026-11-05 원문으로 확인
 빈 질문은 유효성 검사 뒤 보관하지 않으며 실제 작성 질문·AI 초안은 유지. 유효 ID·문자열 길이 검증을 유지하고 실제 초안500개 상한 적용. 기존31개 빈/작성 혼합 상태 복원·80개 실제 질문 보존·80회 빈 탐색 회귀 테스트 추가. localStorage 전체 삭제·개인 기록 초기화 없음. 로컬39이슈 연속 탐색·신규 대응18화면 오류0으로 재검증. 전체 이슈 화면은 전체 범위, 홈 기본 워싱턴은 워싱턴 범위를 유지하도록 상단 검토 목록 범위 분리.
 
 최종 필수 validate exit0, unittest exit0/397 tests 통과. 최종 실행 시간·stdout/stderr는 final_unittest.log, 이전396통과와 공개 오류 발생 기록은 별도 단계로 구분. 이 수정 전 공개를 최종 수용으로 주장하지 않는다. 최종 공개 재검수는 아래 체크포인트에 기록.
+
+## 기존 공개 방문자의 정적 자산 갱신
+
+538e187/Pages2c21cee에서 공개44파일은 Git bytes와 일치했지만 기존 브라우저는 이전 무버전 스크립트를 재사용해 같은30개 제한 오류가 지속됐다. 로컬 통과와 서버 응답 일치만으로 공개 수용을 선언하지 않고, scripts/build_public_site.py의 실제 출력 JS/CSS URL에 내용 SHA256 쿼리를 추가. 같은 파일은 같은 URL, 변경 파일만 새 URL, 외부 원문 URL 보존·중복 처리 안정성 테스트 추가. public-data는 전체 로드 때 no-store로 요청해 새 HTML·코드와 이전 JSON의 혼합을 방지. 개인 저장소·로그인 정보·캐시는 삭제하지 않음.
+
+이 배포 보완을 허용 파일에 추가: scripts/build_public_site.py, web/public-runtime.js, tests/test_public_site.py. 신규 의존성 없음. 최종 전체 validate0/unittest398 tests 통과, stdout+stderr·실행 시간 final_unittest.log. Worker의39근거/7dd29182 버전은 이 UI 캐시 수정으로 바뀌지 않아 기존 배포16bfeb78을 유지.

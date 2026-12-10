@@ -5,12 +5,13 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
+import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 import zipfile
 
 from api.supply_chain_data import company_profile
-from scripts.build_public_site import clean, public_product
+from scripts.build_public_site import clean, public_product, versioned_assets
 import test_supply_chain_workspace as fixtures
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,6 +36,20 @@ class DirectoryTests(unittest.TestCase):
 
 
 class PublicTests(unittest.TestCase):
+    def test_changed_asset_url_bypasses_prior_release_cache(self):
+        markup='<script src="/site/app.js" defer></script><link href="/site/app.css" rel="stylesheet"><a href="https://official.test/source">source</a>'
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            (root/'app.js').write_text('old',encoding='utf8')
+            (root/'app.css').write_text('style',encoding='utf8')
+            before=versioned_assets(markup,root,'/site/')
+            (root/'app.js').write_text('new',encoding='utf8')
+            after=versioned_assets(markup,root,'/site/')
+            self.assertNotEqual(before,after)
+            self.assertIn('https://official.test/source',after)
+            self.assertEqual(versioned_assets(after,root,'/site/'),after)
+            self.assertIn('/site/app.css?v=',after)
+
     def node(self, script):
         if not shutil.which('node'):
             self.skipTest('Node unavailable; public JS verification requires Node')
