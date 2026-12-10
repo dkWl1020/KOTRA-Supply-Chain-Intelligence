@@ -92,6 +92,9 @@ async function caseCompany(dialog,id){
  const related=caseCatalog.issues.map(issue=>({issue,direct:issue.company_ids.includes(id),path:ivPaths(caseCatalog.catalog,issue).find(p=>p.company_id===id)})).filter(item=>item.direct||item.path);
  dialog.querySelector('.case-company-risks')?.remove();
  if(related.length){const links=document.createElement('section');links.className='case-company-risks';links.innerHTML='<h3>리스크·대응</h3>'+related.map(({issue,direct,path})=>'<article><span>'+esc(direct?'기업 관련':'공급망 '+path.hops+'단계 연결')+' · '+esc(IV_STATUS[issue.status])+'</span>'+link(caseIssueUrl({...state,issue:issue.id}),issue.title)+link(caseIssueUrl({...state,issue:issue.id},'actions'),'대응 검토 →')+'</article>').join('')+'';dialog.querySelector('.sc25-profile-actions')?.after(links);}
+ dialog.querySelector('.case-company-common')?.remove();
+ const entity=caseCatalog.catalog.entities.find(n=>n.id===id),common=caseCatalog.issues.filter(i=>ivCurrent(i)&&i.scope_type==='national_policy_context'&&!i.company_ids.length&&i.industry_ids.some(tag=>entity?.industries.includes(tag)));
+ if(common.length){const block=document.createElement('details');block.className='case-company-common';block.innerHTML='<summary>업종 공통 점검</summary>'+common.map(i=>'<article>'+link(caseIssueUrl({...state,issue:i.id,product:''},'actions'),i.title)+'</article>').join('');dialog.querySelector('.sc25-profile-actions')?.after(block);}
  dialog.querySelector('.sc25-profile-actions')?.after(row);const network=dialog.querySelector('.sc25-profile-actions a.primary');if(network)network.setAttribute('href',caseSupplyUrl(state));
 }
 

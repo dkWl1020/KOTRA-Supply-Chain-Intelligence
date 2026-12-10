@@ -3,6 +3,12 @@
 const IV_STATUS={historical:'과거 사례',resolved:'종료',monitoring:'정책·상황 검토',upcoming:'예정'};
 const IV_KINDS={labor:'노사·생산',safety:'안전·검사',policy:'정책·규제',energy:'전력·인프라',food:'식품·추적',weather:'기상·재난',quality:'품질·프로젝트',continuity:'공급 연속성',logistics:'운항·물류'};
 function ivIssueRisk(issue){return issue.status==='historical'||issue.status==='resolved'?null:issue.assessment?.level||null;}
+function ivCurrent(issue){return !['historical','resolved'].includes(issue.status);}
+function ivHomeGroups(issues,filters,catalog){
+ const matched=issues.filter(i=>ivMatch(i,filters,catalog));
+ const direct=i=>i.scope_type!=='national_policy_context'&&(!filters.region||i.region_ids?.some(r=>ivRegions(filters.region).includes(r)));
+ return {local:matched.filter(i=>ivCurrent(i)&&direct(i)),common:matched.filter(i=>ivCurrent(i)&&!direct(i)),history:matched.filter(i=>!ivCurrent(i))};
+}
 function ivRegions(region){return region==='US-CA-NORTH'?['US-CA-NORTH','US-CA-BAY9']:[region];}
 // Keep Aleutian coordinates beside mainland Alaska across the date line.
 function ivMapCoordinate(coordinates,region){const [lon,lat,alt]=coordinates;return [lat,region==='US-AK'&&lon>0?lon-360:lon,...(alt===undefined?[]:[alt])];}
