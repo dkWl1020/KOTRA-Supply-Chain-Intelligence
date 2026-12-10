@@ -40,6 +40,19 @@ assert.equal(run('first.company'),'CO-OLD');
 const url=run("caseUrl('/supply-chain?hops=2',first)");assert(!url.includes('private'));assert(url.includes('issue=ISS-ONE'));assert(url.includes('company=CO-OLD'));
 """)
 
+    def test_many_issue_visits_preserve_written_questions_without_empty_drafts(self):
+        self.node(r"""
+run("var many=caseEmpty();for(let i=0;i<80;i++)many=caseSelectIssue(many,{id:'ISS-CASE-'+i},{});");
+assert.equal(run('Object.keys(many.drafts).length'),0);
+run("var legacy={...caseEmpty(),drafts:Object.fromEntries(Array.from({length:30},(_,i)=>['ISS-OLD-'+i,'']))};legacy.drafts['ISS-WRITTEN']='preserve private question';legacy.aiDrafts['ISS-WRITTEN|CO-ONE|']='preserve AI question';legacy=caseValidateState(legacy);");
+assert.equal(run('Object.keys(legacy.drafts).length'),1);
+assert.equal(run("legacy.drafts['ISS-WRITTEN']"),'preserve private question');
+assert.equal(run("legacy.aiDrafts['ISS-WRITTEN|CO-ONE|']"),'preserve AI question');
+run("var written=caseEmpty();for(let i=0;i<80;i++)written.drafts['ISS-SAVED-'+i]='question '+i;written=caseValidateState(written);");
+assert.equal(run('Object.keys(written.drafts).length'),80);
+assert.throws(()=>run("caseValidateState({...caseEmpty(),drafts:{'bad<script>':''}})"));
+""")
+
     def test_basket_deduplicates_and_preserves_prior_selection_on_failure(self):
         self.node(r"""
 run("caseRemember('a'.repeat(32));caseRemember('a'.repeat(32));");assert.equal(run('caseBasket().ids.length'),1);

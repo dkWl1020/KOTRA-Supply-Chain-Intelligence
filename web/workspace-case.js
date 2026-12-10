@@ -8,8 +8,8 @@ function caseValidateState(value){
  const state=caseEmpty();
  for(const [key,prefix]of[['issue','ISS'],['company','CO'],['product','PRD']]){const id=value[key]||'';if(typeof id!=='string'||id&&!new RegExp('^'+prefix+'-[A-Z0-9-]{1,100}$').test(id))throw Error('조사 대상 형식 오류');state[key]=id;}
  if(typeof(value.question??'')!=='string'||(value.question||'').length>1000)throw Error('조사 질문은 1000자 이하여야 합니다.');state.question=value.question||'';
- for(const [key,max]of[['drafts',1000],['aiDrafts',2000]]){const rows=value[key]||{};if(typeof rows!=='object'||Array.isArray(rows)||Object.keys(rows).length>30)throw Error('조사 질문 기록 형식 오류');
-  for(const [id,text]of Object.entries(rows)){if(!/^[A-Z0-9_|-]{1,310}$/.test(id)||typeof text!=='string'||text.length>max)throw Error('조사 질문 기록 형식 오류');state[key][id]=text;}}
+ for(const [key,max]of[['drafts',1000],['aiDrafts',2000]]){const rows=value[key]||{};if(typeof rows!=='object'||Array.isArray(rows)||Object.keys(rows).length>500)throw Error('조사 질문 기록 형식 오류');
+  for(const [id,text]of Object.entries(rows)){if(!/^[A-Z0-9_|-]{1,310}$/.test(id)||typeof text!=='string'||text.length>max)throw Error('조사 질문 기록 형식 오류');if(text)state[key][id]=text;}}
  return state;
 }
 function caseValidateBasket(value){
