@@ -653,6 +653,222 @@
       "review_method": "official_web_content_review",
       "reviewed_on": "2026-12-09",
       "claim_locations": "Transaction close date, not current operator audit; Petersburg April1 closure differs from original March publication"
+    },
+    {
+      "id": "P43-NIST-161",
+      "source_id": "P43-NIST-161",
+      "title": "SP 800-161 Rev.1 Update1",
+      "publisher": "NIST",
+      "url": "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Abstract: identifying assessing mitigating supplier technology risks; errata update not law"
+    },
+    {
+      "id": "P43-NIST-1305",
+      "source_id": "P43-NIST-1305",
+      "title": "CSF2.0 C-SCRM Quick Start",
+      "publisher": "NIST",
+      "url": "https://csrc.nist.gov/pubs/sp/1305/final",
+      "published_at": "2024-10-21",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Abstract: supplier requirements and GV.SC"
+    },
+    {
+      "id": "P43-FDA-NOTIFY",
+      "source_id": "P43-FDA-NOTIFY",
+      "title": "Drug Shortages Notification Requirement",
+      "publisher": "FDA",
+      "url": "https://www.fda.gov/drugs/drug-shortages/drug-shortages-non-compliance-notification-requirement",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "506C scope and manufacturer notification; no catalog-company violation inferred"
+    },
+    {
+      "id": "P43-FDA-REPORT",
+      "source_id": "P43-FDA-REPORT",
+      "title": "How to Report a Shortage or Supply Issue",
+      "publisher": "FDA",
+      "url": "https://www.fda.gov/drugs/drug-shortages/how-report-shortage-or-supply-issue",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "CDER NextGen only manufacturers/applicants; CBER and device routes separately"
+    },
+    {
+      "id": "P43-APHIS-FILE",
+      "source_id": "P43-APHIS-FILE",
+      "title": "File a Lacey Act Declaration",
+      "publisher": "USDA APHIS",
+      "url": "https://www.aphis.usda.gov/plant-imports/file-lacey-act-declaration",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "October19 2026 page revision; January1 2026 end of paper submissions"
+    },
+    {
+      "id": "P43-APHIS-SCHEDULE",
+      "source_id": "P43-APHIS-SCHEDULE",
+      "title": "Lacey Act Declaration Implementation Schedule",
+      "publisher": "USDA APHIS",
+      "url": "https://www.aphis.usda.gov/plant-imports/lacey-act/implementation-schedule",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "January13 2026 revision; HTS-specific schedule"
+    },
+    {
+      "id": "P43-PHMSA-DIMP",
+      "source_id": "P43-PHMSA-DIMP",
+      "title": "Enhancing Effectiveness of Distribution Integrity Management Programs",
+      "publisher": "PHMSA",
+      "url": "https://www.phmsa.dot.gov/regulatory-compliance/phmsa-guidance/pipeline-safety-guidance-enhancing-effectiveness-distribution-Integrity-management-programs",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "49CFR192 subpartP; high risk infrastructure interactive threats leak management"
+    },
+    {
+      "id": "P43-ECFR-DIMP",
+      "source_id": "P43-ECFR-DIMP",
+      "title": "49CFR192 SubpartP",
+      "publisher": "eCFR / Office of Federal Register",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-192/subpart-P",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "192.1003 applicability; 192.1007 program requirements; exceptions"
+    },
+    {
+      "id": "P43-MSHA-STAY",
+      "source_id": "P43-MSHA-STAY",
+      "title": "Silica conforming amendments effective date delay",
+      "publisher": "MSHA / GPO",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-06/html/2026-06584.htm",
+      "published_at": "2026-04-06",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Judicial stay; conforming amendments delayed indefinitely pending review"
+    },
+    {
+      "id": "P43-MSHA-PROPOSAL",
+      "source_id": "P43-MSHA-PROPOSAL",
+      "title": "Respirable Crystalline Silica and Respiratory Protection proposed rule",
+      "publisher": "MSHA / GPO",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23048.pdf",
+      "published_at": "2026-11-12",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Proposed not final; page17 court-ordered delay"
+    },
+    {
+      "id": "P43-COP-Q3",
+      "source_id": "P43-COP-Q3",
+      "title": "Third-quarter 2026 results",
+      "publisher": "ConocoPhillips",
+      "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-third-quarter-2026-results-and-increases-quarterly-ordinary-dividend-by-11/",
+      "published_at": "2026-11-05",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Willow module fabrication over75percent; projected first oil early2029"
+    },
+    {
+      "id": "P43-COP-WILLOW",
+      "source_id": "P43-COP-WILLOW",
+      "title": "Willow project",
+      "publisher": "ConocoPhillips Alaska",
+      "url": "https://alaska.conocophillips.com/what-we-do/projects/willow/",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "North Slope project location; future peak production estimates not current output"
+    },
+    {
+      "id": "P43-CA-SMOKE",
+      "source_id": "P43-CA-SMOKE",
+      "title": "Title8 section5141.1 wildfire smoke",
+      "publisher": "California DIR",
+      "url": "https://www.dir.ca.gov/title8/5141_1.html",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Scope AQI PM2.5>=151 and anticipated exposure; exemptions; exposure controls"
+    },
+    {
+      "id": "P43-CA-INDOOR",
+      "source_id": "P43-CA-INDOOR",
+      "title": "Protecting Workers Exposed to Smoke from Wildfires",
+      "publisher": "Cal/OSHA",
+      "url": "https://www.dir.ca.gov/dosh/wildfire/Indoor-Protection-from-Wildfire-Smoke.html",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Enclosed filtered building exception, closed doors/windows; loading docks"
+    },
+    {
+      "id": "P43-WA-SMOKE",
+      "source_id": "P43-WA-SMOKE",
+      "title": "Wildfire Smoke",
+      "publisher": "Washington L&I",
+      "url": "https://www.lni.wa.gov/safety-health/safety-topics/topics/wildfire-smoke",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "PM2.5-based rules; changing AQI conversion; exposure management"
+    },
+    {
+      "id": "P43-WA-WAC",
+      "source_id": "P43-WA-WAC",
+      "title": "Chapter296-820 WAC wildfire smoke",
+      "publisher": "Washington State Legislature",
+      "url": "https://app.leg.wa.gov/wac/default.aspx?cite=296-820",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Scope, communication, training, exposure controls and respiratory protection"
+    },
+    {
+      "id": "P43-BIS-CCL",
+      "source_id": "P43-BIS-CCL",
+      "title": "Interactive Commerce Control List",
+      "publisher": "BIS",
+      "url": "https://www.bis.gov/regulations/ear/interactive-commerce-control-list",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Category6 Sensors and Lasers; product parameter classification, not name-only classification"
+    },
+    {
+      "id": "P43-BIS-SNAPR",
+      "source_id": "P43-BIS-SNAPR",
+      "title": "SNAP-R electronic submission",
+      "publisher": "BIS",
+      "url": "https://snapr.bis.gov/",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Commodity Classification Requests; EAR-only submissions; CIN/account requirement"
     }
   ],
   "issues": [
@@ -2101,7 +2317,7 @@
       "status": "monitoring",
       "kind": "continuity",
       "company_ids": [
-        "CO-UEC"
+        "CO-URANIUMENERGY"
       ],
       "product_ids": [],
       "industry_ids": [
@@ -2111,7 +2327,7 @@
       "region_ids": [
         "US-WY"
       ],
-      "entity_link_basis": "Company expressly identified in cited official issuer/agency material; no counterparty impact inferred.",
+      "entity_link_basis": "Named issuer Uranium Energy Corp. Distinct from CO-UEC Umatilla Electric Cooperative; acronym is not an identity match.",
       "facts": [
         {
           "text": "UEC는 2024년8월13일 발표에서 와이오밍 Christensen Ranch의 ISR 생산이 같은 달6일 재개됐다고 설명.",
@@ -2616,6 +2832,669 @@
       "documented_historical_impacts": [],
       "scope_note": "실제 원문은 업종·품목·이동 조건을 대상으로 하며 특정 기업 위반/감염을 지목하지 않음. 근거 없는 기업명을 연결하지 않는다.",
       "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-SUPPLIER-CYBER",
+      "title": "공급사 IT·OT 보안과 운영 연속성",
+      "summary": "계정·원격접속·취약점·복구·공급사 계약 조건",
+      "status": "monitoring",
+      "kind": "continuity",
+      "company_ids": [],
+      "product_ids": [],
+      "industry_ids": [
+        "IND-SEMI",
+        "IND-ICT",
+        "IND-AERO",
+        "IND-BIO",
+        "IND-PHOTO",
+        "IND-MFG",
+        "IND-OIL",
+        "IND-MINING",
+        "IND-POWER",
+        "IND-FOREST",
+        "IND-FOOD",
+        "IND-FISH",
+        "IND-LOGISTICS"
+      ],
+      "region_ids": [],
+      "facts": [
+        {
+          "text": "NIST는 구매한 기술·서비스의 취약성, 위조·악성 기능 및 공급사 가시성 부족을 공급망 보안 검토 대상으로 제시.",
+          "source_ids": [
+            "P43-NIST-161"
+          ]
+        },
+        {
+          "text": "CSF2.0 공급망 가이드는 공급사 요구조건 수립·소통과 조직의 공급망 위험관리 체계를 안내.",
+          "source_ids": [
+            "P43-NIST-1305"
+          ]
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT43-SUPPLIER-CYBER-1",
+          "text": "핵심 공급사·IT·OT·원격접속 목록화",
+          "applicability": "디지털 제품·서비스를 도입/제공하는 조직의 자율 위험관리. 특정 기업 침해 또는 전 산업의 법적 의무를 뜻하지 않음",
+          "source_ids": [
+            "P43-NIST-161"
+          ],
+          "verification_url": "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-SUPPLIER-CYBER-2",
+          "text": "접근권한·보안 요구조건·사고 통지 계약 대조",
+          "applicability": "실제 공급사 서비스·접속·보안 책임에 맞춰 위험 기반 적용",
+          "source_ids": [
+            "P43-NIST-1305"
+          ],
+          "verification_url": "https://csrc.nist.gov/pubs/sp/1305/final",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-SUPPLIER-CYBER-3",
+          "text": "백업 복구·대체 운영·공급사 대응 훈련",
+          "applicability": "실제 핵심 업무의 복구 목표·가동 중단 허용시간·공급사 지원 범위에 맞춰 검증",
+          "source_ids": [
+            "P43-NIST-161"
+          ],
+          "verification_url": "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "모든 지역에서 참고 가능한 공급망 기술 보안 지침. 공통 점검 항목이며 지역별 사고/특정 기업 침해나 의무 적용 확정이 아님.",
+      "scope_type": "national_policy_context"
+    },
+    {
+      "id": "ISS-BIO-SUPPLY-NOTIFY",
+      "title": "의약품 공급중단 징후·통지 체계",
+      "summary": "대상 제품·제조사 역할·CDER·CBER 통지 경로",
+      "status": "monitoring",
+      "kind": "continuity",
+      "company_ids": [],
+      "product_ids": [
+        "PRD-BIO"
+      ],
+      "industry_ids": [
+        "IND-BIO"
+      ],
+      "region_ids": [],
+      "facts": [
+        {
+          "text": "FDA는506C 대상 처방의약품의 중대한 공급 차질로 이어질 영구 중단·일시 제조 중단에 제조사 통지 요건을 안내.",
+          "source_ids": [
+            "P43-FDA-NOTIFY"
+          ]
+        },
+        {
+          "text": "FDA는 CDER NextGen을 제조사/신청자용으로 구분하고, 생물학적 제품·의료기기의 별도 보고 경로를 안내.",
+          "source_ids": [
+            "P43-FDA-REPORT"
+          ]
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT43-BIO-SUPPLY-NOTIFY-1",
+          "text": "제품 유형·제조사 역할·통지 대상성 확인",
+          "applicability": "506C 대상 제품/역할과 실제 공급 영향에 한해 원문 요건 적용. 모든 CDMO/의료기기에 동일 의무 일괄 적용 금지",
+          "source_ids": [
+            "P43-FDA-NOTIFY"
+          ],
+          "verification_url": "https://www.fda.gov/drugs/drug-shortages/drug-shortages-non-compliance-notification-requirement",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-BIO-SUPPLY-NOTIFY-2",
+          "text": "조기 통지·CDER/CBER 담당 경로 확인",
+          "applicability": "제품·당사자별 담당 기관과 절차 대조. CDER 제조사 포털을 모든 사용자용으로 안내하지 않음",
+          "source_ids": [
+            "P43-FDA-REPORT"
+          ],
+          "verification_url": "https://www.fda.gov/drugs/drug-shortages/how-report-shortage-or-supply-issue",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-BIO-SUPPLY-NOTIFY-3",
+          "text": "대체 생산·원료·품질 승인·재고 계획 대조",
+          "applicability": "실제 품질·공급 중단 징후가 있는 제품의 승인된 대체방안 검토. 카탈로그 기업의 실제 부족/위반 확정 아님",
+          "source_ids": [
+            "P43-FDA-NOTIFY"
+          ],
+          "verification_url": "https://www.fda.gov/drugs/drug-shortages/drug-shortages-non-compliance-notification-requirement",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "현재 게시된 FDA 공급 차질 통지 지침. 특정 기업/약품을 현재 shortage로 지정한 기록 아님.",
+      "scope_type": "national_policy_context"
+    },
+    {
+      "id": "ISS-LACEY-ELECTRONIC",
+      "title": "목재·식물제품 수입신고 전자 제출",
+      "summary": "2026년 전자신고·대상 HTS·수종·벌채국 원산 자료",
+      "status": "monitoring",
+      "kind": "continuity",
+      "company_ids": [],
+      "product_ids": [
+        "PRD-WOOD"
+      ],
+      "industry_ids": [
+        "IND-FOREST",
+        "IND-MFG",
+        "IND-LOGISTICS"
+      ],
+      "region_ids": [],
+      "facts": [
+        {
+          "text": "APHIS는2026년1월1일부터 PPQ505/505B 종이신고를 받지 않으며 ACE 또는 LAWGS 전자제출을 안내.",
+          "source_ids": [
+            "P43-APHIS-FILE"
+          ]
+        },
+        {
+          "text": "신고 대상은 APHIS 시행표의 HTS 품목·요건으로 확인하며 모든 목재·식물제품 거래에 동일한 신고 의무가 있는 것은 아님.",
+          "source_ids": [
+            "P43-APHIS-SCHEDULE"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-01-01",
+          "title": "종이서식 접수 종료·전자제출",
+          "kind": "절차 적용일 · 게시일 아님",
+          "source_ids": [
+            "P43-APHIS-FILE"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT43-LACEY-ELECTRONIC-1",
+          "text": "HTS·식물성 구성·신고 면제 여부 대조",
+          "applicability": "미국으로 수입되는 해당 식물/목재 포함 제품과 수입자 역할에 한함",
+          "source_ids": [
+            "P43-APHIS-SCHEDULE"
+          ],
+          "verification_url": "https://www.aphis.usda.gov/plant-imports/lacey-act/implementation-schedule",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-LACEY-ELECTRONIC-2",
+          "text": "ACE/LAWGS 전자신고 준비",
+          "applicability": "대상 미국 수입 신고. 과거 종이서식 제출 경로 재사용 금지",
+          "source_ids": [
+            "P43-APHIS-FILE"
+          ],
+          "verification_url": "https://www.aphis.usda.gov/plant-imports/file-lacey-act-declaration",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-LACEY-ELECTRONIC-3",
+          "text": "공급사 수종·벌채국·구성·수량 증빙 확보",
+          "applicability": "실제 신고 대상 제품별 자료 확인. 소재지만으로 불법 벌채/위반 추정하지 않음",
+          "source_ids": [
+            "P43-APHIS-FILE"
+          ],
+          "verification_url": "https://www.aphis.usda.gov/plant-imports/file-lacey-act-declaration",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "미국 수입 제품별 신고 조건. 모든 지역의 임산업 생산·모든 수출 계약 규정으로 확대하지 않음.",
+      "scope_type": "national_policy_context"
+    },
+    {
+      "id": "ISS-GAS-DISTRIBUTION",
+      "title": "가스 배관 건전성·누출 대응",
+      "summary": "배관 운영자 적용 범위·복합 위협·누출·예방 조치",
+      "status": "monitoring",
+      "kind": "continuity",
+      "company_ids": [],
+      "product_ids": [
+        "PRD-GAS"
+      ],
+      "industry_ids": [
+        "IND-OIL",
+        "IND-POWER",
+        "IND-LOGISTICS"
+      ],
+      "region_ids": [],
+      "facts": [
+        {
+          "text": "PHMSA는 가스 배급 시스템 운영자의 DIMP 위험 평가에 고위험 설비·복합 위협·누출 관리 효과를 반영하도록 안내.",
+          "source_ids": [
+            "P43-PHMSA-DIMP"
+          ]
+        },
+        {
+          "text": "49CFR192 SubpartP는 배급 배관 운영자의 적용 범위와 프로그램 요건·예외를 구분.",
+          "source_ids": [
+            "P43-ECFR-DIMP"
+          ]
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT43-GAS-DISTRIBUTION-1",
+          "text": "배관 유형·운영자·관할·예외 대조",
+          "applicability": "해당 가스 배급 배관 운영자에 한함. 모든 가스 생산/수입/운송 기업을 의무자로 지정하지 않음",
+          "source_ids": [
+            "P43-ECFR-DIMP"
+          ],
+          "verification_url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-192/subpart-P",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-GAS-DISTRIBUTION-2",
+          "text": "누출·노후 설비·복합 위협 자료 통합",
+          "applicability": "적용 운영자의 실제 관망·점검 기록에 맞춰 위험 평가 및 예방/완화 검토",
+          "source_ids": [
+            "P43-PHMSA-DIMP"
+          ],
+          "verification_url": "https://www.phmsa.dot.gov/regulatory-compliance/phmsa-guidance/pipeline-safety-guidance-enhancing-effectiveness-distribution-Integrity-management-programs",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-GAS-DISTRIBUTION-3",
+          "text": "중단 통지·비상 연락·대체 연료 계획 점검",
+          "applicability": "실제 고객 계약과 안전 절차 범위. 누출 발생이나 특정 공급사 중단 확정 아님",
+          "source_ids": [
+            "P43-PHMSA-DIMP"
+          ],
+          "verification_url": "https://www.phmsa.dot.gov/regulatory-compliance/phmsa-guidance/pipeline-safety-guidance-enhancing-effectiveness-distribution-Integrity-management-programs",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "가스 배급 배관 운영 조건·지침이며 특정 사고 경보가 아님. 생산/송유/가스배급 역할 구별.",
+      "scope_type": "national_policy_context"
+    },
+    {
+      "id": "ISS-MINING-SILICA-STATUS",
+      "title": "광산 실리카 규정 유예·개정안 추적",
+      "summary": "법원 유예·2026년 개정 제안·현장 분진 관리",
+      "status": "monitoring",
+      "kind": "continuity",
+      "company_ids": [],
+      "product_ids": [],
+      "industry_ids": [
+        "IND-MINING"
+      ],
+      "region_ids": [],
+      "facts": [
+        {
+          "text": "MSHA의2026년4월6일 공지는 사법 심사 중인 실리카 규칙 관련 금속·비금속 정합 개정 조항의 효력을 무기한 유예.",
+          "source_ids": [
+            "P43-MSHA-STAY"
+          ]
+        },
+        {
+          "text": "2026년11월12일 문서는 실리카·호흡보호 요건의 개정 제안으로 최종 규칙이 아님.",
+          "source_ids": [
+            "P43-MSHA-PROPOSAL"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-04-06",
+          "title": "실리카 관련 조항 효력 유예",
+          "kind": "공식 공지",
+          "source_ids": [
+            "P43-MSHA-STAY"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "title": "실리카·호흡보호 개정 제안",
+          "kind": "제안 · 최종규칙 아님",
+          "source_ids": [
+            "P43-MSHA-PROPOSAL"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT43-MINING-SILICA-STATUS-1",
+          "text": "광산 유형·유예 대상·최신 법적 상태 확인",
+          "applicability": "실제 관할 광산과 해당 조항별 검토. 원래2026년4월8일을 현재 확정 준수기한으로 안내하지 않음",
+          "source_ids": [
+            "P43-MSHA-STAY"
+          ],
+          "verification_url": "https://www.govinfo.gov/content/pkg/FR-2026-04-06/html/2026-06584.htm",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-MINING-SILICA-STATUS-2",
+          "text": "현장 분진·환기·호흡보호 체계 점검",
+          "applicability": "현행 적용 기준과 현장 측정에 근거. 제안을 확정 의무로 사용하지 않음",
+          "source_ids": [
+            "P43-MSHA-PROPOSAL"
+          ],
+          "verification_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23048.pdf",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT43-MINING-SILICA-STATUS-3",
+          "text": "규칙 개정·심사 후속 공지 추적",
+          "applicability": "해당 운영자와 안전 담당자의 원문 변경 관리. 유예가 모든 기존 안전 의무 소멸을 뜻하지 않음",
+          "source_ids": [
+            "P43-MSHA-PROPOSAL"
+          ],
+          "verification_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-12/pdf/2026-23048.pdf",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "법원 유예와 후속 제안의 현행 관리 이슈. 특정 광산 분진 초과/기업 위반을 확정하지 않음.",
+      "scope_type": "national_policy_context"
+    },
+    {
+      "id": "ISS-WILLOW-PROJECT",
+      "title": "알래스카 Willow 모듈·조달 일정",
+      "summary": "2026년3분기 제작 진도·계약 마일스톤·2029년 목표",
+      "status": "monitoring",
+      "kind": "continuity",
+      "company_ids": [
+        "CO-CONOCO"
+      ],
+      "product_ids": [
+        "PRD-OIL"
+      ],
+      "industry_ids": [
+        "IND-OIL",
+        "IND-MFG",
+        "IND-LOGISTICS"
+      ],
+      "region_ids": [
+        "US-AK"
+      ],
+      "facts": [
+        {
+          "text": "ConocoPhillips는2026년11월5일 Willow 모듈 제작 범위가75%를 넘었으며2029년 초 첫 생산 목표를 유지한다고 공시.",
+          "source_ids": [
+            "P43-COP-Q3"
+          ]
+        },
+        {
+          "text": "회사 사업 안내는 Willow를 알래스카 North Slope 개발사업으로 설명하며 장래 생산능력 추정치를 제시.",
+          "source_ids": [
+            "P43-COP-WILLOW"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-05",
+          "title": "Willow 모듈 제작·목표 일정 공시",
+          "kind": "분기 실적 발표",
+          "source_ids": [
+            "P43-COP-Q3"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT43-WILLOW-PROJECT-1",
+          "text": "제작·현장 설치·시운전·생산 일정 분리",
+          "applicability": "Willow 실제 참여가 확인된 계약·설비에 한함. 제작 진도를 현재 상업 생산량으로 사용하지 않음",
+          "source_ids": [
+            "P43-COP-Q3"
+          ],
+          "verification_url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-third-quarter-2026-results-and-increases-quarterly-ordinary-dividend-by-11/",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT43-WILLOW-PROJECT-2",
+          "text": "운송·인수검사·현장 반입 마일스톤 대조",
+          "applicability": "실제 공급/운송 계약의 기상·현장·품질 인수 조건과 서면 일정 확인",
+          "source_ids": [
+            "P43-COP-WILLOW"
+          ],
+          "verification_url": "https://alaska.conocophillips.com/what-we-do/projects/willow/",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT43-WILLOW-PROJECT-3",
+          "text": "지연 통지·예비 물류·대금 조건 검토",
+          "applicability": "해당 계약 당사자의 시나리오 점검. 현재 사업 지연/회사 피해 확정 아님",
+          "source_ids": [
+            "P43-COP-Q3"
+          ],
+          "verification_url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-third-quarter-2026-results-and-increases-quarterly-ordinary-dividend-by-11/",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "기업의 현재 공시와 계획을 근거로 한 실행/조달 점검.2029목표는 확정 가동일·납품 보증이 아님.",
+      "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-CA-SMOKE-WORK",
+      "title": "북캘리포니아 산불 연기·작업 운영",
+      "summary": "PM2.5 노출·작업장 예외·일정·보호 조치",
+      "status": "monitoring",
+      "kind": "continuity",
+      "company_ids": [],
+      "product_ids": [],
+      "industry_ids": [
+        "IND-FOREST",
+        "IND-FOOD",
+        "IND-FISH",
+        "IND-MINING",
+        "IND-OIL",
+        "IND-POWER",
+        "IND-LOGISTICS",
+        "IND-MFG"
+      ],
+      "region_ids": [
+        "US-CA-NORTH",
+        "US-CA-BAY9"
+      ],
+      "facts": [
+        {
+          "text": "California5141.1은 PM2.5 AQI151이상이며 산불 연기 노출이 합리적으로 예상되는 작업장의 요건과 예외를 명시.",
+          "source_ids": [
+            "P43-CA-SMOKE"
+          ]
+        },
+        {
+          "text": "Cal/OSHA는 여과·밀폐 건물의 면제 조건과 작업장 출입구·환기 조건을 구분해 안내.",
+          "source_ids": [
+            "P43-CA-INDOOR"
+          ]
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT43-CA-SMOKE-WORK-1",
+          "text": "주소별 PM2.5·노출·예외 조건 확인",
+          "applicability": "California 관할 해당 작업장. 실제 현재 연기/작업중단을 보고하는 항목 아님",
+          "source_ids": [
+            "P43-CA-SMOKE"
+          ],
+          "verification_url": "https://www.dir.ca.gov/title8/5141_1.html",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-CA-SMOKE-WORK-2",
+          "text": "환기·작업 위치·휴식·일정 조정",
+          "applicability": "적용 노출과 현장 조건에 따라 공학적/관리적 통제 우선 검토",
+          "source_ids": [
+            "P43-CA-SMOKE"
+          ],
+          "verification_url": "https://www.dir.ca.gov/title8/5141_1.html",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-CA-SMOKE-WORK-3",
+          "text": "보호구·교육·통지·물류 일정 점검",
+          "applicability": "실제 적용 조건과 호흡보호 요건에 맞춰 안전 담당자와 절차 대조",
+          "source_ids": [
+            "P43-CA-INDOOR"
+          ],
+          "verification_url": "https://www.dir.ca.gov/dosh/wildfire/Indoor-Protection-from-Wildfire-Smoke.html",
+          "action_type": "official_guidance"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "California 작업장 규칙의 프로젝트 조사 권역 표시. 모든 카운티 동시 연기 노출·기업 피해를 뜻하지 않음.",
+      "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-WA-SMOKE-WORK",
+      "title": "워싱턴 산불 연기·야외 작업 조건",
+      "summary": "PM2.5별 평가·교육·보호·작업 변경",
+      "status": "monitoring",
+      "kind": "continuity",
+      "company_ids": [],
+      "product_ids": [],
+      "industry_ids": [
+        "IND-FOREST",
+        "IND-FOOD",
+        "IND-FISH",
+        "IND-MINING",
+        "IND-OIL",
+        "IND-POWER",
+        "IND-LOGISTICS",
+        "IND-MFG"
+      ],
+      "region_ids": [
+        "US-WA"
+      ],
+      "facts": [
+        {
+          "text": "Washington L&I는 산불 연기 규칙이 PM2.5 농도를 기준으로 하며 AQI 사용 시 해당 환산·측정 안내를 따르도록 설명.",
+          "source_ids": [
+            "P43-WA-SMOKE"
+          ]
+        },
+        {
+          "text": "WAC296-820은 적용 범위·통지·교육·유해 노출 통제·호흡보호를 구분.",
+          "source_ids": [
+            "P43-WA-WAC"
+          ]
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT43-WA-SMOKE-WORK-1",
+          "text": "현장 PM2.5·적용 범위·단계별 요건 확인",
+          "applicability": "Washington 관할 해당 작업. California AQI기준을 그대로 전용하지 않음",
+          "source_ids": [
+            "P43-WA-SMOKE"
+          ],
+          "verification_url": "https://www.lni.wa.gov/safety-health/safety-topics/topics/wildfire-smoke",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-WA-SMOKE-WORK-2",
+          "text": "작업자 교육·노출 저감·대응 연락 점검",
+          "applicability": "노출이 있는 실제 현장과 WAC의 적용/예외 조건에 한함",
+          "source_ids": [
+            "P43-WA-WAC"
+          ],
+          "verification_url": "https://app.leg.wa.gov/wac/default.aspx?cite=296-820",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-WA-SMOKE-WORK-3",
+          "text": "교대·현장 반입·운송 대체 일정 대조",
+          "applicability": "해당 업무에 실제 연기 예보/통지가 있을 때 안전 담당자와 조정",
+          "source_ids": [
+            "P43-WA-SMOKE"
+          ],
+          "verification_url": "https://www.lni.wa.gov/safety-health/safety-topics/topics/wildfire-smoke",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "현재 게시된 작업장 요건 점검. 특정 산불·기업 사고·현재 작업중단 확정 아님.",
+      "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-OPTICAL-EXPORT",
+      "title": "광학·센서·레이저 수출 분류 점검",
+      "summary": "제품 사양·ECCN·최종용도·분류요청",
+      "status": "monitoring",
+      "kind": "policy",
+      "company_ids": [],
+      "product_ids": [
+        "PRD-HYPER",
+        "PRD-LIDAR"
+      ],
+      "industry_ids": [
+        "IND-PHOTO"
+      ],
+      "region_ids": [],
+      "scope_type": "national_policy_context",
+      "facts": [
+        {
+          "text": "BIS의 CCL Category6은 센서·영상·레이저 품목을 성능·사양 조건별로 구분.",
+          "source_ids": [
+            "P43-BIS-CCL"
+          ]
+        },
+        {
+          "text": "BIS SNAP-R는 EAR 대상 품목·소프트웨어·기술 등의 분류요청과 수출 허가 신청을 지원하며 회사 CIN·활성 계정이 필요.",
+          "source_ids": [
+            "P43-BIS-SNAPR"
+          ]
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT43-OPTICAL-EXPORT-1",
+          "text": "제품 사양·CCL·ECCN 분류 대조",
+          "applicability": "EAR 관할의 실제 센서·영상·레이저 제품에 한함. 초분광 카메라/라이다라는 품목명만으로 ECCN 확정 금지",
+          "source_ids": [
+            "P43-BIS-CCL"
+          ],
+          "verification_url": "https://www.bis.gov/regulations/ear/interactive-commerce-control-list",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-OPTICAL-EXPORT-2",
+          "text": "고객·최종용도·목적지·허가 조건 확인",
+          "applicability": "해당 제품 분류·거래별 요건과 예외에 한함. 특정 국가/기업 일괄 금지로 해석하지 않음",
+          "source_ids": [
+            "P43-BIS-CCL"
+          ],
+          "verification_url": "https://www.bis.gov/regulations/ear/interactive-commerce-control-list",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT43-OPTICAL-EXPORT-3",
+          "text": "분류 불확실 시 BIS 분류요청 검토",
+          "applicability": "해당 EAR 대상의 회사 CIN·계정과 기술자료 준비. 허가/분류요청 제출은 담당자의 별도 승인으로 수행",
+          "source_ids": [
+            "P43-BIS-SNAPR"
+          ],
+          "verification_url": "https://snapr.bis.gov/",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "현재 BIS 분류·신청 경로 검토. 특정 기업의 위반·출하 중단·특정 제품 ECCN을 확정하지 않음."
     }
   ]
 }

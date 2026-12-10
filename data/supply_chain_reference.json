@@ -2695,6 +2695,39 @@
         "IND-LOGISTICS"
       ],
       "products": []
+    },
+    {
+      "id": "CO-URANIUMENERGY",
+      "name": "우라늄 에너지",
+      "name_en": "Uranium Energy Corp",
+      "country": "US",
+      "role": "우라늄 채굴·ISR 처리",
+      "industries": [
+        "IND-MINING",
+        "IND-POWER"
+      ],
+      "products": [],
+      "official_url": "https://www.uraniumenergy.com/",
+      "official_link_label": "공식 홈페이지",
+      "official_link_role": "company_homepage",
+      "source_ids": [
+        "p43-uec-issuer",
+        "p43-uec-restart"
+      ],
+      "profile": {
+        "overview": "우라늄 탐사·ISR 채굴·중앙처리시설 운영",
+        "source_ids": [
+          "p43-uec-issuer",
+          "p43-uec-restart"
+        ],
+        "portfolio": [
+          {
+            "name": "와이오밍 ISR",
+            "description": "Christensen Ranch ISR·Irigaray 중앙처리 운영",
+            "url": "https://www.uraniumenergy.com/projects/wyoming/"
+          }
+        ]
+      }
     }
   ],
   "sources": [
@@ -5056,6 +5089,22 @@
       "locator": "Company Info official result identifies Meta company brand; page may require regional/login access.",
       "reviewed_on": "2026-12-02",
       "snapshot_status": "web_review_no_local_snapshot"
+    },
+    {
+      "id": "p43-uec-issuer",
+      "title": "Uranium Energy Corp official Wyoming operations",
+      "publisher": "Uranium Energy Corp",
+      "url": "https://www.uraniumenergy.com/projects/wyoming/",
+      "published_at": null,
+      "status": "verified"
+    },
+    {
+      "id": "p43-uec-restart",
+      "title": "Uranium Energy Corp August2024 restart announcement",
+      "publisher": "Uranium Energy Corp",
+      "url": "https://www.uraniumenergy.com/news/releases/2024/index.php?content_id=1065",
+      "published_at": null,
+      "status": "verified"
     }
   ],
   "relationships": [
