@@ -57,3 +57,15 @@ Fluor→X-energy 설계 서비스는 양 당사자2026-11-05 원문으로 확인
 538e187/Pages2c21cee에서 공개44파일은 Git bytes와 일치했지만 기존 브라우저는 이전 무버전 스크립트를 재사용해 같은30개 제한 오류가 지속됐다. 로컬 통과와 서버 응답 일치만으로 공개 수용을 선언하지 않고, scripts/build_public_site.py의 실제 출력 JS/CSS URL에 내용 SHA256 쿼리를 추가. 같은 파일은 같은 URL, 변경 파일만 새 URL, 외부 원문 URL 보존·중복 처리 안정성 테스트 추가. public-data는 전체 로드 때 no-store로 요청해 새 HTML·코드와 이전 JSON의 혼합을 방지. 개인 저장소·로그인 정보·캐시는 삭제하지 않음.
 
 이 배포 보완을 허용 파일에 추가: scripts/build_public_site.py, web/public-runtime.js, tests/test_public_site.py. 신규 의존성 없음. 최종 전체 validate0/unittest398 tests 통과, stdout+stderr·실행 시간 final_unittest.log. Worker의39근거/7dd29182 버전은 이 UI 캐시 수정으로 바뀌지 않아 기존 배포16bfeb78을 유지.
+
+## 최종 공개 수용·체크포인트
+
+최종 실행 source 9f9a087d63de37dd825078a12109cb6bd4081e5a / Pages bace1b5a50a7eb18bf3382152d84174b19d9140f built·HTTP200. 공개44파일이 Git bytes와 일치. 최종 data SHA256 32679c87e36d10e224ce9b51a5a0ff8a0f139aace7b52cea845c8299ecd2e106. Worker16bfeb78-13fc-45be-920f-170347a5c696·39분석/evidence7dd29182d0c36554837e695ad2f0d17b4bd8d83662cee8bf5e1ca76b7ab30c23으로 서버 capability 일치, enabled·global10/IP5 유지. Secrets·기존 Durable Object 카운터 변경 없음. 새 Gemini 생성 호출0.
+
+최종 코드의 격리 validate exit0/unittest exit0,398 tests OK 64.245초. JS/Python 구문·공백·staged/mirror source 해시 확인. 이전 공개 실패(30질문 누적·캐시 재사용)는 위 경위에 별도 기록했고 수정본을 다시 공개 검수했다.
+
+공개 PC1440/모바일390 각91조건 총182화면: 현재자료 빈 화면0·가로넘침0·과거 자동펼침0. 직접 현재41/공통 중심50. 최종 버전 URL이 로드된 기존 공개 탭에서 개인 기록 초기화 없이 신규9개 대응×2뷰포트18건 및 전체39이슈 연속 탐색 확인. 기업 상세→기업별 대응의 선택 기업·이슈·공식 링크3개 유지, 신규 계약 팝업·모바일 지도·기존 과거 구분 확인. consoleerror0. 실제 휴대폰 기기 검사와 구분.
+
+완료: 원문 보충9건·27대응, 실제 서비스 계약1·개발협력2·신규기업4, 지역 우선/공통 분리, 질문 보존·자산 버전 갱신, 공개 검수·push. 미확보: 지역 직접 원문50조합(위 표), 개별 현장 피해·확정 공급 물량·신규 배관 고객 등 입증되지 않은 사실. 이를 추정 관계나 지역 경보로 채우지 않았다. 다음 수집은 위 표의 빈 업종부터 공식 사업자·관할기관의 현재 조건과 실제 거래 원문을 확인하고 기존9건의 후속 승인/가동 상태를 갱신.
+
+변경 파일·원문 해시·before 백업·테스트 stdout/stderr·배포 기록·checkpoint는 runtime/phase44_20261209, 프로젝트 규칙에 따른 복구 패치는 patches/phase_44.patch. 원본 운영 DB·개인 기록·기존 dirty 파일 보존.
