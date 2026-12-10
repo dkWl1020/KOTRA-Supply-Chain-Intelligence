@@ -45,3 +45,13 @@ Phase42 우라늄 이슈의 CO-UEC는 실제로 Umatilla Electric Cooperative로
 |물류·항만|1/3|2/3|1/3|0/3|0/3|0/3|1/3|
 
 최종 격리 검증: validate exit0, unittest exit0/392 tests OK42.239초. 최신 staged source manifest·JS syntax·whitespace 통과. stdout+stderr·source hash·coverage·출처 로그 runtime/phase43_20261209. APHIS2/PHMSA 원문 raw403은 web도구 본문 검토와 구분해 기록, 차단 우회/반복 재시도 없음. 원문 HTTP200이라도 동적 shell인 SNAP-R는 BIS 본문의 공식 전자신청 설명과 함께 검토했다.
+
+## 최종 공개·체크포인트
+
+실행source eaf209161b57eadf3128635fbec8fb3bf1bd3835 / Pages240f896d5500b7f07ff952d183da800b38a66634 built·HTTP200. 공개44파일 Git bytes 일치. dataSHA a456228f...·76기업/61관계/30이슈. Worker30cc0d77-d75c-4de4-b068-3eacd6ba946d / evidence710b839a...·30분석으로 동기화, 공개capabilities configured/버전 일치. global10/IP5·Secrets·기존DO카운터 유지. 새 외부 Gemini 호출0, 새 AI 생성 검수로 주장하지 않음.
+
+최종 source의 EOF공백1개 제거 후 정확한 staged tree를 격리 재검증: validate exit0/unittest exit0,392tests OK46.093초. 앞선42.239초는 같은 기능 수정본의 이전 검증 기록이며 최종값과 구분. 공백 검사 실패는 수정 후 통과.
+
+공개 PC1440/모바일390 각각91조건·총182화면 전수 재검수: 현재자료 없는 화면0, 가로넘침0, 과거영역 자동펼침0, consoleerror0. 직접현재자료26/공통중심65 동일. 공개 PC/모바일 광학→Bridger선택→실제ExxonMobil관계→기업상세→업종공통대응 왕복 각1회·공식링크3개·조사기업/이슈 유지 확인. 공개 모바일 우라늄회사 상세에 Uranium Energy Corp 확인, 잘못된 Umatilla/Amazon관계 없음. 실제휴대폰 기기 검수는 아님.
+
+기존 개인기록·운영DB·75기업/61관계·20분석/8실제브리핑 보존, UEC1분석은 정정. 실행/공개반영·push 완료. 91조합에서 조회가 된다는 점과 지역별 현안의 완전수집은 별개이며65개 공통중심 조합의 직접 지역 자료는 후속 보충 대상. 공식원문·coverage·테스트·배포·checkpoint·phase_43.patch 보존.
