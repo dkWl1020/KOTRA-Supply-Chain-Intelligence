@@ -869,6 +869,246 @@
       "review_method": "official_web_content_review",
       "reviewed_on": "2026-12-09",
       "claim_locations": "Commodity Classification Requests; EAR-only submissions; CIN/account requirement"
+    },
+    {
+      "id": "P44-PGE-GRID",
+      "source_id": "P44-PGE-GRID",
+      "title": "Data center connections in Northern and Central California",
+      "publisher": "PG&E",
+      "url": "https://www.pge.com/en/business-resources/economic-development/california.html",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Executive summary; Speed and certainty; Planning ahead"
+    },
+    {
+      "id": "P44-CAISO-LOAD",
+      "source_id": "P44-CAISO-LOAD",
+      "title": "Large loads: tariff development and filing",
+      "publisher": "California ISO",
+      "url": "https://stakeholdercenter.caiso.com/StakeholderInitiatives/Large-loads",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Status: October drafts and November16 tariff filing ER27-506"
+    },
+    {
+      "id": "P44-LONZA-BEND",
+      "source_id": "P44-LONZA-BEND",
+      "title": "Bend pharmaceutical facility groundbreaking",
+      "publisher": "Lonza",
+      "url": "https://www.lonza.com/media-advisories/2026-09-14-22-59",
+      "published_at": "2026-09-14",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "본문"
+    },
+    {
+      "id": "P44-LONZA-SDD",
+      "source_id": "P44-LONZA-SDD",
+      "title": "Commercial spray-drying facility in Bend",
+      "publisher": "Lonza",
+      "url": "https://www.lonza.com/news/2026-09-10-07-00",
+      "published_at": "2026-09-10",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "본문"
+    },
+    {
+      "id": "P44-BOISE-DROUGHT",
+      "source_id": "P44-BOISE-DROUGHT",
+      "title": "Southwest Idaho and Southeast Oregon drought statement",
+      "publisher": "NOAA / NWS Boise",
+      "url": "https://www.weather.gov/media/boi/DGT/DGT_BOI_11052026.pdf",
+      "published_at": "2026-11-05",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Pages1–2: observed drought and reservoir conditions"
+    },
+    {
+      "id": "P44-DEC-WATER",
+      "source_id": "P44-DEC-WATER",
+      "title": "Water and Climate Update December3,2026",
+      "publisher": "USDA NRCS",
+      "url": "https://www.nrcs.usda.gov/sites/default/files/2026-12/NWCC%20Water%20and%20Climate%20Update%202026-12-03.pdf",
+      "published_at": "2026-12-03",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Page11: December1 regional improvements and Idaho Panhandle deterioration"
+    },
+    {
+      "id": "P44-WY-FRAMEWORK",
+      "source_id": "P44-WY-FRAMEWORK",
+      "title": "Data Centers the Wyoming Way: Executive Order2026-03",
+      "publisher": "Wyoming Governor",
+      "url": "https://content.govdelivery.com/accounts/WYGOV/bulletins/41a4346",
+      "published_at": "2026-06-03",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "본문"
+    },
+    {
+      "id": "P44-CHEYENNE-DC",
+      "source_id": "P44-CHEYENNE-DC",
+      "title": "Cheyenne data centers: power, water and planning",
+      "publisher": "City of Cheyenne",
+      "url": "https://www.cheyennecity.org/Your-Government/Departments/Planning-and-Development-Department/Data-Centers?OC_EA_EmergencyAnnouncementList_Dismiss=42f7b68d-024b-4ab3-9c76-eedeef7bcee3",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Examples; Large Power Contract Service Tariff; BOPU; Fall2026 proposals"
+    },
+    {
+      "id": "P44-BRIDGER-EIS",
+      "source_id": "P44-BRIDGER-EIS",
+      "title": "Bridger Pipeline Expansion Project NEPA register",
+      "publisher": "Bureau of Land Management",
+      "url": "https://eplanning.blm.gov/Project-Home/?id=43C2E68C-E410-F111-8406-001DD8029ED0",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Project status updated November20,2026; description and applicant"
+    },
+    {
+      "id": "P44-BRIDGER-DEQ",
+      "source_id": "P44-BRIDGER-DEQ",
+      "title": "Proposed Bridger Pipeline public meetings",
+      "publisher": "Montana DEQ",
+      "url": "https://news.mt.gov/Department-of-Environmental-Quality/BLM-Montana-DEQ-to-host-public-meetings-for-proposed-Bridger-Pipeline",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Proposed project; joint environmental review; prior April meetings"
+    },
+    {
+      "id": "P44-MT-FOREST",
+      "source_id": "P44-MT-FOREST",
+      "title": "Bridger-Bangtail Forest Health TIP",
+      "publisher": "USDA NRCS",
+      "url": "https://www.nrcs.usda.gov/programs-initiatives/environmental-quality-incentives-program/montana/bridger-bangtail-forest",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "FY2025–2027 continuation; FY2026 boundary modification; practices"
+    },
+    {
+      "id": "P44-MT-APPLICATIONS",
+      "source_id": "P44-MT-APPLICATIONS",
+      "title": "Montana conservation programs and application dates",
+      "publisher": "USDA NRCS",
+      "url": "https://www.nrcs.usda.gov/state-offices/montana/montana-programs-and-application-dates",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Continuous applications; passed October2,2026 ranking date; eligibility"
+    },
+    {
+      "id": "P44-AK-FOREST",
+      "source_id": "P44-AK-FOREST",
+      "title": "Alaska State and Private Forestry Fact Sheet2026",
+      "publisher": "USDA Forest Service",
+      "url": "https://apps.fs.usda.gov/nicportal/temppdf/sfs/naweb/AK_std.pdf",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Page1 current forest health concerns; information updated February13,2026"
+    },
+    {
+      "id": "P44-AK-BEETLE",
+      "source_id": "P44-AK-BEETLE",
+      "title": "Spruce beetle in Alaska forests",
+      "publisher": "Alaska DNR Forestry",
+      "url": "https://forestry.alaska.gov/insects/sprucebeetle",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Southcentral outbreak; monitoring; firewood handling"
+    },
+    {
+      "id": "P44-KENAI-STORAGE",
+      "source_id": "P44-KENAI-STORAGE",
+      "title": "Kenai Loop gas storage preliminary written finding",
+      "publisher": "Alaska DNR",
+      "url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=164523",
+      "published_at": "2026-10-13",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Pages12–13 and18–19: deliverability, contractual obligations, preliminary finding"
+    },
+    {
+      "id": "P44-COOK-INLET",
+      "source_id": "P44-COOK-INLET",
+      "title": "Supply of Natural Gas in Southcentral Alaska",
+      "publisher": "University of Alaska Anchorage / ISER",
+      "url": "https://scholarworks.alaska.edu/uaa_iser_reports/1850/",
+      "published_at": "2026-02-25",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Report description: economic availability, future supply security"
+    },
+    {
+      "id": "P44-CASCADE",
+      "source_id": "P44-CASCADE",
+      "title": "Cascade Advanced Energy Facility",
+      "publisher": "Energy Northwest",
+      "url": "https://www.energy-northwest.com/energy-projects/cascade-advanced-energy-facility/",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Feasibility partnership; project development"
+    },
+    {
+      "id": "P44-XENERGY-CASCADE",
+      "source_id": "P44-XENERGY-CASCADE",
+      "title": "Cascade partnership and ownership framework",
+      "publisher": "X-energy",
+      "url": "https://x-energy.com/energy-northwest/",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "About project: proposed ownership, early development investment"
+    },
+    {
+      "id": "P44-XENERGY-FLUOR",
+      "source_id": "P44-XENERGY-FLUOR",
+      "title": "Fluor commercial nuclear-island engineering contract",
+      "publisher": "X-energy",
+      "url": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-fluor-corporation-advance-nuclear-engineering-and",
+      "published_at": "2026-11-05",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Second commercial contract; licensing, coordination and financing risks"
+    },
+    {
+      "id": "P44-FLUOR-CASCADE",
+      "source_id": "P44-FLUOR-CASCADE",
+      "title": "Fluor selected for Washington SMR project",
+      "publisher": "Fluor",
+      "url": "https://newsroom.fluor.com/news-releases/news-details/2026/Fluor-Selected-for-Advanced-Small-Modular-Reactor-Project-in-Washington-State/default.aspx",
+      "published_at": "2026-11-05",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Agreement scope: engineering, design, supply chain and project controls"
     }
   ],
   "issues": [
@@ -3495,6 +3735,658 @@
       ],
       "documented_historical_impacts": [],
       "scope_note": "현재 BIS 분류·신청 경로 검토. 특정 기업의 위반·출하 중단·특정 제품 ECCN을 확정하지 않음."
+    },
+    {
+      "id": "ISS-NCA-DATA-POWER",
+      "title": "북캘리포니아 데이터센터 전력 연결·요금 심사",
+      "summary": "입지별 계통 용량·연결 일정·비용 배분 검토",
+      "status": "monitoring",
+      "kind": "energy",
+      "region_ids": [
+        "US-CA-NORTH"
+      ],
+      "industry_ids": [
+        "IND-ICT",
+        "IND-POWER"
+      ],
+      "company_ids": [],
+      "product_ids": [],
+      "scope_type": "regional_official_context",
+      "entity_link_basis": "지역·업종 검토 범위; 개별 기업 피해 지정 없음",
+      "facts": [
+        {
+          "text": "PG&E 북·중부 캘리포니아 권역의 입지별 계통 연결 검토; 일부 가용 용량과 개별 사업의 즉시 연결 가능성 구분",
+          "source_ids": [
+            "P44-PGE-GRID"
+          ]
+        },
+        {
+          "text": "CAISO 대규모 부하 제도 개정안의 2026년10월 이사회 승인·11월16일 FERC 요금 개정 제출; 최종 승인·개별 서비스 개시와 구분",
+          "source_ids": [
+            "P44-CAISO-LOAD"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "ACT44-NCA-DATA-POWER-1",
+          "text": "후보 부지·유틸리티 연결 가능일 대조",
+          "applicability": "PG&E 서비스 주소별 계통 조사·인입 공사·요구 부하를 견적 및 일정에 반영",
+          "source_ids": [
+            "P44-PGE-GRID"
+          ],
+          "verification_url": "https://www.pge.com/en/business-resources/economic-development/california.html",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-NCA-DATA-POWER-2",
+          "text": "최신 요금 심사·기술 요건 확인",
+          "applicability": "CAISO/FERC 대규모 부하 절차의 제출안·승인본·시행일을 구분해 계약 시점별 대조",
+          "source_ids": [
+            "P44-CAISO-LOAD"
+          ],
+          "verification_url": "https://stakeholdercenter.caiso.com/StakeholderInitiatives/Large-loads",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-NCA-DATA-POWER-3",
+          "text": "서버 가동·전력 인도 일정 분리",
+          "applicability": "확약된 인입 용량과 증설 계획을 나눠 백업 전원·단계별 가동 계획 수립",
+          "source_ids": [
+            "P44-PGE-GRID"
+          ],
+          "verification_url": "https://www.pge.com/en/business-resources/economic-development/california.html",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "documented_historical_impacts": [],
+      "scope_note": "PG&E 북·중부 서비스 권역 중 프로젝트 북캘리포니아와 겹치는 입지의 검토 맥락. 48개 카운티 전역의 연결 지연·정전이나 특정 고객 계약을 뜻하지 않음."
+    },
+    {
+      "id": "ISS-LONZA-BEND-2026",
+      "title": "론자 Bend 의약 제조 증설·상업 공급 일정",
+      "summary": "분무건조 생산 증설·2029년 완공 목표",
+      "status": "monitoring",
+      "kind": "continuity",
+      "region_ids": [
+        "US-OR"
+      ],
+      "industry_ids": [
+        "IND-BIO"
+      ],
+      "company_ids": [
+        "CO-LONZA"
+      ],
+      "product_ids": [],
+      "scope_type": "regional_official_context",
+      "entity_link_basis": "원문에 명시된 사업 참여 기업",
+      "facts": [
+        {
+          "text": "2026년9월14일 오리건 Bend 상업용 분무건조 시설 착공; 2029년 완공 예상",
+          "source_ids": [
+            "P44-LONZA-BEND"
+          ]
+        },
+        {
+          "text": "SDD 생산·용매 취급·저장 및 공정 인프라 증설 계획; 기존 가동 능력과 신규 예정 능력 분리",
+          "source_ids": [
+            "P44-LONZA-SDD"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "ACT44-LONZA-BEND-2026-1",
+          "text": "임상·상업 생산 슬롯 및 품목 대조",
+          "applicability": "Bend SDD 위탁생산 검토 시 공정·제형별 현재 슬롯과 2029년 예정 슬롯을 구분",
+          "source_ids": [
+            "P44-LONZA-SDD"
+          ],
+          "verification_url": "https://www.lonza.com/news/2026-09-10-07-00",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-LONZA-BEND-2026-2",
+          "text": "공사·적격성·기술이전 일정 확인",
+          "applicability": "신규 시설 완공 예상과 고객별 공정 적격성·허가·출하 가능일을 분리해 발주 조건 대조",
+          "source_ids": [
+            "P44-LONZA-BEND"
+          ],
+          "verification_url": "https://www.lonza.com/media-advisories/2026-09-14-22-59",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-LONZA-BEND-2026-3",
+          "text": "기존 생산·대체 거점 납기 비교",
+          "applicability": "증설 전후 전환기에 승인된 생산 거점·안전재고·변경 승인 일정을 계약별 확인",
+          "source_ids": [
+            "P44-LONZA-SDD"
+          ],
+          "verification_url": "https://www.lonza.com/news/2026-09-10-07-00",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-09-14",
+          "title": "Bend 신규 시설 착공",
+          "kind": "착공",
+          "source_ids": [
+            "P44-LONZA-BEND"
+          ]
+        }
+      ],
+      "calendar": [],
+      "documented_historical_impacts": [],
+      "scope_note": "Bend 시설 증설 사업. 바이오·제약 산업 범주이며 SDD를 특정 바이오의약품이나 론자 타 거점 고객 제품의 실제 이동으로 연결하지 않음."
+    },
+    {
+      "id": "ISS-ID-OR-WATER-2026",
+      "title": "아이다호·오리건 농식품 원료 수자원",
+      "summary": "남부·동부 유역별 가뭄 변화·관개 조건 점검",
+      "status": "monitoring",
+      "kind": "weather",
+      "region_ids": [
+        "US-ID",
+        "US-OR"
+      ],
+      "industry_ids": [
+        "IND-FOOD"
+      ],
+      "company_ids": [],
+      "product_ids": [],
+      "scope_type": "regional_official_context",
+      "entity_link_basis": "지역·업종 검토 범위; 개별 기업 피해 지정 없음",
+      "facts": [
+        {
+          "text": "11월5일 NWS: 남서 아이다호·남동 오리건의 가뭄과 평년 이하 저수량",
+          "source_ids": [
+            "P44-BOISE-DROUGHT"
+          ]
+        },
+        {
+          "text": "12월1일 관측을 반영한 NRCS 12월3일 보고: 동부 오리건·남부 아이다호 일부 개선, Idaho Panhandle 일부 악화",
+          "source_ids": [
+            "P44-DEC-WATER"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "ACT44-ID-OR-WATER-2026-1",
+          "text": "원료 산지·유역별 최신 수자원 대조",
+          "applicability": "11월 관측을 현재 전역 상태로 고정하지 않고 농가 소재지·유역·최신 저수량과 배정량 대조",
+          "source_ids": [
+            "P44-DEC-WATER"
+          ],
+          "verification_url": "https://www.nrcs.usda.gov/sites/default/files/2026-12/NWCC%20Water%20and%20Climate%20Update%202026-12-03.pdf",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-ID-OR-WATER-2026-2",
+          "text": "수매·작황·가공 물량 일정 확인",
+          "applicability": "관개 영향 가능 원료에 한해 농가·가공사 계약 물량과 대체 산지·규격·저장 계획 확인",
+          "source_ids": [
+            "P44-BOISE-DROUGHT"
+          ],
+          "verification_url": "https://www.weather.gov/media/boi/DGT/DGT_BOI_11052026.pdf",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-ID-OR-WATER-2026-3",
+          "text": "강수 개선과 공급 회복 구분",
+          "applicability": "12월 개선 관측을 모든 저수지·농가의 용수 회복이나 특정 가공사의 공급 정상화로 확대하지 않고 계약 증빙 확인",
+          "source_ids": [
+            "P44-DEC-WATER"
+          ],
+          "verification_url": "https://www.nrcs.usda.gov/sites/default/files/2026-12/NWCC%20Water%20and%20Climate%20Update%202026-12-03.pdf",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "documented_historical_impacts": [],
+      "scope_note": "NWS Boise 남서 아이다호·남동 오리건 관측 범위와 NRCS가 구분한 동부 오리건·남부 아이다호·Panhandle 동향. 특정 기업 피해·생산 감소량 미지정."
+    },
+    {
+      "id": "ISS-WY-DATA-CENTERS",
+      "title": "와이오밍 데이터센터 전력·용수·개발 조건",
+      "summary": "Cheyenne 입지별 전력 인입·용수·인허가 검토",
+      "status": "monitoring",
+      "kind": "energy",
+      "region_ids": [
+        "US-WY"
+      ],
+      "industry_ids": [
+        "IND-ICT",
+        "IND-POWER"
+      ],
+      "company_ids": [
+        "CO-META",
+        "CO-MICROSOFT"
+      ],
+      "product_ids": [],
+      "scope_type": "regional_official_context",
+      "entity_link_basis": "원문에 명시된 사업 참여 기업",
+      "facts": [
+        {
+          "text": "2026년6월 주 행정명령의 데이터센터 개발 체계: 전력 비용·수자원·기관 협업 원칙",
+          "source_ids": [
+            "P44-WY-FRAMEWORK"
+          ]
+        },
+        {
+          "text": "Cheyenne시가 Meta·Microsoft 사업을 명시; 전력 인프라 비용 부담·BOPU 수용 가능 용수량 심사 및 2026년 가을 개발규칙 제안 구분",
+          "source_ids": [
+            "P44-CHEYENNE-DC"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "ACT44-WY-DATA-CENTERS-1",
+          "text": "사업 주소·용도지역·최종 승인본 대조",
+          "applicability": "Cheyenne 개발 건에 한해 시 계획·허가 기록과 최종 채택 규칙 확인; 가을 심의 예정을 채택 완료로 간주하지 않음",
+          "source_ids": [
+            "P44-CHEYENNE-DC"
+          ],
+          "verification_url": "https://www.cheyennecity.org/Your-Government/Departments/Planning-and-Development-Department/Data-Centers?OC_EA_EmergencyAnnouncementList_Dismiss=42f7b68d-024b-4ab3-9c76-eedeef7bcee3",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-WY-DATA-CENTERS-2",
+          "text": "전력 계약·인입 비용 부담 확인",
+          "applicability": "해당 Black Hills Energy 요금과 개별 서비스 계약의 공사비·인입 능력·가동 마일스톤 대조",
+          "source_ids": [
+            "P44-CHEYENNE-DC"
+          ],
+          "verification_url": "https://www.cheyennecity.org/Your-Government/Departments/Planning-and-Development-Department/Data-Centers?OC_EA_EmergencyAnnouncementList_Dismiss=42f7b68d-024b-4ab3-9c76-eedeef7bcee3",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-WY-DATA-CENTERS-3",
+          "text": "냉각 방식·용수 수용 가능량 검토",
+          "applicability": "시 BOPU 공급 검토 대상 부지의 냉각·초기 충수·계량 요건과 승인 조건 확인",
+          "source_ids": [
+            "P44-CHEYENNE-DC"
+          ],
+          "verification_url": "https://www.cheyennecity.org/Your-Government/Departments/Planning-and-Development-Department/Data-Centers?OC_EA_EmergencyAnnouncementList_Dismiss=42f7b68d-024b-4ab3-9c76-eedeef7bcee3",
+          "action_type": "official_guidance"
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "documented_historical_impacts": [],
+      "scope_note": "주 개발 체계와 Cheyenne시의 개별 입지 절차를 구분. Meta·Microsoft는 시가 명시한 사업자이며 위반·급수 중단·현재 피해 지정 아님."
+    },
+    {
+      "id": "ISS-BRIDGER-PIPELINE-EIS",
+      "title": "몬태나·와이오밍 원유 배관 환경심사",
+      "summary": "국경–Guernsey 제안 노선·EIS·인입 공정 검토",
+      "status": "monitoring",
+      "kind": "logistics",
+      "region_ids": [
+        "US-MT",
+        "US-WY"
+      ],
+      "industry_ids": [
+        "IND-OIL",
+        "IND-LOGISTICS",
+        "IND-MFG"
+      ],
+      "company_ids": [
+        "CO-BRIDGERPIPELINE"
+      ],
+      "product_ids": [],
+      "scope_type": "regional_official_context",
+      "entity_link_basis": "원문에 명시된 사업 참여 기업",
+      "facts": [
+        {
+          "text": "Bridger Pipeline Expansion LLC의 몬태나 국경–와이오밍 Guernsey 원유 배관 제안; 펌프·밸브·접근도로 등 부대시설 포함",
+          "source_ids": [
+            "P44-BRIDGER-EIS"
+          ]
+        },
+        {
+          "text": "BLM·Montana DEQ 공동 환경검토; 2026년11월20일 등록 상태는 영향 분석·문서 작성 중",
+          "source_ids": [
+            "P44-BRIDGER-EIS",
+            "P44-BRIDGER-DEQ"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "ACT44-BRIDGER-PIPELINE-EIS-1",
+          "text": "최종 환경문서·통행권·주 허가 단계 대조",
+          "applicability": "노선 해당 구간의 연방 토지 통행권과 주·민간 토지 절차를 구분; 제안 노선을 운송 서비스로 발주하지 않음",
+          "source_ids": [
+            "P44-BRIDGER-EIS"
+          ],
+          "verification_url": "https://eplanning.blm.gov/Project-Home/?id=43C2E68C-E410-F111-8406-001DD8029ED0",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-BRIDGER-PIPELINE-EIS-2",
+          "text": "배관·펌프·밸브 발주 마일스톤 확인",
+          "applicability": "제조·물류 조사 시 실제 조달 공고·계약·착수 지시를 확보한 품목만 납품 계획에 반영",
+          "source_ids": [
+            "P44-BRIDGER-EIS"
+          ],
+          "verification_url": "https://eplanning.blm.gov/Project-Home/?id=43C2E68C-E410-F111-8406-001DD8029ED0",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-BRIDGER-PIPELINE-EIS-3",
+          "text": "공사 승인 전 대체 운송 조건 비교",
+          "applicability": "원유 운송 수요에 대해 기존 운송 계약과 신규 배관 심사·건설·가동 일정을 분리",
+          "source_ids": [
+            "P44-BRIDGER-DEQ"
+          ],
+          "verification_url": "https://news.mt.gov/Department-of-Environmental-Quality/BLM-Montana-DEQ-to-host-public-meetings-for-proposed-Bridger-Pipeline",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "documented_historical_impacts": [],
+      "scope_note": "BLM 등록부의 몬태나9개·와이오밍5개 카운티 제안 노선. 심사 중 사업으로 가동·확정 조달·공급 고객 미지정. Bridger Photonics와 다른 법인."
+    },
+    {
+      "id": "ISS-MT-FOREST-FUELS",
+      "title": "몬태나 Gallatin 산림 연료 저감·작업 조건",
+      "summary": "Bridger-Bangtail 산림 관리·FY2027까지 사업 운영",
+      "status": "monitoring",
+      "kind": "weather",
+      "region_ids": [
+        "US-MT"
+      ],
+      "industry_ids": [
+        "IND-FOREST"
+      ],
+      "company_ids": [],
+      "product_ids": [],
+      "scope_type": "regional_official_context",
+      "entity_link_basis": "지역·업종 검토 범위; 개별 기업 피해 지정 없음",
+      "facts": [
+        {
+          "text": "Gallatin County 비산업 사유림의 화재 연료 저감·산림 건강 TIP; FY2025–2027 재개, FY2026 경계 조정",
+          "source_ids": [
+            "P44-MT-FOREST"
+          ]
+        },
+        {
+          "text": "NRCS 상시 신청과 자격 심사·경쟁 선정을 구분; 2026년10월2일 평가 회차는 경과",
+          "source_ids": [
+            "P44-MT-APPLICATIONS"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "ACT44-MT-FOREST-FUELS-1",
+          "text": "필지·산림 소유·사업 경계 대조",
+          "applicability": "Gallatin 대상 사유림의 FY2026 조정 경계·토지 관리 권한·해당 작업 적용 범위 확인",
+          "source_ids": [
+            "P44-MT-FOREST"
+          ],
+          "verification_url": "https://www.nrcs.usda.gov/programs-initiatives/environmental-quality-incentives-program/montana/bridger-bangtail-forest",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-MT-FOREST-FUELS-2",
+          "text": "연료 저감·잔재 처리 작업 계획",
+          "applicability": "대상 산림의 간벌·잔재 처리·방화선 등 현장 적합 공법을 NRCS 기술 기준과 대조",
+          "source_ids": [
+            "P44-MT-FOREST"
+          ],
+          "verification_url": "https://www.nrcs.usda.gov/programs-initiatives/environmental-quality-incentives-program/montana/bridger-bangtail-forest",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT44-MT-FOREST-FUELS-3",
+          "text": "다음 평가 회차·지원 자격 확인",
+          "applicability": "지난10월 회차를 열린 마감으로 표시하지 않고 관할 NRCS 사무소에서 현행 평가 시기·자격·계약 전 착수 조건 확인",
+          "source_ids": [
+            "P44-MT-APPLICATIONS"
+          ],
+          "verification_url": "https://www.nrcs.usda.gov/state-offices/montana/montana-programs-and-application-dates",
+          "action_type": "official_guidance"
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "documented_historical_impacts": [],
+      "scope_note": "Gallatin County Bridger-Bangtail TIP 대상 사유림에 한정. 산림 관리·작업 계획으로 현재 산불 발생이나 특정 제재소 가동 중단을 의미하지 않음."
+    },
+    {
+      "id": "ISS-AK-FOREST-BEETLE",
+      "title": "알래스카 중남부 산림 해충·고사목 관리",
+      "summary": "감소 중인 피해 확산·일부 잔존 개체군·위험목 처리",
+      "status": "monitoring",
+      "kind": "weather",
+      "region_ids": [
+        "US-AK"
+      ],
+      "industry_ids": [
+        "IND-FOREST"
+      ],
+      "company_ids": [],
+      "product_ids": [],
+      "scope_type": "regional_official_context",
+      "entity_link_basis": "지역·업종 검토 범위; 개별 기업 피해 지정 없음",
+      "facts": [
+        {
+          "text": "USFS 2026 자료: Southcentral spruce beetle 대발생은 최근 감소 추세, 일부 지역 대발생 수준 개체군 잔존",
+          "source_ids": [
+            "P44-AK-FOREST"
+          ]
+        },
+        {
+          "text": "Alaska DNR의 항공·지상 모니터링 및 고사목·장작 취급 관리 안내",
+          "source_ids": [
+            "P44-AK-BEETLE"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "ACT44-AK-FOREST-BEETLE-1",
+          "text": "벌채·보관 구역의 조사 연도·피해 범위 대조",
+          "applicability": "2026 요약과 현장 최신 조사 범위를 대조; 2016년 이후 누적 피해를 올해 발생 면적으로 사용하지 않음",
+          "source_ids": [
+            "P44-AK-FOREST"
+          ],
+          "verification_url": "https://apps.fs.usda.gov/nicportal/temppdf/sfs/naweb/AK_std.pdf",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-AK-FOREST-BEETLE-2",
+          "text": "위험목·산림 연료 저감 계획",
+          "applicability": "중남부 해당 산림의 위험목 제거·잔재 처리·작업 안전을 현장 산림 관리계획에 반영",
+          "source_ids": [
+            "P44-AK-FOREST"
+          ],
+          "verification_url": "https://apps.fs.usda.gov/nicportal/temppdf/sfs/naweb/AK_std.pdf",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT44-AK-FOREST-BEETLE-3",
+          "text": "원목·장작 보관과 반출 조건 점검",
+          "applicability": "감염 가능 spruce 원목·장작의 수피·처리·보관 상태를 DNR 안내와 대조",
+          "source_ids": [
+            "P44-AK-BEETLE"
+          ],
+          "verification_url": "https://forestry.alaska.gov/insects/sprucebeetle",
+          "action_type": "official_guidance"
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "documented_historical_impacts": [],
+      "scope_note": "Southcentral Alaska 산림 건강·관리 범위. 주 전체의 새로운 피해 면적·모든 목재 업체 피해·현재 산불을 단정하지 않음."
+    },
+    {
+      "id": "ISS-AK-COOK-GAS",
+      "title": "알래스카 중남부 가스 인도·저장 여력",
+      "summary": "Cook Inlet 계약 인도·겨울 피크·신규 저장 심사",
+      "status": "monitoring",
+      "kind": "energy",
+      "region_ids": [
+        "US-AK"
+      ],
+      "industry_ids": [
+        "IND-OIL",
+        "IND-POWER"
+      ],
+      "company_ids": [],
+      "product_ids": [],
+      "scope_type": "regional_official_context",
+      "entity_link_basis": "지역·업종 검토 범위; 개별 기업 피해 지정 없음",
+      "facts": [
+        {
+          "text": "DNR 2026년10월 Kenai Loop 예비 판단: Cook Inlet 저장 다변화·장기 계약 인도 여력 검토",
+          "source_ids": [
+            "P44-KENAI-STORAGE"
+          ]
+        },
+        {
+          "text": "UAA 2026 분석: 지하 자원량과 기술·경제적으로 공급 가능한 물량 구분; 개발 비용·향후 공급 대안 불확실성",
+          "source_ids": [
+            "P44-COOK-INLET"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "ACT44-AK-COOK-GAS-1",
+          "text": "계절별 계약 물량·인출 능력 분리",
+          "applicability": "Southcentral 가스 사용 시설의 계약 인도 의무·저장 잔량·최대 인출 능력·중단 통지 조건 서면 대조",
+          "source_ids": [
+            "P44-KENAI-STORAGE"
+          ],
+          "verification_url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=164523",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-AK-COOK-GAS-2",
+          "text": "저장 임대 최종 결정·가동 상태 확인",
+          "applicability": "Kenai Loop 예비 판단을 최종 임대 승인·상업 가동으로 사용하지 않고 후속 결정·시설 허가 확인",
+          "source_ids": [
+            "P44-KENAI-STORAGE"
+          ],
+          "verification_url": "https://aws.state.ak.us/OnlinePublicNotices/Notices/Attachment.aspx?id=164523",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-AK-COOK-GAS-3",
+          "text": "연료·전력 대체 비용 시나리오 비교",
+          "applicability": "해당 사업장의 수요·규격·전환 설비·실제 견적을 기준으로 장기 조달·수입 대안 비용 비교",
+          "source_ids": [
+            "P44-COOK-INLET"
+          ],
+          "verification_url": "https://scholarworks.alaska.edu/uaa_iser_reports/1850/",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "documented_historical_impacts": [],
+      "scope_note": "Cook Inlet–Southcentral 공급권역의 저장·장기 인도 검토. DNR이 인용한2024저장사고는 현재 사고로 재등록하지 않으며 신규 정전·공급 중단을 단정하지 않음."
+    },
+    {
+      "id": "ISS-WA-CASCADE-ENGINEERING",
+      "title": "워싱턴 Cascade 설계 계약·사업 승인",
+      "summary": "Richland SMR 설계·인허가·조달 공정 연계",
+      "status": "monitoring",
+      "kind": "energy",
+      "region_ids": [
+        "US-WA"
+      ],
+      "industry_ids": [
+        "IND-POWER",
+        "IND-ICT",
+        "IND-MFG"
+      ],
+      "company_ids": [
+        "CO-XENERGY",
+        "CO-FLUOR",
+        "CO-ENERGYNW",
+        "CO-AMAZON"
+      ],
+      "product_ids": [],
+      "scope_type": "regional_official_context",
+      "entity_link_basis": "원문에 명시된 사업 참여 기업",
+      "facts": [
+        {
+          "text": "2026년11월 Fluor→X-energy Cascade nuclear island 설계·엔지니어링 서비스 상업 계약",
+          "source_ids": [
+            "P44-XENERGY-FLUOR",
+            "P44-FLUOR-CASCADE"
+          ]
+        },
+        {
+          "text": "Energy Northwest 개발·운영 계획, X-energy 원자로 기술 및 Amazon 초기 개발 투자 협력; 발전소는 제안 사업",
+          "source_ids": [
+            "P44-XENERGY-CASCADE",
+            "P44-CASCADE"
+          ]
+        },
+        {
+          "text": "설계 변경·허가·자금조달·협력사 공정 조율이 사업 일정의 검토 요소",
+          "source_ids": [
+            "P44-XENERGY-FLUOR"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "id": "ACT44-WA-CASCADE-ENGINEERING-1",
+          "text": "설계 서비스·기기 공급·발전 개시 분리",
+          "applicability": "Fluor 설계 계약과 향후 기기 발주·발전소 건설·전력 인도를 각각 다른 마일스톤으로 관리",
+          "source_ids": [
+            "P44-FLUOR-CASCADE"
+          ],
+          "verification_url": "https://newsroom.fluor.com/news-releases/news-details/2026/Fluor-Selected-for-Advanced-Small-Modular-Reactor-Project-in-Washington-State/default.aspx",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-WA-CASCADE-ENGINEERING-2",
+          "text": "설계·인허가 변경과 조달 일정 대조",
+          "applicability": "Cascade 설계·NRC 승인·자금조달 상태를 공급사 착수 지시·검수·지급 조건과 대조",
+          "source_ids": [
+            "P44-XENERGY-FLUOR"
+          ],
+          "verification_url": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-fluor-corporation-advance-nuclear-engineering-and",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT44-WA-CASCADE-ENGINEERING-3",
+          "text": "사업자별 업무 경계·인터페이스 확인",
+          "applicability": "nuclear island·conventional island·운영자의 책임과 변경 통지 절차를 계약별 점검",
+          "source_ids": [
+            "P44-XENERGY-CASCADE"
+          ],
+          "verification_url": "https://x-energy.com/energy-northwest/",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-05",
+          "title": "Fluor 설계·엔지니어링 계약 발표",
+          "kind": "계약 발표",
+          "source_ids": [
+            "P44-XENERGY-FLUOR",
+            "P44-FLUOR-CASCADE"
+          ]
+        }
+      ],
+      "calendar": [],
+      "documented_historical_impacts": [],
+      "scope_note": "워싱턴 Richland 인근 Cascade 개발 사업. Texas 원전 허가를 Cascade 허가로 전용하지 않으며 Amazon에 현재 원전 전력을 공급하는 관계로 표시하지 않음."
     }
   ]
 }

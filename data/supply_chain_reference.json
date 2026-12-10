@@ -2728,6 +2728,131 @@
           }
         ]
       }
+    },
+    {
+      "id": "CO-XENERGY",
+      "name": "엑스에너지",
+      "name_en": "X-Energy, Inc.",
+      "country": "US",
+      "role": "SMR·핵연료 기술 개발",
+      "industries": [
+        "IND-POWER",
+        "IND-MFG"
+      ],
+      "products": [],
+      "official_url": "https://x-energy.com/",
+      "source_ids": [
+        "P44-XENERGY-CASCADE",
+        "P44-XENERGY-FLUOR"
+      ],
+      "profile": {
+        "overview": "Xe-100 소형모듈원자로·TRISO-X 핵연료 기술 개발",
+        "source_ids": [
+          "P44-XENERGY-CASCADE",
+          "P44-XENERGY-FLUOR"
+        ],
+        "portfolio": [
+          {
+            "name": "SMR·핵연료 기술 개발",
+            "description": "Xe-100 소형모듈원자로·TRISO-X 핵연료 기술 개발",
+            "url": "https://x-energy.com/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CO-FLUOR",
+      "name": "플루어",
+      "name_en": "Fluor Corporation",
+      "country": "US",
+      "role": "설계·조달·프로젝트 관리",
+      "industries": [
+        "IND-MFG",
+        "IND-POWER"
+      ],
+      "products": [],
+      "official_url": "https://www.fluor.com/",
+      "source_ids": [
+        "P44-FLUOR-CASCADE",
+        "P44-XENERGY-FLUOR"
+      ],
+      "profile": {
+        "overview": "에너지·산업시설 엔지니어링·조달·프로젝트 관리",
+        "source_ids": [
+          "P44-FLUOR-CASCADE",
+          "P44-XENERGY-FLUOR"
+        ],
+        "portfolio": [
+          {
+            "name": "설계·조달·프로젝트 관리",
+            "description": "에너지·산업시설 엔지니어링·조달·프로젝트 관리",
+            "url": "https://www.fluor.com/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CO-ENERGYNW",
+      "name": "에너지 노스웨스트",
+      "name_en": "Energy Northwest",
+      "country": "US",
+      "role": "공공 발전·에너지 사업",
+      "industries": [
+        "IND-POWER"
+      ],
+      "products": [],
+      "official_url": "https://www.energy-northwest.com/",
+      "source_ids": [
+        "P44-CASCADE",
+        "P44-XENERGY-CASCADE"
+      ],
+      "profile": {
+        "overview": "공공 발전 운영·Cascade 신규 원전 개발",
+        "source_ids": [
+          "P44-CASCADE",
+          "P44-XENERGY-CASCADE"
+        ],
+        "portfolio": [
+          {
+            "name": "공공 발전·에너지 사업",
+            "description": "공공 발전 운영·Cascade 신규 원전 개발",
+            "url": "https://www.energy-northwest.com/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CO-BRIDGERPIPELINE",
+      "name": "브리저 파이프라인 익스팬션",
+      "name_en": "Bridger Pipeline Expansion LLC",
+      "country": "US",
+      "role": "원유 배관 개발 사업",
+      "industries": [
+        "IND-OIL",
+        "IND-LOGISTICS"
+      ],
+      "products": [],
+      "official_url": "https://eplanning.blm.gov/Project-Home/?id=43C2E68C-E410-F111-8406-001DD8029ED0",
+      "source_ids": [
+        "P44-BRIDGER-EIS",
+        "P44-BRIDGER-DEQ"
+      ],
+      "profile": {
+        "overview": "몬태나–와이오밍 원유 배관 확장 제안 사업",
+        "source_ids": [
+          "P44-BRIDGER-EIS",
+          "P44-BRIDGER-DEQ"
+        ],
+        "portfolio": [
+          {
+            "name": "원유 배관 개발 사업",
+            "description": "몬태나–와이오밍 원유 배관 확장 제안 사업",
+            "url": "https://eplanning.blm.gov/Project-Home/?id=43C2E68C-E410-F111-8406-001DD8029ED0"
+          }
+        ]
+      },
+      "link_label": "공식 사업 원문",
+      "link_role": "official_project_record"
     }
   ],
   "sources": [
@@ -5105,6 +5230,54 @@
       "url": "https://www.uraniumenergy.com/news/releases/2024/index.php?content_id=1065",
       "published_at": null,
       "status": "verified"
+    },
+    {
+      "id": "P44-BRIDGER-EIS",
+      "title": "Bridger Pipeline Expansion Project NEPA register",
+      "publisher": "Bureau of Land Management",
+      "url": "https://eplanning.blm.gov/Project-Home/?id=43C2E68C-E410-F111-8406-001DD8029ED0",
+      "published_at": null,
+      "status": "verified"
+    },
+    {
+      "id": "P44-BRIDGER-DEQ",
+      "title": "Proposed Bridger Pipeline public meetings",
+      "publisher": "Montana DEQ",
+      "url": "https://news.mt.gov/Department-of-Environmental-Quality/BLM-Montana-DEQ-to-host-public-meetings-for-proposed-Bridger-Pipeline",
+      "published_at": null,
+      "status": "verified"
+    },
+    {
+      "id": "P44-CASCADE",
+      "title": "Cascade Advanced Energy Facility",
+      "publisher": "Energy Northwest",
+      "url": "https://www.energy-northwest.com/energy-projects/cascade-advanced-energy-facility/",
+      "published_at": null,
+      "status": "verified"
+    },
+    {
+      "id": "P44-XENERGY-CASCADE",
+      "title": "Cascade partnership and ownership framework",
+      "publisher": "X-energy",
+      "url": "https://x-energy.com/energy-northwest/",
+      "published_at": null,
+      "status": "verified"
+    },
+    {
+      "id": "P44-XENERGY-FLUOR",
+      "title": "Fluor commercial nuclear-island engineering contract",
+      "publisher": "X-energy",
+      "url": "https://investors.x-energy.com/news-releases/news-release-details/x-energy-fluor-corporation-advance-nuclear-engineering-and",
+      "published_at": "2026-11-05",
+      "status": "verified"
+    },
+    {
+      "id": "P44-FLUOR-CASCADE",
+      "title": "Fluor selected for Washington SMR project",
+      "publisher": "Fluor",
+      "url": "https://newsroom.fluor.com/news-releases/news-details/2026/Fluor-Selected-for-Advanced-Small-Modular-Reactor-Project-in-Washington-State/default.aspx",
+      "published_at": "2026-11-05",
+      "status": "verified"
     }
   ],
   "relationships": [
@@ -5968,6 +6141,54 @@
       "to": "CO-MAERSK-AIRCARGO",
       "type": "system_delivery",
       "status": "reported"
+    },
+    {
+      "id": "SC44-FLUOR-XENERGY",
+      "from": "CO-FLUOR",
+      "to": "CO-XENERGY",
+      "type": "service_supply",
+      "product": "Cascade 원자로 구역 설계·엔지니어링",
+      "valid_from": "2026-11-05",
+      "valid_to": null,
+      "status": "verified",
+      "realization": "contracted",
+      "source_ids": [
+        "P44-FLUOR-CASCADE",
+        "P44-XENERGY-FLUOR"
+      ],
+      "scope_note": "상업 설계 서비스 계약. 원자로 납품·발전소 가동·전력 인도와 구분."
+    },
+    {
+      "id": "SC44-XENERGY-ENW",
+      "from": "CO-XENERGY",
+      "to": "CO-ENERGYNW",
+      "type": "development_agreement",
+      "product": "Cascade Xe-100 개발 협력",
+      "valid_from": null,
+      "valid_to": null,
+      "status": "verified",
+      "realization": "planned",
+      "source_ids": [
+        "P44-XENERGY-CASCADE",
+        "P44-CASCADE"
+      ],
+      "scope_note": "제안 원전 개발 협력. 현재 기기 납품·전력 공급 미지정."
+    },
+    {
+      "id": "SC44-AMAZON-ENW",
+      "from": "CO-AMAZON",
+      "to": "CO-ENERGYNW",
+      "type": "development_agreement",
+      "product": "Cascade 초기 개발 투자 협력",
+      "valid_from": null,
+      "valid_to": null,
+      "status": "verified",
+      "realization": "planned",
+      "source_ids": [
+        "P44-XENERGY-CASCADE",
+        "P44-CASCADE"
+      ],
+      "scope_note": "초기 개발 투자·타당성 검토. 현재 전력 구매·인도 계약으로 사용하지 않음."
     }
   ],
   "products": [
