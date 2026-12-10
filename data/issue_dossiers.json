@@ -437,6 +437,222 @@
       "review_method": "official_web_content_review",
       "reviewed_on": "2026-12-08",
       "claim_locations": "Ocean update / Red Sea and Suez Canal; AE1 January2027; shipment planning"
+    },
+    {
+      "id": "P42-SMUD-SAFETY",
+      "source_id": "P42-SMUD-SAFETY",
+      "title": "Wildfire safety",
+      "publisher": "SMUD",
+      "url": "https://www.smud.org/wildfire",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Will SMUD turn off my power? / El Dorado hydroelectric operations / notification protocol"
+    },
+    {
+      "id": "P42-SMUD-PLAN",
+      "source_id": "P42-SMUD-PLAN",
+      "title": "Wildfire Mitigation Plan",
+      "publisher": "SMUD",
+      "url": "https://www.smud.org/In-Our-Community/Safety-Tips/Wildfire-safety/Wildfire-Mitigation-Plan",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Plan objectives; annual updates"
+    },
+    {
+      "id": "P42-NWSA-TRUCK",
+      "source_id": "P42-NWSA-TRUCK",
+      "title": "Clean Truck Program",
+      "publisher": "Northwest Seaport Alliance",
+      "url": "https://www.nwseaportalliance.com/environment/clean-air/clean-truck-program",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Domestic terminals effective January 1 2026; RFID registration"
+    },
+    {
+      "id": "P42-NWSA-FAQ",
+      "source_id": "P42-NWSA-FAQ",
+      "title": "Clean Truck Program FAQ",
+      "publisher": "Northwest Seaport Alliance",
+      "url": "https://www.nwseaportalliance.com/environment/clean-air/clean-truck-program/clean-truck-program-faq",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Engine year versus model year; alternative fuels; equivalent controls"
+    },
+    {
+      "id": "P42-UEC-RESTART",
+      "source_id": "P42-UEC-RESTART",
+      "title": "Restart of ISR Uranium Production in Wyoming",
+      "publisher": "Uranium Energy Corp",
+      "url": "https://www.uraniumenergy.com/news/releases/2024/index.php?content_id=1065",
+      "published_at": "2024-08-13",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Christensen Ranch August 6 startup; Irigaray processing"
+    },
+    {
+      "id": "P42-UEC-WY",
+      "source_id": "P42-UEC-WY",
+      "title": "Wyoming operations",
+      "publisher": "Uranium Energy Corp",
+      "url": "https://www.uraniumenergy.com/projects/wyoming/",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Irigaray hub; February 2025 first drummed concentrate; licensed capacity versus output"
+    },
+    {
+      "id": "P42-MT-DLI",
+      "source_id": "P42-MT-DLI",
+      "title": "DLI Stands Ready to Help Sibanye-Stillwater Workers",
+      "publisher": "Montana Department of Labor & Industry",
+      "url": "https://news.dli.mt.gov/News/2024/09/DLI-Stands-Ready-to-Help-Sibanye-Stillwater-Workers",
+      "published_at": "2024-09-13",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Intended workforce reductions; rapid response and Job Service"
+    },
+    {
+      "id": "P42-MT-REPORT",
+      "source_id": "P42-MT-REPORT",
+      "title": "Stillwater County meeting minutes January 13 2025",
+      "publisher": "Stillwater County",
+      "url": "https://www.stillwatercountymt.gov/AgendaCenter/ViewFile/Minutes/_01132025-366",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Update with Sibanye Stillwater Mine: company representative account; meeting date not publication date"
+    },
+    {
+      "id": "P42-TRIDENT-PLANTS",
+      "source_id": "P42-TRIDENT-PLANTS",
+      "title": "Close to Finalizing Deals for Select Plants in Alaska",
+      "publisher": "Trident Seafoods",
+      "url": "https://www.tridentseafoods.com/about-us/news/trident-seafoods-close-to-finalizing-deals-for-select-plants-in-alaska",
+      "published_at": "2024-03-08",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "2023 restructuring initiative; three shoreside plant deals at final stages, fourth seeking buyers"
+    },
+    {
+      "id": "P42-ASMI-2026",
+      "source_id": "P42-ASMI-2026",
+      "title": "2026 Alaska Seafood Industry Economic Impact Report",
+      "publisher": "Alaska Seafood Marketing Institute",
+      "url": "https://www.alaskaseafood.org/news/2026-alaska-seafood-industry-economic-impact-report/",
+      "published_at": "2026-05-13",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Report uses 2023 and 2024 data; seafood processing and distribution"
+    },
+    {
+      "id": "P42-LAMB-RESULTS",
+      "source_id": "P42-LAMB-RESULTS",
+      "title": "Fiscal Fourth Quarter and Full Year 2025 Results",
+      "publisher": "Lamb Weston",
+      "url": "https://news.lambweston.com/news-releases/news-release-details/lamb-weston-reports-fiscal-fourth-quarter-and-full-year-2025",
+      "published_at": "2025-07-23",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Eagle Idaho headquarters; production line curtailments and raw potato write-offs"
+    },
+    {
+      "id": "P42-LAMB-ANNUAL",
+      "source_id": "P42-LAMB-ANNUAL",
+      "title": "Fiscal 2025 annual report",
+      "publisher": "Lamb Weston / SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679273/000167927325000063/lambwestonholdingsinc_xf.htm",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Item2 Properties: Eagle headquarters; American Falls and Twin Falls ID facilities; report period ends2025-05-25, not publication day"
+    },
+    {
+      "id": "P42-INTEL-ANNUAL",
+      "source_id": "P42-INTEL-ANNUAL",
+      "title": "2025 Form 10-K",
+      "publisher": "Intel / SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Manufacturing: Oregon 18A ramp; Ohio slowdown separate from Oregon; fiscal period end not publication day"
+    },
+    {
+      "id": "P42-INTEL-OREGON",
+      "source_id": "P42-INTEL-OREGON",
+      "title": "Building America’s Capacity to Innovate",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/building-america-capacity-to-innovate.html",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Oregon process development/manufacturing; High NA EUV"
+    },
+    {
+      "id": "P42-ODA-EAB",
+      "source_id": "P42-ODA-EAB",
+      "title": "Emerald Ash Borer — Current Projects",
+      "publisher": "Oregon Department of Agriculture",
+      "url": "https://www.oregon.gov/oda/ippm/survey-treatment/Pages/emerald-ash-borer.aspx",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Five-county quarantine; covered tree material; hardwood firewood; compliance agreement"
+    },
+    {
+      "id": "P42-ODA-NURSERY",
+      "source_id": "P42-ODA-NURSERY",
+      "title": "Emerald Ash Borer — Nursery and Christmas Tree",
+      "publisher": "Oregon Department of Agriculture",
+      "url": "https://www.oregon.gov/oda/nursery-christmas-tree/Pages/emerald-ash-borer.aspx",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Retail nurseries; inspection; agreement for shipments outside quarantine"
+    },
+    {
+      "id": "P42-TRIDENT-KETCHIKAN",
+      "source_id": "P42-TRIDENT-KETCHIKAN",
+      "title": "Silver Bay Seafoods Finalizes Acquisition of Trident Ketchikan Plant",
+      "publisher": "Trident Seafoods / acquisition parties",
+      "url": "https://www.tridentseafoods.com/about-us/news/silver-bay-seafoods-finalizes-acquisition-of-tridents-ketchikan-plant",
+      "published_at": "2024-04-24",
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Transaction close date, not current operator audit; Petersburg April1 closure differs from original March publication"
+    },
+    {
+      "id": "P42-TRIDENT-PETERSBURG",
+      "source_id": "P42-TRIDENT-PETERSBURG",
+      "title": "E.C. Phillips & Son Buys Trident Petersburg Plant",
+      "publisher": "Trident Seafoods / acquisition parties",
+      "url": "https://tridentseafoods.com/about-us/news/e-c-phillips-and-son-inc-buys-tridents-petersburg-plant",
+      "published_at": null,
+      "status": "verified",
+      "review_method": "official_web_content_review",
+      "reviewed_on": "2026-12-09",
+      "claim_locations": "Transaction close date, not current operator audit; Petersburg April1 closure differs from original March publication"
     }
   ],
   "issues": [
@@ -1725,6 +1941,681 @@
       "documented_historical_impacts": [],
       "scope_note": "아시아–유럽 등 해당 서비스의 운항 계획입니다. 미국 서북부의 항만 폐쇄·시설 피해나 카탈로그 고객 화물의 해당 항차 이용을 확인한 자료가 아닙니다. 예정 운항 날짜는 법정 시행·마감일이 아닙니다.",
       "scope_type": "company_disclosed_context"
+    },
+    {
+      "id": "ISS-SMUD-WILDFIRE",
+      "title": "새크라멘토 SMUD 비상 전력·사업 연속성",
+      "summary": "극한 산불 조건의 최후수단 전력 차단·통지·백업 계획",
+      "status": "monitoring",
+      "kind": "energy",
+      "company_ids": [
+        "CO-SMUD"
+      ],
+      "product_ids": [
+        "PRD-POWER"
+      ],
+      "industry_ids": [
+        "IND-POWER"
+      ],
+      "region_ids": [
+        "US-CA-NORTH"
+      ],
+      "entity_link_basis": "Company expressly identified in cited official issuer/agency material; no counterparty impact inferred.",
+      "facts": [
+        {
+          "text": "SMUD는 극한 산불 조건에서 안전 확보를 위한 최후수단으로 일시 전력 차단을 검토하며, Sacramento County 전체를 고화재 위험지역으로 분류하지 않음.",
+          "source_ids": [
+            "P42-SMUD-SAFETY"
+          ]
+        },
+        {
+          "text": "산불 완화계획은 전력설비 발화 예방·완화·복구 중심이며, El Dorado 수력발전 운영 주변 산림도 관리 대상.",
+          "source_ids": [
+            "P42-SMUD-PLAN",
+            "P42-SMUD-SAFETY"
+          ]
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT42-SMUD-WILDFIRE-1",
+          "text": "서비스 주소·정전 알림 확인",
+          "applicability": "SMUD 실제 수전 고객의 해당 주소·알림 채널 확인. 현재 정전 발생 여부는 최신 공지 대조",
+          "source_ids": [
+            "P42-SMUD-SAFETY"
+          ],
+          "verification_url": "https://www.smud.org/wildfire",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT42-SMUD-WILDFIRE-2",
+          "text": "핵심 설비 백업·안전 정지 절차 점검",
+          "applicability": "실제 수전 설비에 한해 UPS·백업 전력·냉장/공정 복구 절차를 현장 담당자와 검토",
+          "source_ids": [
+            "P42-SMUD-PLAN"
+          ],
+          "verification_url": "https://www.smud.org/In-Our-Community/Safety-Tips/Wildfire-safety/Wildfire-Mitigation-Plan",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-SMUD-WILDFIRE-3",
+          "text": "고객 납기·대체 작업 일정 정리",
+          "applicability": "정전 예보나 실제 통지 수신 시 해당 주문만 재평가",
+          "source_ids": [
+            "P42-SMUD-SAFETY"
+          ],
+          "verification_url": "https://www.smud.org/wildfire",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "SMUD 서비스 지역/운영 맥락. 북캘리포니아48개 카운티 전체 정전·모든 기업의 SMUD 수전·실제 차단을 확정하지 않음.",
+      "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-NWSA-TRUCK-ACCESS",
+      "title": "시애틀·타코마 항만 트럭 반입 조건",
+      "summary": "엔진 연식·동등 배출저감 장치·RFID 등록 점검",
+      "status": "monitoring",
+      "kind": "logistics",
+      "company_ids": [
+        "CO-NWSA"
+      ],
+      "product_ids": [
+        "PRD-CONTAINER"
+      ],
+      "industry_ids": [
+        "IND-LOGISTICS"
+      ],
+      "region_ids": [
+        "US-WA"
+      ],
+      "entity_link_basis": "Company expressly identified in cited official issuer/agency material; no counterparty impact inferred.",
+      "facts": [
+        {
+          "text": "NWSA는 2026년1월1일부터 국내 컨테이너 터미널에도 2007년식 이상 엔진 또는 인증된 동등 배출저감 장치와 활성 RFID 조건 적용을 안내.",
+          "source_ids": [
+            "P42-NWSA-TRUCK"
+          ]
+        },
+        {
+          "text": "판단 기준은 차량 모델연도가 아닌 엔진 연식이며, FAQ는 대체연료 차량·동등 배출저감 장치 조건을 별도로 안내.",
+          "source_ids": [
+            "P42-NWSA-FAQ"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-01-01",
+          "title": "국내 컨테이너 터미널 Clean Truck 조건 적용",
+          "kind": "적용일 · 게시일 아님",
+          "source_ids": [
+            "P42-NWSA-TRUCK"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT42-NWSA-TRUCK-ACCESS-1",
+          "text": "엔진·배출저감 증빙 대조",
+          "applicability": "NWSA 해당 컨테이너 터미널 반입 차량에 한함. 대체연료·동등장치 예외는 공식 FAQ 적용 조건 대조",
+          "source_ids": [
+            "P42-NWSA-FAQ"
+          ],
+          "verification_url": "https://www.nwseaportalliance.com/environment/clean-air/clean-truck-program/clean-truck-program-faq",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT42-NWSA-TRUCK-ACCESS-2",
+          "text": "RFID·eModal 차량 정보 갱신",
+          "applicability": "배차 차량의 VIN·번호판·운전자·운송사 정보와 활성 태그 일치 확인",
+          "source_ids": [
+            "P42-NWSA-TRUCK"
+          ],
+          "verification_url": "https://www.nwseaportalliance.com/environment/clean-air/clean-truck-program",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT42-NWSA-TRUCK-ACCESS-3",
+          "text": "반입 가능 차량·예약 시간 재확인",
+          "applicability": "해당 운송 계약에 조건 반영. 기존 운송사의 위반이나 화물 지연을 추정하지 않음",
+          "source_ids": [
+            "P42-NWSA-TRUCK"
+          ],
+          "verification_url": "https://www.nwseaportalliance.com/environment/clean-air/clean-truck-program",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "NWSA 해당 터미널 차량 진입 조건. 모든 워싱턴 항만·모든 화물 차량 규정이 아님.",
+      "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-UEC-WY-CAPACITY",
+      "title": "와이오밍 UEC 우라늄 생산·처리능력 점검",
+      "summary": "Christensen Ranch 재개 이력·Irigaray 처리·주문별 공급능력",
+      "status": "monitoring",
+      "kind": "continuity",
+      "company_ids": [
+        "CO-UEC"
+      ],
+      "product_ids": [],
+      "industry_ids": [
+        "IND-MINING",
+        "IND-POWER"
+      ],
+      "region_ids": [
+        "US-WY"
+      ],
+      "entity_link_basis": "Company expressly identified in cited official issuer/agency material; no counterparty impact inferred.",
+      "facts": [
+        {
+          "text": "UEC는 2024년8월13일 발표에서 와이오밍 Christensen Ranch의 ISR 생산이 같은 달6일 재개됐다고 설명.",
+          "source_ids": [
+            "P42-UEC-RESTART"
+          ]
+        },
+        {
+          "text": "현재 사업 안내는 Irigaray 중앙처리시설과 위성 ISR 프로젝트, 2025년2월 첫 드럼 생산 및 허가 생산능력을 구분해 제시.",
+          "source_ids": [
+            "P42-UEC-WY"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-08-13",
+          "title": "Christensen Ranch 생산 재개 발표",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P42-UEC-RESTART"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT42-UEC-WY-CAPACITY-1",
+          "text": "허가 능력·실제 생산·인도 가능량 분리",
+          "applicability": "해당 UEC 원료 조달 검토 건. 허가 능력을 현재 재고·확정 납품량으로 사용하지 않음",
+          "source_ids": [
+            "P42-UEC-WY"
+          ],
+          "verification_url": "https://www.uraniumenergy.com/projects/wyoming/",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-UEC-WY-CAPACITY-2",
+          "text": "물량·품질·처리거점·납기 서면 확인",
+          "applicability": "실제 구매/공급 계약과 해당 가공 단계에 한해 확인",
+          "source_ids": [
+            "P42-UEC-RESTART"
+          ],
+          "verification_url": "https://www.uraniumenergy.com/news/releases/2024/index.php?content_id=1065",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-UEC-WY-CAPACITY-3",
+          "text": "생산 확대 일정·대체 조달 시나리오 비교",
+          "applicability": "신규 주문 전 최신 회사 공시와 제안서 대조. 공급 부족 확정 아님",
+          "source_ids": [
+            "P42-UEC-WY"
+          ],
+          "verification_url": "https://www.uraniumenergy.com/projects/wyoming/",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "생산 재개 이력과 회사의 처리 체계 안내. 현재 생산 차질·방사능 사고·다른 발전사와의 계약을 뜻하지 않음.",
+      "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-SIBANYE-MT-2024",
+      "title": "몬태나 PGM 사업 구조조정 경과",
+      "summary": "2024년 인력·생산계획 조정과 주문별 공급 연속성",
+      "status": "historical",
+      "kind": "continuity",
+      "company_ids": [
+        "CO-SIBANYE"
+      ],
+      "product_ids": [
+        "PRD-PGM"
+      ],
+      "industry_ids": [
+        "IND-MINING"
+      ],
+      "region_ids": [
+        "US-MT"
+      ],
+      "entity_link_basis": "Company expressly identified in cited official issuer/agency material; no counterparty impact inferred.",
+      "facts": [
+        {
+          "text": "몬태나 DLI는 2024년9월13일 Sibanye-Stillwater의 현지 대규모 인력 감축 계획과 신속 대응·재취업 지원을 발표.",
+          "source_ids": [
+            "P42-MT-DLI"
+          ]
+        },
+        {
+          "text": "2025년1월13일 Stillwater County 회의록은 회사 담당자가 정리해고·자진퇴직·자연감소를 합해640명 감소를 설명한 과거 기록.",
+          "source_ids": [
+            "P42-MT-REPORT"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-09-13",
+          "title": "몬태나 DLI 인력 감축 계획·지원 발표",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P42-MT-DLI"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT42-SIBANYE-MT-2024-1",
+          "text": "현재 계약 물량·납기 재확인",
+          "applicability": "과거 구조조정을 참고하는 현행 구매 건. 현재 광산 폐쇄·진행 중 해고로 단정하지 않음",
+          "source_ids": [
+            "P42-MT-REPORT"
+          ],
+          "verification_url": "https://www.stillwatercountymt.gov/AgendaCenter/ViewFile/Minutes/_01132025-366",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-SIBANYE-MT-2024-2",
+          "text": "동등 규격 대체 공급·재고 기준 비교",
+          "applicability": "실제 PGM 구매 규격·인증·검사 기간을 확인한 경우에 한함",
+          "source_ids": [
+            "P42-MT-REPORT"
+          ],
+          "verification_url": "https://www.stillwatercountymt.gov/AgendaCenter/ViewFile/Minutes/_01132025-366",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-SIBANYE-MT-2024-3",
+          "text": "공식 고용·훈련 지원 경로 확인",
+          "applicability": "해당 지역 근로자·공급사 인력 대응 필요 시 DLI/Job Service 최신 안내 이용",
+          "source_ids": [
+            "P42-MT-DLI"
+          ],
+          "verification_url": "https://news.dli.mt.gov/News/2024/09/DLI-Stands-Ready-to-Help-Sibanye-Stillwater-Workers",
+          "action_type": "official_guidance"
+        }
+      ],
+      "documented_historical_impacts": [
+        {
+          "text": "2025년1월13일 회의에서 회사 담당자가 정리해고·자진퇴직·자연감소 합계640명을 설명한 당시 인력 변화.",
+          "source_ids": [
+            "P42-MT-REPORT"
+          ]
+        }
+      ],
+      "scope_note": "2024년 과거 구조조정. 현재 채굴 중단·현재 인원·타사 납기 피해를 확정하지 않음.",
+      "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-TRIDENT-AK-PLANTS-2024",
+      "title": "알래스카 트라이던트 가공시설 매각 경과",
+      "summary": "2024년 시설 재편·현재 가공거점·계약 상대 확인",
+      "status": "historical",
+      "kind": "continuity",
+      "company_ids": [
+        "CO-TRIDENT",
+        "CO-SILVERBAY",
+        "CO-ECPHILLIPS"
+      ],
+      "product_ids": [
+        "PRD-SEAFOOD",
+        "PRD-SALMON"
+      ],
+      "industry_ids": [
+        "IND-FISH"
+      ],
+      "region_ids": [
+        "US-AK"
+      ],
+      "entity_link_basis": "Company expressly identified in cited official issuer/agency material; no counterparty impact inferred.",
+      "facts": [
+        {
+          "text": "트라이던트는 2024년3월8일 알래스카 연안 가공시설 세 곳의 거래가 마무리 단계이며 네 번째 시설에도 매수 관심이 있다고 발표.",
+          "source_ids": [
+            "P42-TRIDENT-PLANTS"
+          ]
+        },
+        {
+          "text": "ASMI의 2026년 경제 보고 발표는 2023~2024년 관측 자료로 시장 압박과 가공·유통의 역할을 설명.",
+          "source_ids": [
+            "P42-ASMI-2026"
+          ]
+        },
+        {
+          "text": "2024년4월24일 양사는 Silver Bay의 Ketchikan 가공시설 인수 완료를 공동 발표.",
+          "source_ids": [
+            "P42-TRIDENT-KETCHIKAN"
+          ]
+        },
+        {
+          "text": "Petersburg 시설의 E.C. Phillips & Son 매각 완료일은2024년4월1일로 정정 공지.",
+          "source_ids": [
+            "P42-TRIDENT-PETERSBURG"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2024-03-08",
+          "title": "알래스카 시설 매각 협상 경과 발표",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P42-TRIDENT-PLANTS"
+          ]
+        },
+        {
+          "date": "2026-05-13",
+          "title": "2023~2024년 기반 산업 보고 발표",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P42-ASMI-2026"
+          ]
+        },
+        {
+          "date": "2024-04-24",
+          "title": "Ketchikan 인수 완료 발표",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P42-TRIDENT-KETCHIKAN"
+          ]
+        },
+        {
+          "date": "2024-04-01",
+          "title": "Petersburg 거래 완료",
+          "kind": "거래 완료일 · 최초 게시일 아님",
+          "source_ids": [
+            "P42-TRIDENT-PETERSBURG"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT42-TRIDENT-AK-PLANTS-2024-1",
+          "text": "현재 가공시설·법인·승계 계약 확인",
+          "applicability": "현재 발주 건의 실제 공급시설과 계약 상대를 최신 서류로 대조. 과거 매각 발표를 거래 완료 증거로 사용하지 않음",
+          "source_ids": [
+            "P42-TRIDENT-KETCHIKAN",
+            "P42-TRIDENT-PETERSBURG"
+          ],
+          "verification_url": "https://www.tridentseafoods.com/about-us/news/silver-bay-seafoods-finalizes-acquisition-of-tridents-ketchikan-plant",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-TRIDENT-AK-PLANTS-2024-2",
+          "text": "어종·로트·가공·냉동 운송 일정 점검",
+          "applicability": "해당 수산물 조달 계약과 물량에 한해 수매·가공·냉장 일정 확인",
+          "source_ids": [
+            "P42-ASMI-2026"
+          ],
+          "verification_url": "https://www.alaskaseafood.org/news/2026-alaska-seafood-industry-economic-impact-report/",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-TRIDENT-AK-PLANTS-2024-3",
+          "text": "대체 가공·보관 조건 비교",
+          "applicability": "실제 공급 차질 통지 또는 신규 구매 검토 시 견적·인증·용량 확인",
+          "source_ids": [
+            "P42-TRIDENT-PLANTS"
+          ],
+          "verification_url": "https://www.tridentseafoods.com/about-us/news/trident-seafoods-close-to-finalizing-deals-for-select-plants-in-alaska",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [
+        {
+          "text": "Ketchikan·Petersburg 시설의2024년 인수·매각 완료. 거래 기록이며 현재 공급 중단을 의미하지 않음.",
+          "source_ids": [
+            "P42-TRIDENT-KETCHIKAN",
+            "P42-TRIDENT-PETERSBURG"
+          ]
+        }
+      ],
+      "scope_note": "기업 재편은2024년 과거 이력. 2026 보고 발행일과 통계 관측연도 구분. 현재 시설 폐쇄·식품 위해·개별 계약 중단 확정 아님.",
+      "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-LAMB-ID-POTATO-2025",
+      "title": "아이다호 램웨스턴 원료·생산계획 점검",
+      "summary": "2025년 감산·원료 계약 손실 이력과 현행 발주 대조",
+      "status": "historical",
+      "kind": "continuity",
+      "company_ids": [
+        "CO-LAMBWESTON"
+      ],
+      "product_ids": [
+        "PRD-POTATO"
+      ],
+      "industry_ids": [
+        "IND-FOOD"
+      ],
+      "region_ids": [
+        "US-ID"
+      ],
+      "entity_link_basis": "Company expressly identified in cited official issuer/agency material; no counterparty impact inferred.",
+      "facts": [
+        {
+          "text": "Eagle, Idaho 본사 램웨스턴의 2025회계연도 실적 발표는 생산라인 감산으로 미사용 계약 감자와 재고 관련 비용을 설명.",
+          "source_ids": [
+            "P42-LAMB-RESULTS"
+          ]
+        },
+        {
+          "text": "2025 연차보고서는 Eagle 본사와 American Falls·Twin Falls 등 아이다호 생산·보관시설을 구분해 열거.",
+          "source_ids": [
+            "P42-LAMB-ANNUAL"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2025-07-23",
+          "title": "2025회계연도 실적·원료 비용 발표",
+          "kind": "공식 발표",
+          "source_ids": [
+            "P42-LAMB-RESULTS"
+          ]
+        }
+      ],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT42-LAMB-ID-POTATO-2025-1",
+          "text": "계약 원료·공장별 주문 배정 대조",
+          "applicability": "아이다호 본사/거점이 있는 기업의 현행 구매 건. 공시의 감산을 특정 아이다호 공장 사고로 바꾸지 않음",
+          "source_ids": [
+            "P42-LAMB-RESULTS"
+          ],
+          "verification_url": "https://news.lambweston.com/news-releases/news-release-details/lamb-weston-reports-fiscal-fourth-quarter-and-full-year-2025",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-LAMB-ID-POTATO-2025-2",
+          "text": "규격·보관·유통기한·수매 일정 확인",
+          "applicability": "실제 감자/냉동제품 조달·판매 계약에 한해 수량·보관 책임·검수 조건 대조",
+          "source_ids": [
+            "P42-LAMB-ANNUAL"
+          ],
+          "verification_url": "https://www.sec.gov/Archives/edgar/data/1679273/000167927325000063/lambwestonholdingsinc_xf.htm",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-LAMB-ID-POTATO-2025-3",
+          "text": "최신 생산계획·대체 공급 견적 확인",
+          "applicability": "신규 계약 전 최신 서면 납기 확인. 2025 손실을 현재 공급 중단으로 단정하지 않음",
+          "source_ids": [
+            "P42-LAMB-RESULTS"
+          ],
+          "verification_url": "https://news.lambweston.com/news-releases/news-release-details/lamb-weston-reports-fiscal-fourth-quarter-and-full-year-2025",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [
+        {
+          "text": "2025회계연도 실적에서 감산 관련 미사용 계약 원료·재고 비용 공시. 특정 아이다호 시설 사고로 귀속하지 않음.",
+          "source_ids": [
+            "P42-LAMB-RESULTS"
+          ]
+        }
+      ],
+      "scope_note": "아이다호는 본사와 공시된 생산거점의 소재지. 기업 전체 감산 비용의 현지 시설별 귀속·현행 가동 상태는 확정하지 않음.",
+      "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-INTEL-OR-NODE",
+      "title": "오리건 인텔 공정 전환·양산 적격성",
+      "summary": "18A·High NA 전환과 제품별 인증·용량·납기 검토",
+      "status": "monitoring",
+      "kind": "quality",
+      "company_ids": [
+        "CO-INTEL"
+      ],
+      "product_ids": [
+        "PRD-CPU",
+        "PRD-WAFER"
+      ],
+      "industry_ids": [
+        "IND-SEMI"
+      ],
+      "region_ids": [
+        "US-OR"
+      ],
+      "entity_link_basis": "Company expressly identified in cited official issuer/agency material; no counterparty impact inferred.",
+      "facts": [
+        {
+          "text": "인텔의2025 Form10-K는 오리건의 18A 확대와 R&D·양산 역할을 명시하고, 완성 웨이퍼의 별도 조립·시험 단계를 설명.",
+          "source_ids": [
+            "P42-INTEL-ANNUAL"
+          ]
+        },
+        {
+          "text": "인텔의 국내 투자 설명은 오리건의 첨단 공정·High NA EUV 및 제조 역할을 소개.",
+          "source_ids": [
+            "P42-INTEL-OREGON"
+          ]
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT42-INTEL-OR-NODE-1",
+          "text": "공정 노드·설계도구·적격성 요구 대조",
+          "applicability": "해당 Intel 파운드리/제품 구매·설계 건. 기술 도입 소개를 특정 고객 제품 인증 완료로 해석하지 않음",
+          "source_ids": [
+            "P42-INTEL-ANNUAL"
+          ],
+          "verification_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-INTEL-OR-NODE-2",
+          "text": "양산 용량·패키징·시험·납기 분리 확인",
+          "applicability": "실제 제품·패키지·주문 단위로 각 단계의 현행 수량과 일정 확인",
+          "source_ids": [
+            "P42-INTEL-ANNUAL"
+          ],
+          "verification_url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+          "action_type": "analyst_recommended"
+        },
+        {
+          "id": "ACT42-INTEL-OR-NODE-3",
+          "text": "공정 변경·대체 생산 승인 절차 확인",
+          "applicability": "기존 제품의 실제 변경 통지나 신규 설계 검토 시 고객 승인 요건 대조",
+          "source_ids": [
+            "P42-INTEL-OREGON"
+          ],
+          "verification_url": "https://www.intel.com/content/www/us/en/newsroom/opinion/building-america-capacity-to-innovate.html",
+          "action_type": "analyst_recommended"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "공시된 공정·사업 구조에 대한 조달 검토. 오하이오 건설 속도 조절을 오리건 공장 중단으로 전용하지 않음. 수율 불량·현재 출하 지연을 확정하지 않음.",
+      "scope_type": "regional_official_context"
+    },
+    {
+      "id": "ISS-OREGON-EAB-WOOD",
+      "title": "오리건 목재·묘목 이동 검역 조건",
+      "summary": "5개 카운티 대상 수종·경목 장작·반출 승인 점검",
+      "status": "monitoring",
+      "kind": "policy",
+      "company_ids": [],
+      "product_ids": [
+        "PRD-WOOD"
+      ],
+      "industry_ids": [
+        "IND-FOREST",
+        "IND-LOGISTICS"
+      ],
+      "region_ids": [
+        "US-OR"
+      ],
+      "entity_link_basis": "Company expressly identified in cited official issuer/agency material; no counterparty impact inferred.",
+      "facts": [
+        {
+          "text": "ODA는 Clackamas·Marion·Multnomah·Washington·Yamhill 카운티의 물푸레나무·이팝나무류·올리브나무 재료 반출 제한을 안내.",
+          "source_ids": [
+            "P42-ODA-EAB"
+          ]
+        },
+        {
+          "text": "묘목 프로그램은 대상 묘목의 검역구역 밖 판매·이동에 ODA 준수 협약이 필요하다고 설명하며 검사·구매자 안내 절차 제시.",
+          "source_ids": [
+            "P42-ODA-NURSERY"
+          ]
+        }
+      ],
+      "timeline": [],
+      "calendar": [],
+      "actions": [
+        {
+          "id": "ACT42-OREGON-EAB-WOOD-1",
+          "text": "수종·가공 상태·출발지·도착지 확인",
+          "applicability": "5개 카운티 대상 수종 재료와 경목 장작 등 공식 대상 품목에 한함. 모든 제재목 수출에 일괄 적용하지 않음",
+          "source_ids": [
+            "P42-ODA-EAB"
+          ],
+          "verification_url": "https://www.oregon.gov/oda/ippm/survey-treatment/Pages/emerald-ash-borer.aspx",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT42-OREGON-EAB-WOOD-2",
+          "text": "대상 반출의 ODA 준수 협약 확인",
+          "applicability": "대상 묘목·목재를 검역구역 밖으로 반출하는 경우 ODA 담당자에게 적용·예외 조건 확인",
+          "source_ids": [
+            "P42-ODA-NURSERY"
+          ],
+          "verification_url": "https://www.oregon.gov/oda/nursery-christmas-tree/Pages/emerald-ash-borer.aspx",
+          "action_type": "official_guidance"
+        },
+        {
+          "id": "ACT42-OREGON-EAB-WOOD-3",
+          "text": "검사·구매자 고지·운송 증빙 보존",
+          "applicability": "공식 안내상 해당 묘목 사업자. 개별 기업 감염·위반 또는 공급 차질을 추정하지 않음",
+          "source_ids": [
+            "P42-ODA-NURSERY"
+          ],
+          "verification_url": "https://www.oregon.gov/oda/nursery-christmas-tree/Pages/emerald-ash-borer.aspx",
+          "action_type": "official_guidance"
+        }
+      ],
+      "documented_historical_impacts": [],
+      "scope_note": "실제 원문은 업종·품목·이동 조건을 대상으로 하며 특정 기업 위반/감염을 지목하지 않음. 근거 없는 기업명을 연결하지 않는다.",
+      "scope_type": "regional_official_context"
     }
   ]
 }
