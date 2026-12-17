@@ -1,0 +1,9 @@
+{
+  "source_commit": "8fa4e88fe8d28feddb941ee21eb98d629eafe715",
+  "public_data_sha256": "6a30c53193e6577d97c01dfa2691778ccf7efe3022ac5726b6a76ce8754b42f3",
+  "entities": 75,
+  "relationships": 61,
+  "scope": "reviewed_public_reference",
+  "visitor_research": "browser_local_only",
+  "private_databases_included": false
+}

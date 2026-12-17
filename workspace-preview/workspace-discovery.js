@@ -1,0 +1,35 @@
+'use strict';
+const comparisonItems=new Map();
+function discoveryDialog(){
+ let dialog=document.getElementById('discovery-dialog');if(dialog)return dialog;
+ dialog=document.createElement('dialog');dialog.id='discovery-dialog';dialog.innerHTML='<button id="preview-close" aria-label="미리보기 닫기">닫기</button><div id="preview-body" class="section-gap"></div>';document.body.append(dialog);dialog.querySelector('#preview-close').onclick=()=>dialog.close();return dialog;
+}
+async function enhanceDiscovery(data,kind,token){
+ if(kind==='companies')await enhanceSupplyDiscovery(token);
+ const rows=[...document.querySelectorAll('#view tbody tr')];
+ rows.forEach((row,i)=>{const item=data.rows[i];const cell=row.querySelector('td');const actions=document.createElement('div');actions.className='actions preview-actions';
+ const button=document.createElement('button');button.textContent='미리보기';button.setAttribute('aria-label',item.name+' 미리보기');button.onclick=async()=>{
+  const dialog=discoveryDialog();dialog.querySelector('#preview-body').innerHTML='<p role="status">자료를 불러옵니다…</p>';dialog.showModal();
+  try{const d=await get(kind==='companies'?'/api/companies/detail?'+new URLSearchParams({group_id:item.group_id,limit:5}):'/api/workspace/facility?id='+item.registry_id);
+   dialog.querySelector('#preview-body').innerHTML=`<p class="eyebrow">${kind==='companies'?'FRS 조직명 그룹':'등록 시설'}</p><h2>${esc(d.name)}</h2><p>${kind==='companies'?fmt(d.facility_total)+'개 관련 시설 · '+esc(d.states.join(' · ')):esc([d.street,d.city,d.state].filter(Boolean).join(', '))}</p><p class="note">${kind==='companies'?'시설별 EPA 등록 원문에서 보고된 조직 역할을 확인할 수 있습니다.':'등록 산업이 실제 제조 활동의 확인을 뜻하지 않습니다.'}</p>${link('/'+kind+'/'+encodeURIComponent(item.group_id||item.registry_id)+'?return='+encodeURIComponent(publicPath()+publicSearch()),'독립 상세 열기','button primary')}`;
+   dialog.querySelector('a').onclick=()=>dialog.close();
+  }catch(e){dialog.querySelector('#preview-body').textContent=e.message;}
+ };actions.append(button);
+ if(kind==='companies'){const check=document.createElement('input');check.type='checkbox';check.checked=comparisonItems.has(item.group_id);check.setAttribute('aria-label',item.name+' 비교 담기');check.onchange=()=>{if(check.checked&&comparisonItems.size>=3){check.checked=false;notice('최대 3개 조직을 비교할 수 있습니다.',true);return;}if(check.checked)comparisonItems.set(item.group_id,item);else comparisonItems.delete(item.group_id);updateComparison();};const label=document.createElement('label');label.append(check,document.createTextNode(' 비교'));actions.append(label);}cell.append(actions);});
+ if(kind==='companies'){const bar=document.createElement('div');bar.id='comparison-bar';bar.className='actions section-gap';$('view').append(bar);updateComparison();}
+ const catalog=await get('/api/workspace/industries');if(token!==generation)return;
+ const q=(query().get('q')||'').toLowerCase();const matches=q?catalog.rows.filter(r=>r.name.toLowerCase().includes(q)):[];
+ if(matches.length){const area=document.createElement('div');area.className='panel panel-pad section-gap';area.innerHTML=`<h2>산업명과 일치하는 대표 코드</h2><p class="note">기존 부분 매핑입니다. 해당 산업 전체를 포괄하지 않습니다.</p>${matches.map(r=>`<p>${esc(r.name)} ${r.codes.map(c=>link(searchUrl(kind,new URLSearchParams({naics:c})),c,'button')).join(' ')}</p>`).join('')}`;$('filters').after(area);}
+}
+async function enhanceSupplyDiscovery(token){
+ const d=await scCatalog();if(token!==generation)return;const p=query(),q=(p.get('q')||'').trim().toLocaleLowerCase(),industry=p.get('industry')||'';
+ const productMatches=q?d.products.filter(r=>[r.product_id,r.product_name,r.related_hs6||''].join(' ').toLowerCase().includes(q)):[];
+ const matches=d.entities.filter(n=>(!q||[n.name,n.name_en,n.aliases,...n.products].join(' ').toLocaleLowerCase().includes(q))&&(!industry||n.industries.includes(industry)));
+ const section=document.createElement('section');section.className='sc-discovery-lead';section.innerHTML=`<div class="sc-section-heading"><div><p class="eyebrow">COMPANIES & PRODUCTS</p><h2>공급망 조사 시작하기</h2></div><a href="/supply-chain">관계도 탐색</a></div><form id="sc-discovery-scope" class="sc-home-filter"><div class="field grow"><label for="sc-discovery-industry">산업</label><select id="sc-discovery-industry" name="industry"><option value="">전체 산업</option>${d.industries.map(i=>`<option value="${i.industry_id}" ${i.industry_id===industry?'selected':''}>${esc(i.industry_name)}</option>`).join('')}</select></div><div class="field grow"><label for="sc-discovery-product">품목</label><select id="sc-discovery-product" name="product"><option value="">품목을 선택하세요</option>${d.products.map(r=>`<option value="${r.product_id}">${esc(r.product_name)}</option>`).join('')}</select></div><button class="primary">선택 탐색</button></form>${productMatches.length?`<div class="sc-quick-actions">${productMatches.map(r=>link('/discovery?product='+r.product_id,r.product_name+(r.related_hs6?' · HS '+r.related_hs6:''),'button')).join('')}</div>`:''}<div class="sc-company-grid">${matches.slice(0,18).map(scCompanyCard).join('')||'<p>이 조건의 등록 기업이 없습니다. 아래 시설·조직 검색을 이용하세요.</p>'}</div>${matches.length>18?`<p class="sc-slim-note">이름을 입력해 조사할 기업을 좁힐 수 있습니다.</p>`:''}<div class="sc-quick-actions"><a class="button" href="/events?view=calendar">정책 일정</a><a class="button" href="/research?mode=analysis">저장 근거 분석</a></div>`;
+ $('filters').after(section);$('sc-discovery-scope').onsubmit=e=>{e.preventDefault();const n=new URLSearchParams(new FormData(e.target));if(q)n.set('q',p.get('q'));navigate('/discovery?'+n);};scBindCompanies(section);
+ const table=$('view').querySelector('table');if(table){const holder=table.closest('.panel');holder.insertAdjacentHTML('beforebegin','<h2 class="section-gap">시설·조직 등록 자료</h2>');}
+}
+function updateComparison(){const bar=$('comparison-bar');if(!bar)return;bar.innerHTML=`<span>비교 담기 ${comparisonItems.size} / 3</span><button id="compare-organizations" ${comparisonItems.size<2?'disabled':''}>선택 조직 비교</button><button id="clear-comparison">비우기</button>`;
+ $('clear-comparison').onclick=()=>{comparisonItems.clear();document.querySelectorAll('.preview-actions input').forEach(i=>i.checked=false);updateComparison();};
+ $('compare-organizations').onclick=()=>{const items=[...comparisonItems.values()],dialog=discoveryDialog();dialog.querySelector('#preview-body').innerHTML=`<h2>선택 조직 비교</h2><p class="note">FRS 조직명 그룹의 등록 범위입니다. 독립 법인의 규모·매출 비교로 해석하지 않습니다.</p><div class="table-scroll"><table><thead><tr><th>조직</th><th>활동 주</th><th>연결 시설</th><th>보고 NAICS</th></tr></thead><tbody>${items.map(i=>`<tr><td>${link('/companies/'+i.group_id,i.name)}</td><td>${esc(i.states.join(' · '))}</td><td>${fmt(i.facilities)}</td><td>${esc(i.naics.join(' · '))||'미확인'}</td></tr>`).join('')}</tbody></table></div><button id="compare-csv">비교 CSV</button>`;dialog.querySelectorAll('a').forEach(a=>a.onclick=()=>dialog.close());dialog.querySelector('#compare-csv').onclick=()=>exportCsv('organization_comparison',['name','states','facilities','naics'],items);dialog.showModal();};
+}
