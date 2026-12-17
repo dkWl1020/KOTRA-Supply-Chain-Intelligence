@@ -33,7 +33,8 @@ def connect(path):
     path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
     if path.is_file():
         from .operations import backup
-        destination=path.parent/'backups'/(path.stem+'_'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%f')+'.sqlite')
+        stamp=datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%f')
+        destination=path.parent/'backups'/f'{path.stem}_{stamp}_{uuid.uuid4().hex}.sqlite'
         backup(path,destination)
     db=sqlite3.connect(path,timeout=15);db.row_factory=sqlite3.Row
     db.executescript(SCHEMA)
@@ -51,7 +52,12 @@ def read(path, kind='items', report_id=None):
             result=dict(row);result['document']=json.loads(result.pop('document_json'));return result
         if kind=='reports':
             return {'rows':[dict(r) for r in db.execute('SELECT id,title,report_type,version,created_at,updated_at FROM research_reports ORDER BY updated_at DESC')]}
-        return {'rows':[dict(r) for r in db.execute('SELECT id,kind,entity_id,title,source_urls_json,created_at,note,tags,version,deleted FROM research_items ORDER BY created_at DESC')]}
+        rows = []
+        for row in db.execute('SELECT id,kind,entity_id,title,source_urls_json,created_at,note,tags,version,deleted,snapshot_json FROM research_items ORDER BY created_at DESC'):
+            item = dict(row)
+            item['detail'] = saved_detail(item['kind'], json.loads(item.pop('snapshot_json')))
+            rows.append(item)
+        return {'rows': rows}
 
 
 def snapshot_item(facility_db, core_db, kind, entity_id):
@@ -119,7 +125,7 @@ def snapshot_item(facility_db, core_db, kind, entity_id):
     elif kind=='facility':
         item=facility(facility_db,entity_id)
         if not item:raise ValueError('시설 자료가 없습니다.')
-        title=item['name'];urls=[item.get('source_url')]
+        title=item['name'] or entity_id;urls=[item.get('source_url')]
     elif kind=='issuer':
         item=issuer(facility_db,entity_id)
         if not item:raise ValueError('발행인 자료가 없습니다.')
@@ -168,6 +174,39 @@ def edit_item(path, item_id, data):
         return {'id':item_id,'version':row['version']+1}
 
 
+def saved_detail(kind, snap):
+    """Summarize only the stored record, without consulting today's catalog."""
+    if kind == 'facility':
+        address = ', '.join(filter(None, (snap.get(k) for k in ('street','city','state','postal'))))
+        codes = ', '.join(map(str, snap.get('industry_codes') or []))
+        lines = ['EPA FRS · '+str(snap.get('registry_id', '')), address, snap.get('site_type')]
+        if codes:
+            lines.append('NAICS · '+codes)
+        point = snap.get('coordinates')
+        if point:
+            lines.append(f"EPA · {point['latitude']}, {point['longitude']}")
+        return '\n'.join(filter(None, lines))
+    if kind == 'sc_issue':
+        return snap.get('summary', '')
+    if kind not in ('sc_product', 'sc_company', 'sc_relationship', 'sc_network', 'sc_ecosystem'):
+        return snap.get('description', '') if kind in ('event', 'official_event') else ''
+    lines = []
+    overview = (snap.get('profile') or {}).get('overview') or snap.get('role') or snap.get('description')
+    if overview:
+        lines.append(str(overview))
+    if snap.get('related_hs6'):
+        lines.append('관련 통계 HS ' + str(snap['related_hs6']))
+    edges = [snap] if kind == 'sc_relationship' else snap.get('relationships', [])
+    names = snap.get('company_names', {})
+    lines.append(f'저장된 관계 {len(edges)}건')
+    for edge in edges[:3]:
+        pair = ' → '.join(names.get(edge[k], edge[k]) for k in ('from', 'to'))
+        lines.append(' · '.join(filter(None, [pair, edge.get('type_name'), edge.get('product')])))
+    if snap.get('scope_note'):
+        lines.append(snap['scope_note'])
+    return '\n'.join(lines)
+
+
 def create_report(path, data):
     kind=data.get('report_type','desk_briefing');title=data.get('title','조사 보고서');ids=data.get('item_ids',[])
     if kind not in TYPES or not isinstance(title,str) or not 1<=len(title.strip())<=200:raise ValueError('보고서 종류/제목 오류')
@@ -191,7 +230,7 @@ def create_report(path, data):
                 tables.append({'heading':row['title']+' · '+units[metric],'columns':['권역',units[metric],'공개 카운티'],
                                'rows':[[r['region_id'],'미확인'if r[metric]is None else str(r[metric]),str(r['matched_counties'])+' / '+str(r['published_counties'])]for r in snap['rows']]})
             if row['kind']=='facility':
-                body+='\n\n등록 주소\n'+', '.join(str(snap.get(k) or '') for k in ('street','city','state'))
+                body+='\n\n등록 주소 및 시설 정보\n'+saved_detail('facility',snap)
                 tables.append({'heading':row['title']+' 등록 산업','columns':['산업명'],
                                'rows':[[name] for name in snap.get('industry_titles',[])]})
             if row['kind']=='issuer':
@@ -199,11 +238,18 @@ def create_report(path, data):
                 for candidate in snap.get('business',[])[:1]:
                     body+='\n\n공시 사업 원문 발췌 (추출 검토 중)\n'+candidate['excerpt'][:1800]
             if row['kind']=='sc_issue':
+                if snap.get('summary'):
+                    body+='\n\n핵심 요약\n'+snap['summary']
+                if snap.get('status') in ('historical','resolved'):
+                    body+='\n과거·종료 사례입니다. 현재 경보에 해당하지 않습니다.'
                 body+='\n\n원문에서 확인한 사실\n'+'\n'.join(f['text'] for f in snap['facts'])
                 body+='\n\n시간·적용 범위\n'+snap['scope_note']
                 tables.append({'heading':row['title']+' 시간 흐름','columns':['날짜','구분','공식 기록'],
                                'rows':[[t['date'],t['kind'],t['title']] for t in snap['timeline']]})
             if row['kind'].startswith('sc_') and row['kind']!='sc_issue':
+                detail = saved_detail(row['kind'], snap)
+                if detail:
+                    body = detail + '\n\n' + body
                 edges=snap.get('relationships',[]) if row['kind']!='sc_relationship' else [snap]
                 names=snap.get('company_names',{})
                 body+='\n\n공식 공개자료의 기업 관계를 조사한 스냅샷입니다. 동일 제품·물량의 연속 이동을 뜻하지 않습니다.'
@@ -228,6 +274,11 @@ def create_report(path, data):
         charts=[{'heading':r['title']+' · '+s['metric'],'labels':[v['region_id']for v in s['rows']],
                  'values':[v[s['metric']]for v in s['rows']]}for r,s in zip(rows,snapshots)if r['kind']=='comparison']
         charts += [s['report_graph']for s in snapshots if s.get('report_graph')]
+        sites=[{'name':r['title'],**s['coordinates']} for r,s in zip(rows,snapshots)
+               if r['kind']=='facility' and s.get('coordinates')]
+        if sites:
+            charts.append({'kind':'map','heading':'EPA FRS · 선택 시설 위치','points':sites,
+                           'labels':[p['name'] for p in sites],'values':[None]*len(sites)})
         for snap in snapshots:
             points=[{'name':f.get('facility_name',f.get('name','시설')),**f['coordinates']}for f in snap.get('facilities',[])if f.get('coordinates')]
             if points:charts.append({'kind':'map','heading':'저장 좌표의 시설 위치 (위·경도)','points':points,'labels':[p['name']for p in points],'values':[None]*len(points)})

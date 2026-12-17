@@ -148,6 +148,9 @@ class Handler(BaseHTTPRequestHandler):
                 from .workspace_events import detail as event_detail
                 item=event_detail(ROOT/'runtime'/'events_v6.sqlite',params.get('id',''))
                 return self.send(item if item else {'error':'사건이 없습니다.'},200 if item else 404)
+            if path=='/api/workspace/gemini' and method=='POST':
+                from .gemini import analyze as analyze_public_issue
+                return self.send(analyze_public_issue(data))
             if path=='/api/workspace/research/analyze' and method=='POST':
                 from .research_analysis import analyze as analyze_saved_evidence
                 return self.send(analyze_saved_evidence(ROOT/'runtime'/'research.sqlite',data))

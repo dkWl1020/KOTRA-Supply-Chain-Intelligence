@@ -12,7 +12,13 @@ def series(path, naics='00'):
     result={'naics':naics,'naics_vintage':2017,'regions':REGIONS,'rows':[], 'note':'CBP employer establishments; missing county/code is unknown, not zero. Published county subtotal only; no parent/child summation.'}
     if not path.is_file(): return dict(result,status='not_available')
     with closing(sqlite3.connect(path.as_uri()+'?mode=ro',uri=True)) as db:
-        if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='phase12_cbp_county'").fetchone(): return dict(result,status='not_imported')
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='phase12_cbp_county'").fetchone():
+            regional = path.with_name('regional_cbp.sqlite')
+            if path.name == 'kotra.sqlite' and regional.is_file():
+                from ingest.phase12_cbp_bulk import verify_scope
+                verify_scope(db)
+                return series(regional, naics)
+            return dict(result,status='not_imported')
         totals={(y,r):n for y,r,n in db.execute("SELECT year,region_id,COUNT(*) FROM phase12_cbp_county WHERE naics_code='00' GROUP BY year,region_id")}
         data={(row[0],row[1]):row[2:] for row in db.execute('''SELECT year,region_id,COUNT(*),COUNT(establishments),SUM(establishments),COUNT(employment),SUM(employment),COUNT(annual_payroll_thousands),SUM(annual_payroll_thousands) FROM phase12_cbp_county WHERE naics_code=? GROUP BY year,region_id''',(naics,))}
         for y in YEARS:

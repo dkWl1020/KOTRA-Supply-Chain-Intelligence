@@ -34,6 +34,12 @@ def open_readonly(path):
     return db
 
 
+def substring_filter(q):
+    """Candidate rowids only. LIKE still verifies every user-specified term."""
+    return ' AND '.join('"'+t.replace('"','""')+'"' for t in q.split()
+                        if len(t)>=3 and chr(0) not in t)
+
+
 def browse(path, params):
     kind = params.get('kind', 'companies')
     if kind not in ('companies', 'facilities'):
@@ -76,6 +82,10 @@ def browse(path, params):
         args.extend(codes)
     where = ' WHERE ' + ' AND '.join(clauses) if clauses else ''
     with closing(open_readonly(path)) as db:
+        if kind=='facilities' and substring_filter(q) and db.execute(
+                "SELECT 1 FROM sqlite_master WHERE name='directory_terms'").fetchone():
+            where+=' AND rowid IN (SELECT rowid FROM directory_terms WHERE directory_terms MATCH ?)'
+            args.append(substring_filter(q))
         total = db.execute(f'SELECT COUNT(*) FROM {table}' + where, args).fetchone()[0]
         fields = 'group_id,display_name,facility_count,states_json,industry_codes_json' if kind == 'companies' else 'registry_id,name,street,city,state,industry_codes_json,industry_titles_json,source_url'
         rows = [dict(r) for r in db.execute(f'SELECT {fields} FROM {table}' + where + ' ORDER BY ' + sorts[sort] + ' LIMIT ? OFFSET ?', args + [limit, offset])]
@@ -178,6 +188,26 @@ def map_data(path, params):
     if naics:clauses.append('EXISTS(SELECT 1 FROM json_each(f.industry_codes_json) WHERE value LIKE ?)');args.append(naics+'%')
     base=' FROM unified_search_facility f JOIN frs_facility_enrichment g ON g.registry_id=f.registry_id WHERE '+' AND '.join(clauses)
     with closing(open_readonly(path)) as db:
+        if db.execute("SELECT 1 FROM sqlite_master WHERE name='registry_terms'").fetchone():
+            # State single files carry facility names only, never organization aliases.
+            base=' FROM registry_points f WHERE '+' AND '.join(clauses).replace('g.', 'f.')
+            terms=substring_filter(q)
+            if terms:
+                base+=' AND f.rowid IN (SELECT rowid FROM registry_terms WHERE registry_terms MATCH ?)'
+                args.append(terms)
+            db.execute('PRAGMA temp_store=MEMORY')
+            db.execute('PRAGMA cache_size=-32768')
+            cell=360/(2**zoom*4)
+            rows=[dict(r) for r in db.execute("""SELECT registry_id,COALESCE(NULLIF(name,''),registry_id) AS name,
+                    city,state,latitude,longitude"""+base+' ORDER BY name,registry_id LIMIT 30 OFFSET ?', args+[offset])]
+            markers=[dict(r) for r in db.execute("""SELECT COUNT(*) AS count,AVG(latitude) AS latitude,
+                    AVG(longitude) AS longitude,MIN(registry_id) AS registry_id,
+                    MIN(COALESCE(NULLIF(name,''),registry_id)) AS name"""+base+"""
+                    GROUP BY CAST((longitude+180)/? AS INTEGER),CAST((latitude+90)/? AS INTEGER)
+                    LIMIT 2001""",args+[cell,cell])]
+            total=sum(m['count'] for m in markers) if len(markers)<=2000 else db.execute('SELECT COUNT(*)'+base,args).fetchone()[0]
+            return {'rows':rows,'markers':markers[:2000],'truncated':len(markers)>2000,'total':total,
+                    'offset':offset,'source':'epa_frs_state','note':'EPA FRS site name matches only. No ownership inference.'}
         total=db.execute('SELECT COUNT(*)'+base,args).fetchone()[0]
         rows=[dict(r) for r in db.execute('SELECT f.registry_id,f.name,f.city,f.state,g.latitude,g.longitude'+base+' ORDER BY f.name,f.registry_id LIMIT 30 OFFSET ?',args+[offset])]
         cell=360/(2**zoom*4)

@@ -15,6 +15,15 @@ from api.document_export import export_html, export_docx
 
 
 class ResearchTests(unittest.TestCase):
+    def test_backups_survive_identical_timestamps(self):
+        path = self.path.parent / 'rapid.sqlite'
+        with patch.object(research, 'datetime') as clock:
+            clock.now.return_value.strftime.return_value = '20261216T120000000000'
+            for _ in range(3):
+                with closing(research.connect(path)):
+                    pass
+        self.assertEqual(len(list(path.parent.glob('backups/rapid_*.sqlite'))), 2)
+
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
@@ -23,6 +32,23 @@ class ResearchTests(unittest.TestCase):
             db.execute('''INSERT INTO research_items(id,kind,entity_id,title,snapshot_json,source_urls_json,created_at)
                           VALUES(?,?,?,?,?,?,?)''', ('a'*32,'event','fixture','시험 사건','{"description":"시험 자료"}',
                            '["https://example.invalid/source"]','2026-11-30T00:00:00Z'))
+
+    def test_product_snapshot_in_basket_and_report(self):
+        snapshot = {'company_names': {'x': 'Fixture A', 'y': 'Fixture B'},
+                    'relationships': [{'from': 'x', 'to': 'y', 'type': 'fixture',
+                                       'type_name': '시험 관계', 'product': '시험 품목'}],
+                    'scope_note': '시험 범위'}
+        with closing(research.connect(self.path)) as db, db:
+            db.execute("UPDATE research_items SET kind='sc_product', snapshot_json=?, note='시험 메모'",
+                       (json.dumps(snapshot),))
+        row = research.read(self.path)['rows'][0]
+        self.assertNotIn('snapshot_json', row)
+        self.assertIn('Fixture A → Fixture B', row['detail'])
+        saved = research.create_report(self.path, {'title': '시험', 'item_ids': [row['id']]})
+        doc = research.read(self.path, report_id=saved['id'])['document']
+        for value in ('시험 관계', '시험 품목', '시험 범위', '시험 메모'):
+            self.assertIn(value, doc['sections'][0]['text'])
+        self.assertEqual(doc['citations'][0]['url'], 'https://example.invalid/source')
 
     def test_note_conflict_soft_delete_and_restore(self):
         item='a'*32
