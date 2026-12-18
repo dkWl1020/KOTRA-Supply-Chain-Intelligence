@@ -24,7 +24,7 @@ async function publicRead(url){
  if(path==='/api/workspace/boundaries')return data.boundaries[p.get('region')||'US-WA']||{ready:false};
  if(path==='/api/workspace/industries')return data.industryScopes;
  if(path==='/api/workspace/map'){
-  const region=p.get('region'),records=region?(data.maps[region]?.markers||[]):Object.values(data.maps).flatMap(d=>d.markers||[]),seen=new Set();
+  const region=p.get('region'),records=region?(data.maps[region||"US-WA"]?.markers||[]):Object.values(data.maps).flatMap(d=>d.markers||[]),seen=new Set();
   const markers=records.filter(r=>{const id=r.registry_id||[r.latitude,r.longitude,r.count].join('|');if(seen.has(id))return false;seen.add(id);return true;});
   return {markers,clusters:[],rows:markers.filter(r=>r.registry_id),total:markers.length,truncated:false,public_scope:'검토한 공식 시설 참조'};
  }
@@ -35,6 +35,13 @@ async function publicRead(url){
   if(kind==='reports'){if(!id)return {rows:store.reports};const r=store.reports.find(r=>r.id===id);if(!r)throw Error('이 브라우저에 저장된 보고서가 없습니다.');return r;}
  }
  throw Error('이 자료는 로컬 운영 환경에서 제공됩니다. 기업 상세의 공식 원문을 이용하세요.');
+}
+function publicIssueBrief(issue){
+ const facts=issue.facts.filter(f=>f.sources?.length).map(f=>f.text);
+ const impacts=(issue.documented_historical_impacts||[]).filter(f=>f.sources?.length).map(f=>f.text);
+ const checks=(issue.actions||[]).filter(f=>f.sources?.length).map(f=>f.text);
+ const sections=[['핵심 요약',facts],['과거 영향',impacts],['확인할 사항',checks],['적용 범위',[issue.scope_note]]];
+ return sections.filter(([,rows])=>rows.length).map(([label,rows])=>[label,...rows].join('\n')).join('\n\n');
 }
 async function publicMutate(url,body,method='POST'){
  const data=await publicBundle,c=data.catalog,path=new URL(url,location.origin).pathname,store=publicNotebook(),parts=path.split('/').filter(Boolean),kind=parts[3],id=parts[4];
@@ -66,7 +73,7 @@ async function publicMutate(url,body,method='POST'){
  }
  if(kind==='reports'&&method==='POST'){
   const items=store.items.filter(i=>!i.deleted&&(body.item_ids||[]).includes(i.id));if(!items.length||items.length>50)throw Error('자료를 1~50개 선택하세요.');
-  const doc={title:body.title,report_type:body.report_type,sections:items.map(i=>({heading:i.title,text:[i.kind==='sc_issue'?i.snapshot.facts.map(f=>f.text).join('\n')+'\n\n'+i.snapshot.scope_note:researchDetail(i)||i.title,i.note].filter(Boolean).join('\n\n')})),citations:items.flatMap(i=>JSON.parse(i.source_urls_json).map(url=>({url,title:i.title}))),tables:items.map(i=>({heading:i.title,columns:['공급 기업','상대 기업','관계','제품'],rows:(i.kind==='sc_relationship'?[i.snapshot]:i.snapshot.relationships||[]).map(e=>[scName(c,e.from),scName(c,e.to),e.type_name,e.product||''])})).filter(t=>t.rows.length),charts:[],limitations:['공식 공개자료와 이 브라우저에 저장한 메모를 기준으로 작성했습니다.','기업 관계가 같은 제품·물량의 연속 이동이나 현재 공급 완료를 뜻하지 않습니다.']};
+  const doc={title:body.title,report_type:body.report_type,sections:items.map(i=>({heading:i.title,text:[i.kind==='sc_issue'?publicIssueBrief(i.snapshot):researchDetail(i)||i.title,i.note].filter(Boolean).join('\n\n')})),citations:items.flatMap(i=>JSON.parse(i.source_urls_json).map(url=>({url,title:i.title}))),tables:items.map(i=>({heading:i.title,columns:['공급 기업','상대 기업','관계','제품'],rows:(i.kind==='sc_relationship'?[i.snapshot]:i.snapshot.relationships||[]).map(e=>[scName(c,e.from),scName(c,e.to),e.type_name,e.product||''])})).filter(t=>t.rows.length),charts:[],limitations:['공식 공개자료와 이 브라우저에 저장한 메모를 기준으로 작성했습니다.','기업 관계가 같은 제품·물량의 연속 이동이나 현재 공급 완료를 뜻하지 않습니다.']};
   for(const item of items){if(item.kind==='sc_issue')doc.tables.push({heading:item.title+' 시간 흐름',columns:['날짜','구분','공식 기록'],rows:item.snapshot.timeline.map(t=>[t.date,t.kind,t.title])});const points=(item.snapshot.facilities||[]).filter(f=>f.coordinates).map(f=>({name:f.facility_name,...f.coordinates}));if(points.length)doc.charts.push({kind:'map',heading:item.title+' 시설 위치 (저장 위·경도)',points,labels:points.map(p=>p.name),values:points.map(()=>null)});const trade=item.snapshot.trade;if(trade?.ready)doc.charts.push({kind:'flow',heading:item.title+' · '+trade.period+' 미국 수출 상위 6개 상대국 (USD)',labels:trade.rows.slice(0,6).map(r=>r.country),values:trade.rows.slice(0,6).map(r=>r.value)});const edges=item.kind==='sc_relationship'?[item.snapshot]:item.snapshot.relationships||[];if(edges.length){const ids=[...new Set(edges.flatMap(e=>[e.from,e.to]))].slice(0,12);doc.charts.push({kind:'network',heading:item.title+' 기업 관계도'+(new Set(edges.flatMap(e=>[e.from,e.to])).size>12?' · 주요 12개 기업, 전체는 표 참조':''),node_ids:ids,labels:ids.map(id=>scName(c,id)),edges:edges.filter(e=>ids.includes(e.from)&&ids.includes(e.to))});}}
   const report={id:publicId(),title:body.title,report_type:body.report_type,version:1,document:doc};store.reports.push(report);publicStore(store);return {id:report.id,version:1};
  }
@@ -85,19 +92,59 @@ async function publicDiscovery(kind,token){
  $('public-discovery').onsubmit=e=>{e.preventDefault();navigate('/discovery?'+new URLSearchParams(new FormData(e.target)));};scBindCompanies($('view'));
 }
 async function publicMap(token){
- const data=await publicBundle,region=query().get('region')||'US-WA';if(token!==generation)return;
+ const data=await publicBundle;
+ if(token!==generation)return;
+ const catalog=data.catalog;
+ const sites=new Map();
+ for(const facility of catalog.facilities){
+  for(const id of [facility.operator_company_id,facility.owner_company_id,facility.related_company_id]){
+   if(!id)continue;
+   if(!sites.has(id))sites.set(id,new Set());
+   if(facility.region_id)sites.get(id).add(facility.region_id);
+  }
+ }
+ const companies=catalog.entities.filter(company=>sites.has(company.id));
+ const region=query().get('region')||'';
+ const countries=[...new Set(companies.map(company=>company.country).filter(Boolean))].sort();
+ const options=rows=>rows.map(([id,name])=>`<option value="${esc(id)}">${esc(name)}</option>`).join('');
  title('시설과 사업장','공식 등록 좌표와 기업이 공개한 사업장 자료를 살펴보세요.');
- $('view').innerHTML=`<section class="panel"><div id="public-facility-map" style="height:470px"></div></section><section class="section-gap"><h2>기업별 사업장 원문</h2><div class="sc-company-grid">${data.catalog.entities.filter(n=>data.catalog.facilities.some(f=>[f.operator_company_id,f.owner_company_id,f.related_company_id].includes(n.id))).map(scCompanyCard).join('')}</div></section>`;
+ $('view').innerHTML=`<section class="panel"><div id="public-facility-map" style="height:390px"></div></section>
+  <section class="section-gap"><h2>기업별 사업장 원문</h2>
+  <form id="site-filters">
+   <label>기업 검색<input type="search" name="q" placeholder="기업명 검색"></label>
+   <label>기업 국가<select name="country"><option value="">전체 국가</option>${options(countries.map(id=>[id,id]))}</select></label>
+   <label>산업 분야<select name="industry"><option value="">전체 산업</option>${options(catalog.industries.map(i=>[i.industry_id,i.industry_name]))}</select></label>
+   <label>사업장 소재 주<select name="state"><option value="">전체 주</option>${options(Object.entries({...regions,'US-CA':'California'}).filter(([id])=>id!=='US-CA-NORTH'))}</select></label>
+   <button type="reset">초기화</button>
+  </form><div class="sc-company-grid" id="site-cards" aria-live="polite"></div></section>`;
+ const form=$('site-filters');
+ form.elements.q.value=query().get('q')||'';
+ function update(){
+  const filters=Object.fromEntries(new FormData(form));
+  const term=filters.q.trim().toLowerCase();
+  const rows=companies.filter(company=>{
+   if(filters.country&&company.country!==filters.country)return false;
+   if(filters.industry&&!company.industries.includes(filters.industry))return false;
+   if(filters.state&&![...sites.get(company.id)].some(id=>id===filters.state||
+     (filters.state==='US-CA'&&['US-CA-NORTH','US-CA-BAY9'].includes(id))))return false;
+   return [company.name,company.name_en,company.aliases,company.official_url].join(' ').toLowerCase().includes(term);
+  });
+  $('site-cards').innerHTML=rows.map(scCompanyCard).join('')||empty('필터와 일치하는 기업이 없습니다.');
+  scBindCompanies($('site-cards'));
+ }
+ form.oninput=update;
+ form.onsubmit=e=>{e.preventDefault();update();};
+ form.onreset=()=>queueMicrotask(update);
+ update();
  if(window.L){const map=workspaceMap=L.map('public-facility-map').setView(region==='US-AK'?[63,-153]:[44,-120],5);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors'}).addTo(map);const boundary=data.boundaries[region];if(boundary?.ready){const layer=L.geoJSON(boundary).addTo(map);map.fitBounds(layer.getBounds());}
- for(const r of data.maps[region]?.markers||[]){const url=r.registry_id?'https://frs-public.epa.gov/ords/frs_public2/fii_query_detail.disp_program_facility?p_registry_id='+encodeURIComponent(r.registry_id):null;L.circleMarker([r.latitude,r.longitude],{radius:r.count>1?7:5,color:'#367f9f',fillOpacity:.6}).bindPopup(`<strong>${esc(r.name||'시설 묶음')}</strong>${url?'<p>'+source(url,'EPA 시설 원문')+'</p>':''}`).addTo(map);}}
- scBindCompanies($('view'));
+ for(const r of data.maps[region||"US-WA"]?.markers||[]){const url=r.registry_id?'https://frs-public.epa.gov/ords/frs_public2/fii_query_detail.disp_program_facility?p_registry_id='+encodeURIComponent(r.registry_id):null;L.circleMarker([r.latitude,r.longitude],{radius:r.count>1?7:5,color:'#367f9f',fillOpacity:.6}).bindPopup(`<strong>${esc(r.name||'시설 묶음')}</strong>${url?'<p>'+source(url,'EPA 시설 원문')+'</p>':''}`).addTo(map);}}
 }
 function publicReportHtml(doc){return ivReportHtml(doc);}
 
 function publicDownload(blob,name){const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);}
 async function publicExport(id,format){
  const report=publicNotebook().reports.find(r=>r.id===id);if(!report)throw Error('보고서를 찾지 못했습니다.');
- if(format==='docx'){publicDownload(await publicDocx(report.document),'kotra_report.docx');return;}
+ if(format==='docx'){publicDownload(await publicDocx(ivReportLanguage(report.document)),'kotra_report.docx');return;}
  const html=publicReportHtml(report.document);
  if(format==='pdf'){
   const area=document.createElement('section');area.id='public-print';area.innerHTML=html;document.body.append(area);window.print();area.remove();return;
@@ -139,7 +186,7 @@ function publicStart(){
  renderEconomy=async token=>publicDiscovery('companies',token);
  renderDashboard=async token=>renderSupplyHome(token);
  renderAdmin=async()=>{title('공개 자료 안내','이 사이트에는 운영자용 공유 데이터 수정 기능이 없습니다.');$('view').innerHTML='<section class="panel panel-pad"><h2>공식 원문으로 조사하기</h2><a href="'+publicHref('/discovery')+'">기업·제품 탐색</a></section>';};
- const oldResearch=renderResearch;renderResearch=async token=>{await oldResearch(token);if(token===generation){const p=document.createElement('p');p.className='note';p.textContent='조사 메모와 보고서는 이 브라우저에만 저장됩니다. 공유 링크로 다른 사람에게 공개되지 않습니다.';$('view').prepend(p);}};
+ const oldResearch=renderResearch;renderResearch=async token=>{await oldResearch(token);if(token===generation){const p=document.createElement('p');p.className='iv-caption';p.textContent='자료와 보고서는 이 브라우저에만 저장됩니다.';$('view').querySelector('.iv-flow-title')?.append(p);}};
  const fixLinks=()=>{document.querySelectorAll('a[href^="/"]').forEach(a=>{const value=a.getAttribute('href');if(/^\/(dashboard|discovery|supply-chain|research|companies|facilities|events|issues|map|industries|regions)(\/|\?|$)/.test(value))a.href=publicHref(value);});document.querySelectorAll('a[href*="/export?format=pdf"]').forEach(a=>{if(a.textContent!=='PDF 인쇄·저장')a.textContent='PDF 인쇄·저장';a.removeAttribute('download');});};
  new MutationObserver(fixLinks).observe(document.body,{childList:true,subtree:true});fixLinks();
  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const fragment=a.getAttribute('href');if(fragment?.startsWith('#')&&!fragment.startsWith('#/')){const target=document.getElementById(fragment.slice(1));if(target){e.preventDefault();e.stopImmediatePropagation();target.scrollIntoView({behavior:'smooth'});}return;}const u=new URL(a.href,location.href);if(u.pathname.includes('/api/workspace/research/reports/')&&u.pathname.endsWith('/export')){e.preventDefault();e.stopImmediatePropagation();publicExport(u.pathname.split('/').slice(-2)[0],u.searchParams.get('format')).catch(err=>notice(err.message,true));}},true);

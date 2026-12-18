@@ -4,7 +4,7 @@ const scCatalog=()=>scCatalogPromise||(scCatalogPromise=get('/api/supply-chain/c
 const scName=(d,id)=>d.entities.find(n=>n.id===id)?.name||id;
 function scSources(items){return [...new Map((items||[]).filter(s=>safeUrl(s.url)).map(s=>[s.url,s])).values()].map(s=>`<article class="sc-source"><strong>${esc(s.title||s.publisher||'공식 자료')}</strong>${s.summary?`<p>${esc(s.summary)}</p>`:''}<div class="sc-meta">${esc(s.publisher||'')}${s.published_at?' · '+esc(s.published_at.slice(0,10)):''}</div>${source(s.url,'원문 열기')}</article>`).join('');}
 function scCompanyCard(n){return `<button class="sc-company-card" data-company="${esc(n.id)}"><span class="sc-avatar sc-product-symbol" style="color:${scVisual(n).color}">${scIcon(scVisual(n).icon,32)}</span><span><strong>${esc(n.name)}</strong><small>${esc(n.role||n.name_en||'기업 자료')}</small></span><span class="sc-country">${esc(n.country)}</span></button>`;}
-async function scSave(kind,id){try{await mutate('/api/workspace/research/items',{kind,entity_id:id});notice('조사 바구니에 저장했습니다.');return true;}catch(e){notice(e.message,true);}}
+async function scSave(kind,id){try{await mutate('/api/workspace/research/items',{kind,entity_id:id});notice('보고서 자료함에 저장했습니다.');return true;}catch(e){notice(e.message,true);}}
 async function scOpenCompany(id){
  const requestedGeneration=generation;const d=await get('/api/supply-chain/company?id='+encodeURIComponent(id));if(requestedGeneration!==generation)return;if(scPanelMap){scPanelMap.remove();scPanelMap=null;}document.getElementById('sc-company-dialog')?.remove();
  const dialog=document.createElement('dialog');dialog.id='sc-company-dialog';dialog.className='sc-drawer';dialog.setAttribute('aria-labelledby','sc-company-title');
