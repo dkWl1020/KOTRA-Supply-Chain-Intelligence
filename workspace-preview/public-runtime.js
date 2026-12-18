@@ -17,6 +17,7 @@ async function publicRead(url){
  if(path==='/api/supply-chain/ecosystem')return publicGraph(c,p,true);
  if(path==='/api/supply-chain/product'){const product=data.products[p.get('id')];if(!product)throw Error('품목을 찾지 못했습니다.');return product;}
  if(path==='/api/supply-chain/activity')return {rows:data.activity.filter(e=>(!p.get('region')||e.location_ref===p.get('region'))&&(!p.get('company')||e.company_ids?.includes(p.get('company'))))};
+ if(path==='/api/supply-chain/policy-review')return data.policy_review||{items:[]};
  if(path==='/api/supply-chain/calendar')return data.calendar;
  if(path==='/api/supply-chain/event'){const event=data.events[p.get('id')];if(!event)throw Error('사건을 찾지 못했습니다.');return event;}
  if(path==='/api/workspace/events'){let rows=data.news.rows;const q=(p.get('q')||'').toLowerCase(),scope=p.get('scope')||'all',cutoff=new Date(data.calendar.as_of);cutoff.setUTCDate(cutoff.getUTCDate()-30);const since=cutoff.toISOString().slice(0,10);rows=rows.filter(e=>(!q||(e.title+' '+(e.description||'')).toLowerCase().includes(q))&&(!p.get('source')||e.source===p.get('source'))&&(scope==='all'||(scope==='recent'?(e.published_at||e.occurred_at||'')>=since:(e.published_at||e.occurred_at||'')<since)));const offset=Math.max(0,Number(p.get('offset')||0)),limit=Math.min(100,Math.max(1,Number(p.get('limit')||50)));return {total:rows.length,rows:rows.slice(offset,offset+limit)};}
