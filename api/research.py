@@ -243,6 +243,10 @@ def create_report(path, data):
                 if snap.get('status') in ('historical','resolved'):
                     body+='\n과거·종료 사례입니다. 현재 경보에 해당하지 않습니다.'
                 body+='\n\n원문에서 확인한 사실\n'+'\n'.join(f['text'] for f in snap['facts'])
+                for label, field in [('과거 영향','documented_historical_impacts'),('확인할 사항','actions')]:
+                    entries = [entry['text'] for entry in snap.get(field, []) if entry.get('sources')]
+                    if entries:
+                        body += '\n\n' + label + '\n' + '\n'.join(entries)
                 body+='\n\n시간·적용 범위\n'+snap['scope_note']
                 tables.append({'heading':row['title']+' 시간 흐름','columns':['날짜','구분','공식 기록'],
                                'rows':[[t['date'],t['kind'],t['title']] for t in snap['timeline']]})

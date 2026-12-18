@@ -13,7 +13,7 @@ async function saveToResearch(item){
  const button=document.activeElement;
  try{if(button?.tagName==='BUTTON')button.disabled=true;
  const parsed=new URL(item.url,location.origin);const entity=decodeURIComponent(parsed.pathname.split('/')[2]||'');
- await mutate(researchApi+'/items',{kind:item.type,entity_id:entity});notice(ivHomeEn()?'Saved to research basket.':'조사 바구니에 저장했습니다.');ivHomeCount(generation);
+ await mutate(researchApi+'/items',{kind:item.type,entity_id:entity});notice(ivHomeEn()?'Saved to report workspace.':'보고서 자료함에 저장했습니다.');ivHomeCount(generation);
  if(button?.tagName==='BUTTON')button.textContent='저장됨';
  }catch(e){notice(e.message,true);}finally{if(button?.tagName==='BUTTON')button.disabled=false;}
 }
@@ -53,7 +53,7 @@ function researchExportMenu(id,doc){
  dialog.setAttribute('aria-labelledby','iv-export-title');
  dialog.innerHTML=`<form method="dialog">
  <div class="iv-section-head"><h2 id="iv-export-title">리포트 내보내기</h2><button value="cancel" aria-label="닫기">✕</button></div>
- <h3>${esc(doc.title)}</h3><p>저장된 버전 · 본문 ${doc.sections.length}개 · 원문 ${doc.citations.length}개</p>
+ <h3>${esc(ivHomeEn()?ivReportEnglish(doc.title):doc.title)}</h3><p>${ivHomeEn()?`Saved version · ${doc.sections.length} sections · ${doc.citations.length} sources`:`저장된 버전 · 본문 ${doc.sections.length}개 · 원문 ${doc.citations.length}개`}</p>
  <p class="iv-caption">섹션 및 차트 선택을 바꾼 경우 편집 화면에서 먼저 저장하세요.</p>
  <div class="iv-file-options">${[['docx','Word'],['html','HTML'],['json','JSON'],['pdf','PDF']].map(([v,name])=>`<label><input type="radio" name="format" value="${v}" ${v==='docx'?'checked':''}>${name}</label>`).join('')}</div>
  <p>PDF는 인쇄 창에서 ‘PDF로 저장’을 선택하세요.</p>
@@ -73,11 +73,12 @@ function researchExportMenu(id,doc){
     frame.onload=()=>{frame.contentWindow.print();setTimeout(()=>frame.remove(),60000);};
     frame.srcdoc=ivReportHtml(doc);document.body.append(frame);return;
    }
-   if(format!=='json'&&typeof publicExport==='function'){
+   if(format!=='json'&&!(ivHomeEn()&&format==='html')&&typeof publicExport==='function'){
     await publicExport(id,format);dialog.close();return;
    }
    let blob;
-   if(format==='json')blob=new Blob([JSON.stringify(doc,null,2)],{type:'application/json'});
+   if(format==='html'&&ivHomeEn())blob=new Blob([ivReportHtml(doc)],{type:'text/html;charset=utf-8'});
+   else if(format==='json')blob=new Blob([JSON.stringify(doc,null,2)],{type:'application/json'});
    else{
     const response=await fetch(researchApi+'/reports/'+encodeURIComponent(id)+'/export?format='+format);
     if(!response.ok){const failure=await response.json().catch(()=>null);throw Error(failure?.error||'저장된 보고서를 내보내지 못했습니다.');}
@@ -167,14 +168,14 @@ function researchLivePreview(doc,id){
 }
 async function renderResearch(token){
  if(query().get('mode')==='analysis')return renderEvidenceAnalysis(token);
- title('조사 바구니','근거를 저장하고 메모를 정리해 보고서로 완성합니다.');
+ title('보고서 자료함','저장한 기업·품목·이슈를 선택하고 메모를 더해 보고서를 만드세요.');
  const reportId=query().get('report');if(reportId)return renderReport(reportId,token);
  const [itemsResult,reportsResult]=await Promise.all([get(researchApi+'/items'),get(researchApi+'/reports').catch(()=>({rows:[],unavailable:true}))]);if(token!==generation)return;
  const trash=query().get('trash')==='1',items=itemsResult.rows.filter(i=>Boolean(i.deleted)===trash);
  let legacy=[];try{const value=JSON.parse(localStorage.getItem('kotra-research-v1')||'[]');if(Array.isArray(value))legacy=value;}catch{}
  $('view').innerHTML=`<div class="tabs"><a href="/research" ${!trash?'aria-current="page"':''}>저장 자료</a><a href="/research?mode=analysis">저장 근거 분석</a><a href="/research?trash=1" ${trash?'aria-current="page"':''}>휴지통</a></div>${legacy.length?`<section class="panel panel-pad section-gap"><h2>이 브라우저에 저장했던 자료</h2><p class="note">${legacy.length}개 항목을 서버 리서치로 가져올 수 있습니다. 기존 브라우저 자료는 그대로 보존합니다.</p><button id="migrate-research">기존 저장 자료 가져오기</button><p id="migration-result" role="status"></p></section>`:''}<div class="two-col section-gap"><section class="panel"><div class="panel-heading"><h2>${trash?'휴지통':'저장 자료'} <span class="muted">${items.length}</span></h2><button id="research-export" ${items.length?'':'disabled'}>목록 CSV</button></div>${items.map(i=>`<article class="event" data-item="${esc(i.id)}"><div class="actions">${!trash?`<input type="checkbox" name="report-item" value="${esc(i.id)}" checked aria-label="${esc(i.title)} 보고서에 포함">`:''}<span class="chip">${esc(researchKind(i.kind))}</span></div><h3>${link(researchItemUrl(i),i.title)}</h3>
  <p class="iv-snapshot">${esc(researchDetail(i)||'저장된 상세 설명이 없습니다.')}</p>
- <div class="iv-source-links">${researchSources(i).slice(0,3).map((u,n)=>source(u,'원문 '+(n+1)+' ↗')).join('')}</div><details><summary>메모·태그와 원문</summary><div class="field section-gap"><label for="note-${i.id}">조사 메모</label><textarea id="note-${i.id}" maxlength="30000" rows="4">${esc(i.note)}</textarea></div><div class="field"><label for="tags-${i.id}">태그</label><input id="tags-${i.id}" maxlength="500" value="${esc(i.tags)}" placeholder="예: 반도체, 추가조사"></div><div class="source-row section-gap">${researchSources(i).map(u=>source(u)).join('')}</div><button class="item-save section-gap" data-id="${i.id}">메모 저장</button></details><button class="item-trash section-gap" data-id="${i.id}">${trash?'복구':'휴지통으로 이동'}</button></article>`).join('')||empty(trash?'휴지통이 비어 있습니다.':'기업·시설·사건 상세에서 ‘리서치에 저장’을 눌러 시작하세요.')}</section><div class="stack"><section class="panel panel-pad"><h2>리포트 빌더</h2><p role="status" id="iv-choice-total"></p><form id="create-report" class="stack"><div class="field"><label for="report-title">보고서 제목</label><input id="report-title" name="title" maxlength="200" required placeholder="예: 반도체 기업·시설 조사"></div><div class="field"><label for="report-type">보고서 종류</label><select id="report-type" name="report_type"><option value="desk_briefing">심층 조사 브리핑</option><option value="ews_monthly">EWS 관찰 보고서</option><option value="kakao_insight">핵심 인사이트</option></select></div><button class="primary" ${trash||!items.length?'disabled':''}>초안 만들기</button></form><p class="note">선택 자료의 원문·메모·근거 스냅샷을 고정합니다. 자동으로 사실·위험·거래를 확정하지 않습니다.</p></section><section class="panel"><div class="panel-heading"><h2>보고서</h2></div>${reportsResult.rows.map(r=>`<article class="event"><h3>${link('/research?report='+r.id,r.title)}</h3><span class="note">${esc(({desk_briefing:'심층 조사',ews_monthly:'EWS 관찰',kakao_insight:'핵심 인사이트'})[r.report_type])} · 버전 ${r.version}</span></article>`).join('')||empty(reportsResult.unavailable?'보고서 목록을 불러오지 못했습니다. 저장 자료를 눌러 다시 시도하세요.':'아직 작성한 보고서가 없습니다.')}</section></div></div>`;
+ <div class="iv-source-links">${researchSources(i).slice(0,3).map((u,n)=>source(u,'원문 '+(n+1)+' ↗')).join('')}</div><details><summary>메모·태그와 원문</summary><div class="field section-gap"><label for="note-${i.id}">조사 메모</label><textarea id="note-${i.id}" maxlength="30000" rows="4">${esc(i.note)}</textarea></div><div class="field"><label for="tags-${i.id}">태그</label><input id="tags-${i.id}" maxlength="500" value="${esc(i.tags)}" placeholder="예: 반도체, 추가조사"></div><div class="source-row section-gap">${researchSources(i).map(u=>source(u)).join('')}</div><button class="item-save section-gap" data-id="${i.id}">메모 저장</button></details><button class="item-trash section-gap" data-id="${i.id}">${trash?'복구':'휴지통으로 이동'}</button></article>`).join('')||empty(trash?'휴지통이 비어 있습니다.':'기업·품목·이슈 상세 화면에서 보고서에 쓸 자료를 저장하세요.')}</section><div class="stack"><section class="panel panel-pad"><h2>리포트 빌더</h2><p role="status" id="iv-choice-total"></p><form id="create-report" class="stack"><div class="field"><label for="report-title">보고서 제목</label><input id="report-title" name="title" maxlength="200" required placeholder="예: 반도체 기업·시설 조사"></div><div class="field"><label for="report-type">보고서 종류</label><select id="report-type" name="report_type"><option value="desk_briefing">심층 조사 브리핑</option><option value="ews_monthly">EWS 관찰 보고서</option><option value="kakao_insight">핵심 인사이트</option></select></div><button class="primary" ${trash||!items.length?'disabled':''}>초안 만들기</button></form><p class="note">선택 자료의 원문·메모·근거 스냅샷을 고정합니다. 자동으로 사실·위험·거래를 확정하지 않습니다.</p></section><section class="panel"><div class="panel-heading"><h2>보고서</h2></div>${reportsResult.rows.map(r=>`<article class="event"><h3>${link('/research?report='+r.id,r.title)}</h3><span class="note">${esc(({desk_briefing:'심층 조사',ews_monthly:'EWS 관찰',kakao_insight:'핵심 인사이트'})[r.report_type])} · 버전 ${r.version}</span></article>`).join('')||empty(reportsResult.unavailable?'보고서 목록을 불러오지 못했습니다. 저장 자료를 눌러 다시 시도하세요.':'아직 작성한 보고서가 없습니다.')}</section></div></div>`;
  ivFlowHeader(token);
  const byId=Object.fromEntries(items.map(i=>[i.id,i]));
  const choices=[...document.querySelectorAll('[name="report-item"]')];

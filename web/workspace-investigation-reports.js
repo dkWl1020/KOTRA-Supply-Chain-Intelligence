@@ -15,14 +15,40 @@ function ivReportChart(chart){
  drawing=labels.map((label,i)=>{const y=30+i*34,v=values[i],n=typeof v==='number'?v:null;return `<text x="10" y="${y+14}" font-size="12">${esc(label)}</text><rect x="235" y="${y}" width="${n===null?0:Math.max(0,n/max*420)}" height="22" rx="4" fill="${palette[i%6]}"/><text x="670" y="${y+15}" font-size="12">${n===null?'미확인':esc(new Intl.NumberFormat('ko-KR',{maximumFractionDigits:0}).format(n))}</text>`;}).join('');
  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="${esc(chart.heading)}"><rect width="800" height="${height}" fill="white"/>${drawing}</svg>`;
 }
+function ivReportInEnglish(){return typeof ivHomeEn==='function' && ivHomeEn();}
+function ivReportEnglish(text){
+ if(typeof text!=='string')return text;
+ const suffixes={' 시간 흐름':' timeline',' 공급망 브리핑':' supply chain briefing',' 품목 리포트':' product report',' 조사 브리핑':' issue briefing'};
+ for(const [suffix,label] of Object.entries(suffixes)){
+  if(text.endsWith(suffix))return ivReportEnglish(text.slice(0,-suffix.length))+label;
+ }
+ return text.split(/(\n+| · | → )/).map(part=>{
+  const exact=ivEnglish(part);
+  if(exact)return exact;
+  const prefix=part.match(/^(조사 대상|관련 통계 HS|저장된 관계)[: ]+(.+)$/);
+  if(prefix)return ({'조사 대상':'Research subject','관련 통계 HS':'Related HS code','저장된 관계':'Saved relationships'})[prefix[1]]+' · '+(ivEnglish(prefix[2])||prefix[2]);
+  if(part.endsWith(' 조사 보고서'))return (ivEnglish(part.slice(0,-6))||part.slice(0,-6))+' research report';
+  return part;
+ }).join('');
+}
+function ivReportLanguage(doc){
+ if(!ivReportInEnglish())return doc;
+ const translate=ivReportEnglish;
+ return {...doc,title:translate(doc.title),
+  sections:doc.sections.map(section=>({...section,heading:translate(section.heading),text:translate(section.text)})),
+  tables:(doc.tables||[]).map(table=>({...table,heading:translate(table.heading),columns:table.columns.map(translate),rows:table.rows.map(row=>row.map(translate))})),
+  charts:(doc.charts||[]).map(chart=>({...chart,heading:translate(chart.heading),labels:(chart.labels||[]).map(translate),points:chart.points?.map(point=>({...point,name:translate(point.name)}))})),
+  citations:doc.citations.map(cite=>({...cite,title:translate(cite.title)})),limitations:doc.limitations.map(translate)};
+}
 function ivReportHtml(doc){
- return '<!doctype html><html lang="ko"><meta charset="utf-8"><title>'+esc(doc.title)+'</title><style>body{font:16px/1.85 sans-serif;max-width:900px;margin:35px auto;padding:20px;color:#243b50}table{border-collapse:collapse;width:100%}td,th{padding:8px;border:1px solid #cbd5df;text-align:left}p{white-space:pre-wrap;overflow-wrap:anywhere}svg{width:100%;height:auto}h2{margin-top:30px}figure{margin:25px 0;break-inside:avoid}@media print{body{margin:0}h2{break-after:avoid}tr{break-inside:avoid}}</style><body><h1>'+esc(doc.title)+'</h1>'+doc.sections.map(s=>'<h2>'+esc(s.heading)+'</h2><p>'+esc(s.text)+'</p>').join('')+(doc.charts||[]).filter(c=>!c.hidden).map(c=>'<figure><h2>'+esc(c.heading)+'</h2>'+ivReportChart(c)+'</figure>').join('')+(doc.tables||[]).map(t=>'<h2>'+esc(t.heading)+'</h2><table><tr>'+t.columns.map(v=>'<th>'+esc(v)+'</th>').join('')+'</tr>'+t.rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</table>').join('')+'<h2>출처</h2>'+doc.citations.map(c=>'<p><a href="'+esc(safeUrl(c.url))+'">'+esc(c.title)+'</a> '+esc(c.url)+'</p>').join('')+'<h2>자료 해석</h2>'+doc.limitations.map(t=>'<p>'+esc(t)+'</p>').join('')+'</body></html>';
+ doc=ivReportLanguage(doc);
+ return '<!doctype html><html lang="'+(ivReportInEnglish()?'en':'ko')+'"><meta charset="utf-8"><title>'+esc(doc.title)+'</title><style>h1{border-top:5px solid #245eda;padding-top:18px;font-size:26px;line-height:1.35}h2{font-size:18px;color:#17488c;break-after:avoid}th{background:#eef4ff}a{color:#2359ac}body{font:15px/1.7 sans-serif;max-width:900px;margin:35px auto;padding:20px;color:#243b50}table{border-collapse:collapse;width:100%}td,th{padding:8px;border:1px solid #cbd5df;text-align:left}p{white-space:pre-wrap;overflow-wrap:anywhere}svg{width:100%;height:auto}h2{margin-top:30px}figure{margin:25px 0;break-inside:avoid}@media print{body{margin:0}h2{break-after:avoid}tr{break-inside:avoid}}</style><body><strong style="color:#2359ac;letter-spacing:.06em">KOTRA</strong><h1>'+esc(doc.title)+'</h1>'+doc.sections.map(s=>'<h2>'+esc(s.heading)+'</h2><p>'+esc(s.text)+'</p>').join('')+(doc.charts||[]).filter(c=>!c.hidden).map(c=>'<figure><h2>'+esc(c.heading)+'</h2>'+ivReportChart(c)+'</figure>').join('')+(doc.tables||[]).map(t=>'<h2>'+esc(t.heading)+'</h2><table><tr>'+t.columns.map(v=>'<th>'+esc(v)+'</th>').join('')+'</tr>'+t.rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</table>').join('')+'<h2>'+(ivReportInEnglish()?'Sources':'출처')+'</h2>'+doc.citations.map(c=>'<p><a href="'+esc(safeUrl(c.url))+'">'+esc(c.title)+'</a> '+esc(c.url)+'</p>').join('')+'<h2>'+(ivReportInEnglish()?'Interpretation':'자료 해석')+'</h2>'+doc.limitations.map(t=>'<p>'+esc(t)+'</p>').join('')+'</body></html>';
 }
 async function ivResearchTools(token){
  if(token!==generation)return;const report=query().get('report');
  if(report){const b=document.createElement('button');b.type='button';b.textContent='저장된 보고서 미리보기';$('report-editor').querySelector('.actions').append(b);b.onclick=async()=>{try{const result=await get(researchApi+'/reports/'+encodeURIComponent(report)),doc=result.document,dialog=document.createElement('dialog');dialog.className='iv-report-preview';const close=document.createElement('button');close.textContent='닫기';const frame=document.createElement('iframe');frame.title='저장된 보고서 미리보기';frame.setAttribute('sandbox','');frame.srcdoc=ivReportHtml(doc);dialog.append(close,frame);document.body.append(dialog);close.onclick=()=>dialog.remove();dialog.addEventListener('cancel',()=>dialog.remove());dialog.showModal();}catch(e){notice(e.message,true);}};return;}
  if(typeof publicNotebook==='undefined')return;
- const tools=document.createElement('div');tools.className='actions iv-backup-tools';tools.innerHTML='<button id="iv-backup">개인 조사 백업</button><label class="button" for="iv-import">백업 가져오기</label><input id="iv-import" type="file" accept="application/json,.json" hidden><span class="iv-caption">이 브라우저의 메모·보고서만 백업합니다.</span>';$('view').prepend(tools);
+ const tools=document.createElement('div');tools.className='actions iv-backup-tools';tools.innerHTML='<button id="iv-backup">자료 백업</button><label class="button" for="iv-import">백업 가져오기</label><input id="iv-import" type="file" accept="application/json,.json" hidden>';$('view').querySelector('.iv-flow-title').after(tools);
  $('iv-backup').onclick=()=>publicDownload(new Blob([JSON.stringify({format:'kotra-notebook-v1',notebook:publicNotebook(),calendar_notes:ivStorage('kotra-calendar-notes',{}),interests:ivStorage('kotra-sc-dates',[]),analysis:ivStorage('kotra-analysis-history',[])},null,2)],{type:'application/json'}),'kotra-personal-research.json');
  $('iv-import').onchange=async e=>{try{const f=e.target.files[0];if(!f)return;if(f.size>10000000)throw Error('백업은 10MB 이하여야 합니다.');const imported=JSON.parse(await f.text());ivValidateBackup(imported);const current=publicNotebook(),incoming=imported.notebook;for(const key of ['items','reports']){const ids=new Set(current[key].map(r=>r.id));for(const row of incoming[key])if(!ids.has(row.id)){current[key].push(row);ids.add(row.id);}}publicStore(current);if(imported.analysis?.length){const history=ivStorage('kotra-analysis-history',[]),seen=new Set(history.map(t=>JSON.stringify(t)));ivStore('kotra-analysis-history',[...history,...imported.analysis.filter(t=>!seen.has(JSON.stringify(t)))].slice(-20));}const notes=ivStorage('kotra-calendar-notes',{});ivStore('kotra-calendar-notes',{...imported.calendar_notes,...notes});ivStore('kotra-sc-dates',[...new Set([...ivStorage('kotra-sc-dates',[]),...imported.interests])]);await render();notice('백업을 병합했습니다. 같은 ID의 기존 자료는 보존했습니다.');}catch(err){notice(err.message,true);}};
 }
