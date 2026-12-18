@@ -140,3 +140,6 @@ On Render use New > Blueprint with branch feature/kotra-workspace-20261217 and t
 
 ## Public Gemini access
 Changed render.yaml, scripts/render_app.py, web/workspace-investigation.js and tests/test_render_host.py. Hosted AI uses public dossier facts and an optional question with consent. The server key stays private. Shared limits of 6 requests per minute and 100 per rolling day reset with the single worker. Validation and 358 tests passed. Chrome with mocked generation verified code-free company analysis, saving and report insertion. Roll back to 579c805 with KOTRA_AI_ACCESS set to restore gated access.
+
+## 한국어 README 갱신
+README.md와 이 이력만 변경했습니다. 공개 배포본 b3484c7의 데이터와 소스 코드를 기준으로 Boeing 시연, Gemini 전송 범위, 보고서 보관, 로컬 실행과 배포 차이를 정리했습니다. 상대 링크와 공개 배포 버전을 확인했고 DB 검증과 단위 테스트 358개가 통과했습니다. 필요한 경우 이 문서 변경 커밋을 되돌리면 됩니다.
