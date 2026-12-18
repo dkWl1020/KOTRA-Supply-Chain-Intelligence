@@ -207,7 +207,7 @@ async function renderReport(id,token){
  const ai=document.createElement('div');$('report-editor').before(ai);
  const snapshots=doc.source_snapshots||[];
  const ids=snapshots.flatMap(s=>s.facts&&s.id?[s.id]:s.model&&s.issue_ids||[]);
- if(!ids.length&&typeof publicRead==='undefined'){
+ if(!ids.length&&(typeof publicRead==='undefined'||document.querySelector('meta[name=hosted-ai]'))){
   try{
    const {issues}=await ivData();
    if(token!==generation)return;

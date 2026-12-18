@@ -53,7 +53,14 @@ async function publicMutate(url,body,method='POST'){
  if(kind==='items'&&method==='POST'){
   const previous=store.items.find(i=>i.kind===body.kind&&i.entity_id===body.entity_id);if(previous){previous.deleted=0;publicStore(store);return {id:previous.id,existing:true};}
   let snapshot,title;
-  if(body.kind==='sc_company'){snapshot=publicCompany(c,body.entity_id);title=snapshot.name;}
+  if(body.kind==='ai'&&body.analysis?.sections?.length){
+   const sections=body.analysis.sections;
+   const warning=body.analysis.language==='en'?'AI inference · Verify sources':'AI 추론 · 원문 확인 필요';
+   snapshot={issue_ids:body.analysis.issue_ids,model:body.analysis.model,sources:sections.flatMap(s=>s.sources),
+    summary:[warning,...sections.map(s=>s.heading+' · '+s.text+' '+s.sources[0].url)].join('\n')};
+   title='Gemini · '+sections[0].text.slice(0,90);
+  }
+  else if(body.kind==='sc_company'){snapshot=publicCompany(c,body.entity_id);title=snapshot.name;}
   else if(body.kind==='sc_relationship'){snapshot=c.relationships.find(e=>e.id===body.entity_id);if(!snapshot)throw Error('관계를 찾지 못했습니다.');title=scName(c,snapshot.from)+' · '+scName(c,snapshot.to);}
   else if(body.kind==='sc_issue'){snapshot=data.investigation.issues.find(i=>i.id===body.entity_id);title=snapshot?.title;}
   else if(body.kind==='sc_product'){snapshot=data.products[body.entity_id];if(!snapshot)throw Error('품목을 찾지 못했습니다.');title=snapshot.product_name;}
@@ -76,6 +83,7 @@ async function publicMutate(url,body,method='POST'){
   const items=store.items.filter(i=>!i.deleted&&(body.item_ids||[]).includes(i.id));if(!items.length||items.length>50)throw Error('자료를 1~50개 선택하세요.');
   const doc={title:body.title,report_type:body.report_type,sections:items.map(i=>({heading:i.title,text:[i.kind==='sc_issue'?publicIssueBrief(i.snapshot):researchDetail(i)||i.title,i.note].filter(Boolean).join('\n\n')})),citations:items.flatMap(i=>JSON.parse(i.source_urls_json).map(url=>({url,title:i.title}))),tables:items.map(i=>({heading:i.title,columns:['공급 기업','상대 기업','관계','제품'],rows:(i.kind==='sc_relationship'?[i.snapshot]:i.snapshot.relationships||[]).map(e=>[scName(c,e.from),scName(c,e.to),e.type_name,e.product||''])})).filter(t=>t.rows.length),charts:[],limitations:['공식 공개자료와 이 브라우저에 저장한 메모를 기준으로 작성했습니다.','기업 관계가 같은 제품·물량의 연속 이동이나 현재 공급 완료를 뜻하지 않습니다.']};
   for(const item of items){if(item.kind==='sc_issue')doc.tables.push({heading:item.title+' 시간 흐름',columns:['날짜','구분','공식 기록'],rows:item.snapshot.timeline.map(t=>[t.date,t.kind,t.title])});const points=(item.snapshot.facilities||[]).filter(f=>f.coordinates).map(f=>({name:f.facility_name,...f.coordinates}));if(points.length)doc.charts.push({kind:'map',heading:item.title+' 시설 위치 (저장 위·경도)',points,labels:points.map(p=>p.name),values:points.map(()=>null)});const trade=item.snapshot.trade;if(trade?.ready)doc.charts.push({kind:'flow',heading:item.title+' · '+trade.period+' 미국 수출 상위 6개 상대국 (USD)',labels:trade.rows.slice(0,6).map(r=>r.country),values:trade.rows.slice(0,6).map(r=>r.value)});const edges=item.kind==='sc_relationship'?[item.snapshot]:item.snapshot.relationships||[];if(edges.length){const ids=[...new Set(edges.flatMap(e=>[e.from,e.to]))].slice(0,12);doc.charts.push({kind:'network',heading:item.title+' 기업 관계도'+(new Set(edges.flatMap(e=>[e.from,e.to])).size>12?' · 주요 12개 기업, 전체는 표 참조':''),node_ids:ids,labels:ids.map(id=>scName(c,id)),edges:edges.filter(e=>ids.includes(e.from)&&ids.includes(e.to))});}}
+  doc.source_snapshots=items.map(({snapshot:s})=>({id:s.id,product_id:s.product_id,facts:!!s.facts,issue_ids:s.issue_ids,model:s.model}));
   const report={id:publicId(),title:body.title,report_type:body.report_type,version:1,document:doc};store.reports.push(report);publicStore(store);return {id:report.id,version:1};
  }
  if(kind==='reports'&&method==='PATCH'){

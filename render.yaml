@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: kotra-intelligence
+    runtime: python
+    plan: free
+    branch: feature/kotra-workspace-20261217
+    buildCommand: pip install -r requirements-render.txt && python -m scripts.render_build
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60 scripts.render_app:app
+    healthCheckPath: /healthz
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: KOTRA_AI_ACCESS
+        generateValue: true

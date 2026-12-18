@@ -132,3 +132,8 @@ Scope covers api/gemini.py, research.py, operations.py, product_intelligence.py,
 
 ## Public hosting refresh
 Scope covers the public builder, runtime and calendar plus the isolated workspace-preview output on gh-pages. Added the reviewed Federal Register 2026-25447 listing as an unverified lead. Verified October Census snapshots, excluded both local keys, passed validation and 356 tests. Restore the previous preview folder from 5f800dd for rollback. Visitor data remains browser-local.
+
+## Render public service preparation
+Scope covers render.yaml, requirements-render.txt, scripts/render_app.py, render_build.py, build_public_site.py, the public adapter, investigation and research JS and test_render_host.py. Gunicorn serves only the isolated public build and a team-code-protected Gemini route. Reports remain browser-local. The build verifies the SHA-256 of the reviewed public dataset at gh-pages commit 5218cca. No private database or credentials are in the build.
+
+On Render use New > Blueprint with branch feature/kotra-workspace-20261217 and the root render.yaml. Supply a rotated GEMINI_API_KEY in Render. Use the generated KOTRA_AI_ACCESS as the team code, never the Google key. Database validation and 358 tests passed. Local Chrome simulation checked calendar, product, saved analysis and summary insertion. Corrected SVG path selection. Live deployment is pending. Rollback by suspending the service and restoring the feature branch files from baab128.

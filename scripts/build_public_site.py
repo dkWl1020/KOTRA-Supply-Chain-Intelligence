@@ -122,6 +122,10 @@ def build(destination, base_path='/KOTRA-Supply-Chain-Intelligence/', api_origin
                       and row['html_url'].startswith('https://www.federalregister.gov/documents/2026/12/15/2026-25447/')]
         }
     payload = json.dumps(clean(dataset), ensure_ascii=False, separators=(',', ':')).encode('utf8')
+    return write_public(destination, base_path, payload, data)
+
+
+def write_public(destination, base_path, payload, data):
     (destination / 'public-data.json').write_bytes(payload)
     files = []
     for p in (ROOT / 'web').glob('workspace*'):

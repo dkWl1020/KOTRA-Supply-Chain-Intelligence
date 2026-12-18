@@ -92,7 +92,7 @@ const ivStorage=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key)
 function ivIssueGraph(c,issue){
  const paths=ivPaths(c,issue),ids=new Set(paths.map(p=>p.company_id)),edges=[...new Map(paths.flatMap(p=>p.edges).map(e=>[e.id,e])).values()],nodes=c.entities.filter(n=>ids.has(n.id));if(!edges.length)return '';
  const g={nodes,edges,root:issue.company_ids[0],layout:'network'},layout=scNetworkLayout(g);
- return `<div class="iv-context-network"><svg viewBox="0 0 ${layout.width} ${layout.height}" role="group" aria-label="이슈 관련 기업의 공식 관계. 기업을 선택하면 상세가 열립니다."><defs><marker id="iv-context-arrow" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#7a9fae"/></marker></defs>${edges.map(e=>`<path d="${scCurve(layout.positions[e.from],layout.positions[e.to])}" fill="none" stroke="#9ab7bf" stroke-width="2" marker-end="url(#iv-context-arrow)"><title>${esc(e.product||e.type_name)}</title></path>`).join('')}${nodes.map(n=>{const p=layout.positions[n.id],direct=issue.company_ids.includes(n.id);return `<g data-company="${esc(n.id)}" role="button" tabindex="0" aria-label="${esc(n.name)} 상세" style="cursor:pointer"><circle cx="${p.x}" cy="${p.y}" r="${direct?28:20}" fill="${scVisual(n).color}" opacity="${direct?1:.8}"/><text x="${p.x}" y="${p.y+44}" text-anchor="middle" font-size="14" fill="#24465c" style="paint-order:stroke;stroke:#fff;stroke-width:4px">${esc(n.name)}</text></g>`;}).join('')}</svg><p class="iv-caption">진한 중심: 이슈 원문의 기업 · 주변: 공식 관계를 따라 연결된 조사 대상. 화살표는 관계 방향입니다.</p></div>`;
+ return `<div class="iv-context-network"><svg viewBox="0 0 ${layout.width} ${layout.height}" role="group" aria-label="이슈 관련 기업의 공식 관계. 기업을 선택하면 상세가 열립니다."><defs><marker id="iv-context-arrow" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#7a9fae"/></marker></defs>${edges.map(e=>`<path d="${scCurve(layout.positions[e.from],layout.positions[e.to]).path}" fill="none" stroke="#9ab7bf" stroke-width="2" marker-end="url(#iv-context-arrow)"><title>${esc(e.product||e.type_name)}</title></path>`).join('')}${nodes.map(n=>{const p=layout.positions[n.id],direct=issue.company_ids.includes(n.id);return `<g data-company="${esc(n.id)}" role="button" tabindex="0" aria-label="${esc(n.name)} 상세" style="cursor:pointer"><circle cx="${p.x}" cy="${p.y}" r="${direct?28:20}" fill="${scVisual(n).color}" opacity="${direct?1:.8}"/><text x="${p.x}" y="${p.y+44}" text-anchor="middle" font-size="14" fill="#24465c" style="paint-order:stroke;stroke:#fff;stroke-width:4px">${esc(n.name)}</text></g>`;}).join('')}</svg><p class="iv-caption">진한 중심: 이슈 원문의 기업 · 주변: 공식 관계를 따라 연결된 조사 대상. 화살표는 관계 방향입니다.</p></div>`;
 }
 function ivStore(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true;}catch{notice('브라우저 저장 공간을 확인하세요.',true);}}
 function ivBadge(issue){const risk=ivIssueRisk(issue),labels={normal:'정상',watch:'관심',caution:'주의',alert:'경보'};return `<span class="iv-status iv-${esc(risk||issue.status)}">${esc(risk?labels[risk]:IV_STATUS[issue.status])}</span>`;}
@@ -759,7 +759,8 @@ async function renderIssueDirectory(token){
  $('view').innerHTML=`<div class="iv-anchor-nav">${link('/issues','이슈 묶음')}${link('/events?view=calendar','리스크 캘린더')}${link('/events?view=publications','공식 발표 원본')}</div>${ivFilters(d.catalog,p)}${d.issues.filter(i=>ivMatch(i,Object.fromEntries(p),d.catalog)).map(i=>ivIssueCard(i,d.catalog)).join('')||'<p class="iv-empty">필터를 넓혀 이슈를 찾아보세요.</p>'}`;ivFlowHeader(token);ivBindFilters('/issues');
 }
 function ivGeminiPanel(issue,token,host=document.querySelector('.iv-dossier-main'),mode='issue',subject=null){
- if(typeof publicRead!=='undefined'||!host)return;
+ const hosted=!!document.querySelector('meta[name=hosted-ai]');
+ if((typeof publicRead!=='undefined'&&!hosted)||!host)return;
  const ids=Array.isArray(issue)?issue:[issue.id],en=ivHomeEn();
  const panel=document.createElement('section');
  panel.className='iv-paper iv-ai';
@@ -773,13 +774,24 @@ function ivGeminiPanel(issue,token,host=document.querySelector('.iv-dossier-main
  panel.innerHTML+=`<form><label>${en?'Optional question':'질문 (선택)'}<input maxlength="500"></label>
  <label><input type="checkbox" required> ${en?'Send public evidence and your question to Google. Free services may use inputs for training. Omit confidential and personal information.':'공개 근거와 질문을 Google에 보냅니다. 무료 서비스는 입력을 모델 개선에 사용할 수 있습니다. 기밀·개인정보를 입력하지 마세요.'}</label>
  <button class="primary">${en?'Analyze public issues':'공개 이슈 분석'} (${ids.length})</button></form><div role="status"></div>`;
+ if(hosted)panel.querySelector('button').insertAdjacentHTML('beforebegin',`<label>${en?'Team access code (not your API key)':'팀 접근 코드 (API 키 입력 금지)'}<input type="password" autocomplete="off" required></label>`);
  const box=panel.querySelector('[role=status]');
  panel.querySelector('form').onsubmit=async e=>{
   e.preventDefault();
   const button=e.target.querySelector('button');
   button.disabled=true;box.textContent=en?'Analyzing…':'분석 중…';
   try{
-   const result=await mutate('/api/workspace/gemini',{issue_ids:ids,mode,subject,language:en?'en':'ko',question:e.target.querySelector('input').value.trim(),consent:true});
+   const payload={issue_ids:ids,mode,subject,language:en?'en':'ko',question:e.target.querySelector('input').value.trim(),consent:true};
+   let result;
+   if(hosted){
+    const field=e.target.querySelector('[type=password]');
+    const headers={'Content-Type':'application/json',Authorization:'Bearer '+field.value.trim()};
+    field.value='';
+    const response=await fetch('/api/workspace/gemini',{method:'POST',headers,body:JSON.stringify(payload),redirect:'error'});
+    if(response.status===403){box.textContent=en?'Check the team access code.':'팀 접근 코드를 확인하세요.';return;}
+    if(!response.ok)throw Error('분석 요청 실패');
+    result=await response.json();
+   }else result=await mutate('/api/workspace/gemini',payload);
    if(token!==generation||!panel.isConnected)return;
    const warning=en?'AI inference · Verify sources':'AI 추론 · 원문 확인 필요';
    box.innerHTML=`<p class="iv-caption">${warning}</p>`+result.sections.map(s=>`<h3>${esc(s.heading)}</h3><p>${esc(s.text)}</p><small>${esc(s.issue)} · ${ivCites(s.sources)}</small>`).join('');
@@ -787,7 +799,7 @@ function ivGeminiPanel(issue,token,host=document.querySelector('.iv-dossier-main
     const btn=document.createElement('button');btn.type='button';btn.textContent=label;box.append(btn);
     btn.onclick=async()=>{btn.disabled=true;try{await fn();btn.textContent=en?'Done':'완료';}catch(err){btn.disabled=false;notice(err.message,true);}};
    };
-   action(en?'Save to report workspace':'보고서 자료함에 저장',()=>mutate(researchApi+'/items',{kind:'ai',entity_id:result.token}));
+   action(en?'Save to report workspace':'보고서 자료함에 저장',()=>mutate(researchApi+'/items',{kind:'ai',entity_id:result.token,...(hosted?{analysis:result}:{})}));
    if(mode==='report')action(en?'Insert into first included section':'첫 포함 섹션에 삽입',()=>{
     const area=document.querySelector('[name=report-section]:checked')?.closest('[data-report-section]').querySelector('textarea');
     if(!area)throw Error(en?'Select a section':'섹션을 선택하세요');

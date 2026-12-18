@@ -1,0 +1,2 @@
+# Hosted WSGI server only. Local CLI uses the standard library.
+gunicorn>=23,<30
