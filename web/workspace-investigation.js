@@ -774,7 +774,6 @@ function ivGeminiPanel(issue,token,host=document.querySelector('.iv-dossier-main
  panel.innerHTML+=`<form><label>${en?'Optional question':'질문 (선택)'}<input maxlength="500"></label>
  <label><input type="checkbox" required> ${en?'Send public evidence and your question to Google. Free services may use inputs for training. Omit confidential and personal information.':'공개 근거와 질문을 Google에 보냅니다. 무료 서비스는 입력을 모델 개선에 사용할 수 있습니다. 기밀·개인정보를 입력하지 마세요.'}</label>
  <button class="primary">${en?'Analyze public issues':'공개 이슈 분석'} (${ids.length})</button></form><div role="status"></div>`;
- if(hosted)panel.querySelector('button').insertAdjacentHTML('beforebegin',`<label>${en?'Team access code (not your API key)':'팀 접근 코드 (API 키 입력 금지)'}<input type="password" autocomplete="off" required></label>`);
  const box=panel.querySelector('[role=status]');
  panel.querySelector('form').onsubmit=async e=>{
   e.preventDefault();
@@ -784,11 +783,15 @@ function ivGeminiPanel(issue,token,host=document.querySelector('.iv-dossier-main
    const payload={issue_ids:ids,mode,subject,language:en?'en':'ko',question:e.target.querySelector('input').value.trim(),consent:true};
    let result;
    if(hosted){
-    const field=e.target.querySelector('[type=password]');
-    const headers={'Content-Type':'application/json',Authorization:'Bearer '+field.value.trim()};
-    field.value='';
+    const headers={'Content-Type':'application/json'};
     const response=await fetch('/api/workspace/gemini',{method:'POST',headers,body:JSON.stringify(payload),redirect:'error'});
-    if(response.status===403){box.textContent=en?'Check the team access code.':'팀 접근 코드를 확인하세요.';return;}
+    if(response.status===429){
+     const daily=(await response.json()).limit==='day';
+     box.textContent=daily
+      ?(en?'The shared 24-hour AI limit has been reached. Please try later.':'공용 AI 24시간 사용 한도에 도달했습니다. 나중에 다시 시도하세요.')
+      :(en?'The shared AI limit has been reached. Try again in one minute.':'공용 AI 사용 한도에 도달했습니다. 1분 후 다시 시도하세요.');
+     return;
+    }
     if(!response.ok)throw Error('분석 요청 실패');
     result=await response.json();
    }else result=await mutate('/api/workspace/gemini',payload);
