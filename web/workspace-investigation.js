@@ -40,6 +40,7 @@ async function renderInvestigationCalendar(token){
  ${[...new Set(selected.map(r=>r.kind))].map(k=>`<p>${esc(k)} · ${selected.filter(r=>r.kind===k).length}건</p>`).join('')||empty}
  <small>ICS 파일은 선택한 필터의 전체 기간 일정 ${rows.length}건을 포함합니다.</small></section></aside></div><section class="iv-note-block"><label for="iv-calendar-note">${esc(month)} 개인 조사 메모</label><textarea class="iv-calendar-note" id="iv-calendar-note" maxlength="10000" placeholder="회의·후속 조사 내용을 기록하세요.">${esc(ivStorage('kotra-calendar-notes',{})[month]||'')}</textarea><button id="iv-note-save">메모 저장</button><p class="iv-caption">메모는 이 브라우저에 저장되며 공식 일정이나 다른 방문자에게 공개되지 않습니다.</p></section>`;
  ivFlowHeader(token);
+ ivReviewCalendar(d,month,token);
  const download=events=>{
   const file=URL.createObjectURL(new Blob([ivIcs(events)],{type:'text/calendar;charset=utf-8'}));
   const a=document.createElement('a');a.href=file;a.download='kotra-official-calendar.ics';a.click();setTimeout(()=>URL.revokeObjectURL(file),1500);
@@ -757,25 +758,43 @@ async function renderIssueDirectory(token){
  const d=await ivData();if(token!==generation)return;title('이슈·정책 조사','하나의 이슈에서 여러 원문과 시간 흐름, 관련 품목을 살펴보세요.');const p=query();
  $('view').innerHTML=`<div class="iv-anchor-nav">${link('/issues','이슈 묶음')}${link('/events?view=calendar','리스크 캘린더')}${link('/events?view=publications','공식 발표 원본')}</div>${ivFilters(d.catalog,p)}${d.issues.filter(i=>ivMatch(i,Object.fromEntries(p),d.catalog)).map(i=>ivIssueCard(i,d.catalog)).join('')||'<p class="iv-empty">필터를 넓혀 이슈를 찾아보세요.</p>'}`;ivFlowHeader(token);ivBindFilters('/issues');
 }
-function ivGeminiPanel(issue,token){
- if(typeof publicRead!=='undefined')return;
- const main=document.querySelector('.iv-dossier-main');
- main.insertAdjacentHTML('afterbegin',`<section class="iv-paper iv-ai">
- <h2>Gemini · 공개 이슈 분석</h2>
- <form id="iv-ai-form"><label for="iv-ai-question">질문 (선택)</label>
- <input id="iv-ai-question" maxlength="500" placeholder="예: 한국 기업이 어떤 항목을 확인해야 하나요?">
- <label><input type="checkbox" required> 공개 이슈의 근거와 질문을 Google에 보냅니다. 무료 서비스는 입력을 모델 개선에 사용할 수 있습니다. 기밀·개인정보를 입력하지 마세요.</label>
- <button class="primary">한 줄 결론과 영향 분석</button></form>
- <div role="status" id="iv-ai-answer"></div></section>`);
- $('iv-ai-form').onsubmit=async e=>{
+function ivGeminiPanel(issue,token,host=document.querySelector('.iv-dossier-main'),mode='issue',subject=null){
+ if(typeof publicRead!=='undefined'||!host)return;
+ const ids=Array.isArray(issue)?issue:[issue.id],en=ivHomeEn();
+ const panel=document.createElement('section');
+ panel.className='iv-paper iv-ai';
+ host.prepend(panel);
+ const title=mode==='report'?(en?'Executive summary':'종합 요약'):(en?'Cause, impact and next steps':'원인과 영향 · 대응 방안');
+ panel.innerHTML=`<h3>Gemini · ${title}</h3>`;
+ if(!ids.length){
+  panel.append(en?'No linked public issues available.':'연결된 공개 이슈가 없습니다.');
+  return;
+ }
+ panel.innerHTML+=`<form><label>${en?'Optional question':'질문 (선택)'}<input maxlength="500"></label>
+ <label><input type="checkbox" required> ${en?'Send public evidence and your question to Google. Free services may use inputs for training. Omit confidential and personal information.':'공개 근거와 질문을 Google에 보냅니다. 무료 서비스는 입력을 모델 개선에 사용할 수 있습니다. 기밀·개인정보를 입력하지 마세요.'}</label>
+ <button class="primary">${en?'Analyze public issues':'공개 이슈 분석'} (${ids.length})</button></form><div role="status"></div>`;
+ const box=panel.querySelector('[role=status]');
+ panel.querySelector('form').onsubmit=async e=>{
   e.preventDefault();
-  const button=e.target.querySelector('button'),box=$('iv-ai-answer');
-  button.disabled=true;box.textContent='공개 원문을 분석하고 있습니다…';
+  const button=e.target.querySelector('button');
+  button.disabled=true;box.textContent=en?'Analyzing…':'분석 중…';
   try{
-   const result=await mutate('/api/workspace/gemini',{issue_id:issue.id,question:$('iv-ai-question').value.trim(),consent:true});
-   if(token!==generation)return;
-   box.innerHTML='<p class="iv-caption">AI 추론 · 원문 대조 필요</p>'+result.sections.map(s=>`<h3>${esc(s.heading)}</h3><p>${esc(s.text)}</p><small>근거 · ${esc(s.fact)} ${ivCites(s.sources)}</small>`).join('');
-  }catch(err){box.textContent=err.message;}
+   const result=await mutate('/api/workspace/gemini',{issue_ids:ids,mode,subject,language:en?'en':'ko',question:e.target.querySelector('input').value.trim(),consent:true});
+   if(token!==generation||!panel.isConnected)return;
+   const warning=en?'AI inference · Verify sources':'AI 추론 · 원문 확인 필요';
+   box.innerHTML=`<p class="iv-caption">${warning}</p>`+result.sections.map(s=>`<h3>${esc(s.heading)}</h3><p>${esc(s.text)}</p><small>${esc(s.issue)} · ${ivCites(s.sources)}</small>`).join('');
+   const action=(label,fn)=>{
+    const btn=document.createElement('button');btn.type='button';btn.textContent=label;box.append(btn);
+    btn.onclick=async()=>{btn.disabled=true;try{await fn();btn.textContent=en?'Done':'완료';}catch(err){btn.disabled=false;notice(err.message,true);}};
+   };
+   action(en?'Save to report workspace':'보고서 자료함에 저장',()=>mutate(researchApi+'/items',{kind:'ai',entity_id:result.token}));
+   if(mode==='report')action(en?'Insert into first included section':'첫 포함 섹션에 삽입',()=>{
+    const area=document.querySelector('[name=report-section]:checked')?.closest('[data-report-section]').querySelector('textarea');
+    if(!area)throw Error(en?'Select a section':'섹션을 선택하세요');
+    area.value=title+' · '+warning+'\n'+result.sections.map(s=>s.heading+' · '+s.text+' '+s.sources[0].url).join('\n')+'\n\n'+area.value;
+    area.dispatchEvent(new Event('input',{bubbles:true}));
+   });
+  }catch(err){box.textContent=en?'Analysis unavailable. Check the sources or retry later.':err.message;}
   finally{button.disabled=false;}
  };
 }
@@ -840,6 +859,13 @@ async function renderInvestigationProduct(token){
  <div class="iv-metrics">${[['관련 기업',product.companies.length],['공개 관계',product.relationships.length],['과거·종료 이슈',historical.length],['관계 원문',sources.size]].map(([name,n])=>`<div>${name}<strong>${n}</strong></div>`).join('')}</div>
  <p class="iv-caption">${esc(product.scope_note||'공개 관계만으로 개별 거래나 납품 여부를 확정할 수 없습니다.')}</p>`;
  actions.after(overview,ivTariffPanel(product));
+ const ai=document.createElement('div');overview.after(ai);
+ ivGeminiPanel(related.map(i=>i.id),token,ai,'product',id);
+ if(product.trade?.history?.length){
+  const en=ivHomeEn();
+  overview.insertAdjacentHTML('beforeend',`<h3>${en?'Monthly US exports to the world':'미국의 월별 전 세계 수출'} · USD</h3>`+
+   product.trade.history.map(h=>`<p>${esc(h.period)} · ${h.world_total?.toLocaleString()??'—'}</p>`).join(''));
+ }
  const section=document.createElement('section');section.className='iv-product-context';section.innerHTML=`<div class="iv-section-head"><div><p class="eyebrow">POLICY · SUPPLY · KOREA</p><h2>이 품목에서 살펴볼 변화</h2></div><button class="primary" id="iv-product-brief">품목 리포트 만들기</button></div>${ivRiskBrief(related[0],id)}${related.map(i=>ivIssueCard(i,d.catalog,{product:id,...(ivContext.region?{region:ivContext.region}:{})})).join('')||`<div class="iv-paper"><p>해당 품목의 공식 기업·제품 원문에서 공급·수요 관계를 조사하세요.</p>${source('https://www.cbp.gov/trade','미국 통관·정책 원문')}</div>`}<div class="iv-investigation-steps"><a href="#iv-product-policy">정책·이슈</a><span>→</span><a href="#sc-product-chain">공급 기업</a><span>→</span><a href="#sc-product-trade">국가 흐름·한국 연결</a><span>→</span><a href="/research">근거·보고서</a></div>`;section.id='iv-product-policy';$('view').querySelector('.sc-product-nav').after(section);
  actions.append($('iv-product-brief'));
  $('iv-product-brief').onclick=async e=>{
@@ -891,6 +917,8 @@ async function ivEnhanceCompany(dialog,company){
  ${[...active,...history,...related.filter(i=>!direct.includes(i))].slice(0,3).map(i=>`<div class="iv-brief">${ivBadge(i)} <small>${direct.includes(i)?'직접 언급':'간접 연결'}</small><h3>${link(ivUrl(i.id,{company}),i.title)}</h3></div>`).join('')}
  <small>기업 연결은 거래 차질이나 피해를 입증하지 않습니다.</small>`;
  dialog.querySelector('.sc25-profile-actions').after(panel);
+ const ai=document.createElement('div');panel.after(ai);
+ ivGeminiPanel(direct.map(i=>i.id),generation,ai,'company',company);
  dialog.querySelector('#iv-company-report').onclick=async event=>{
   const button=event.currentTarget;
   const status=dialog.querySelector('#iv-brief-status');
@@ -920,4 +948,27 @@ async function ivEnhanceCompany(dialog,company){
  if(ivHomeEn())ivTranslateControls(dialog,true);
  const area=document.createElement('section');area.className='iv-company-context';area.innerHTML=`<p class="eyebrow">조사 맥락</p>${context.product?`<p>${link(ivProduct(context.product),ivProductName(c,context.product))}에서 이 기업의 역할을 살펴보고 있습니다.</p>`:''}<h3>관련 이슈와 조사 연결</h3>${related.map(i=>`<p>${ivBadge(i)}${link(ivUrl(i.id,{company,...(context.product?{product:context.product}:{})}),i.title)}</p>`).join('')||`<p>${source(company==='CO-MICRON'?'https://investors.micron.com/':'https://www.sec.gov/edgar/search/','기업 공시·사업 원문에서 조사')}</p>`}<p class="iv-caption">관련 사건·관계가 이 기업의 피해를 입증하지는 않습니다.</p>`;dialog.querySelector('#sc-tab-rel').prepend(area);
  const financials=document.createElement('div');financials.className='iv-financial-sources';financials.innerHTML=`<h3>재무·분기보고서 원문</h3><p class="iv-caption">회계기간·통화·연결 범위를 맞춰 매출·환율·물량 요인을 비교하세요.</p>${source('https://www.sec.gov/edgar/search/#/q='+encodeURIComponent(ivName(c,company)),'SEC 공시 검색')}`;dialog.querySelector('#sc-tab-sources').append(financials);
+}
+
+async function ivReviewCalendar(d,month,token){
+ const en=ivHomeEn(),panel=document.createElement('section');
+ panel.className='iv-paper section-gap';
+ const history=d.issues.filter(i=>['historical','resolved'].includes(i.status));
+ panel.innerHTML=`<h2>${en?'Historical follow-ups · separate from alerts':'과거 사례 후속 조치 · 경보와 별도'}</h2>`+
+ history.map(i=>{
+  const last=i.timeline.at(-1);
+  const entities=i.company_ids.map(id=>link('/supply-chain?company='+encodeURIComponent(id),d.catalog.entities.find(n=>n.id===id)?.name_en||id));
+  for(const id of i.product_ids)entities.push(link('/discovery?product='+encodeURIComponent(id),ivProductName(d.catalog,id)));
+  return `<article class="iv-brief">${link(ivUrl(i.id,{}),i.title)} · ${entities.join(', ')}
+  <p>${esc(last?.date||'')} ${esc(last?.title||'')} ${ivCites(last?.sources||[])}</p></article>`;
+ }).join('');
+ $('view').append(panel);
+ try{
+  const data=await get('/api/supply-chain/policy-review');
+  if(generation!==token||!data.items.length)return;
+  const rows=data.items.filter(r=>/semiconductor/i.test(r.title)&&[r.effective_on,r.publication_date].some(date=>date?.startsWith(month)));
+  panel.insertAdjacentHTML('beforeend',`<h2>Federal Register · ${esc(month)}</h2>
+   <p class="iv-caption">${en?'Semiconductor search results. Applicability unverified. Excluded from alerts.':'반도체 검색 결과입니다. 적용 여부 미확인 · 경보 제외'} · ${esc(data.retrieved_at.slice(0,10))}</p>
+   ${rows.map(r=>`<article class="iv-brief">${source(r.html_url,r.title)}<p>${en?'Published':'공고'} ${esc(r.publication_date)} · ${en?'Effective':'발효'} ${esc(r.effective_on||'—')}</p></article>`).join('')||(en?'No matching dates.':'해당 월 자료 없음')}`);
+ }catch{panel.append(en?'Policy feed unavailable':'정책 자료를 불러올 수 없습니다.');}
 }

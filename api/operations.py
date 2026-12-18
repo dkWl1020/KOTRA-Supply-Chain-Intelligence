@@ -64,7 +64,7 @@ def allowed(who,method,path):
     if path.endswith('/review'):return who=='approver'
     if who=='viewer':return method=='GET' and any(path==p or(p.endswith('/')and path.startswith(p))for p in PUBLIC_READ)
     if method=='GET':return True
-    return who in('analyst','editor','approver') and (path.startswith('/api/workspace/research/')or path.startswith('/api/reports')or path in('/api/analyze','/api/watchlists')or path.startswith('/api/alerts/'))
+    return who in('analyst','editor','approver') and (path.startswith('/api/workspace/research/')or path.startswith('/api/reports')or path in('/api/analyze','/api/watchlists','/api/workspace/gemini')or path.startswith('/api/alerts/'))
 
 
 def audit(path,who,method,route,status):

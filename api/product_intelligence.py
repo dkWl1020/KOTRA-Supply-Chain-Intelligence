@@ -6,7 +6,20 @@ from .supply_chain_data import catalog,ROOT,RELATED_HS as HS
 # Related statistical headings, never asserted as an exact product/NAICS crosswalk.
 
 def trade(root,hs6):
- folder=Path(root)/'runtime/product_trade';p=folder/(hs6+'.json');m=folder/(hs6+'.meta.json')
+ base=Path(root)/'runtime/product_trade'
+ result={'ready':False,'rows':[],'hs6':hs6}
+ history=[]
+ for folder in [base,*sorted(base.glob('????-??'))]:
+  if folder!=base and not (folder/(hs6+'.ready')).exists():continue
+  item=read_period(folder,hs6)
+  if item['ready']:
+   history.append({k:item[k] for k in ('period','world_total','source_sha256')})
+   if item['period']>result.get('period',''):result=item
+ if history:result['history']=sorted(history,key=lambda h:h['period'])
+ return result
+
+def read_period(folder,hs6):
+ p=folder/(hs6+'.json');m=folder/(hs6+'.meta.json')
  if not p.exists()or not m.exists():return {'ready':False,'rows':[],'hs6':hs6}
  meta=json.loads(m.read_text(encoding='utf8'));raw=p.read_bytes()
  if hashlib.sha256(raw).hexdigest()!=meta['sha256']:raise ValueError('Product trade source hash mismatch')

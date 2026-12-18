@@ -24,5 +24,8 @@ def main():
     if args.command=='serve':
         db.close()
         from api.server import serve
+        if os.environ.get('CENSUS_API_KEY') and os.environ.get('KOTRA_AUTO_REFRESH','1')=='1':
+            from scripts.refresh_intelligence import schedule
+            schedule()
         serve(args.port)
 if __name__=='__main__':main()

@@ -111,6 +111,16 @@ def build(destination, base_path='/KOTRA-Supply-Chain-Intelligence/', api_origin
             'organizations': [{'group_id': owner, 'name': next((n['name'] for n in data['entities'] if n['id'] == owner), owner),
                                'affiliation_type': '공식 시설 자료의 관련 기업'}] if owner else [],
             'coordinates': f.get('coordinates'), 'source_url': f['evidence'][0]['url'] if f.get('evidence') else ''}
+    # Only publish individually reviewed Federal Register identifiers.
+    latest = max((ROOT / 'runtime/policy_review').glob('*.json'), default=None)
+    if latest:
+        feed = json.loads(latest.read_text(encoding='utf8'))
+        dataset['policy_review'] = {
+            'retrieved_at': feed['retrieved_at'],
+            'items': [{key: row.get(key) for key in ('title', 'publication_date', 'effective_on', 'html_url')}
+                      for row in feed['items'] if row.get('document_number') == '2026-25447'
+                      and row['html_url'].startswith('https://www.federalregister.gov/documents/2026/12/15/2026-25447/')]
+        }
     payload = json.dumps(clean(dataset), ensure_ascii=False, separators=(',', ':')).encode('utf8')
     (destination / 'public-data.json').write_bytes(payload)
     files = []

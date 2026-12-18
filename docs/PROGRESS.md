@@ -120,3 +120,15 @@ Updated the workspace investigation, report, analysis, research, supply chain an
 
 ## Demo workflow and Pages refresh
 Reviewed workspace UI, static adapter, translation catalog, research report generator and styles. Company briefings save a company and a relevant issue with any documented relationship path. Product briefings collect related issues. Historical impact and follow-up text use sourced snapshot records. Verified Washington to Boeing to HTML and Word at 1366px in Korean and 390px in English. Tested English HTML contained no Korean text. Validation and 353 tests passed with mock Census credentials. Rollback by reverting the source and preview commits on their respective branches.
+
+## 2026-12-17 · AI, public data refresh and team staging
+
+Scope covers api/gemini.py, research.py, operations.py, product_intelligence.py, server.py, run.py, the workspace investigation JS/CSS and research JS, product collector, refresh and team scripts, Caddy template, Gemini tests and deployment notes. No schema migration.
+
+- Opt-in Korean and English analysis uses verified public issue facts. Company and product panels require direct links. Report summaries cover linked public issues. User notes and draft text stay local. Saved AI interpretations retain source links.
+- Census US exports for five existing related HS headings passed October 2026 partner and world checks. September files remain in place. Federal Register returned 30 leads. Calendar title matches are unverified and separate from alerts. Historical timelines link to the associated entities.
+- Local validation and 356 tests passed using a dummy Census key for mocks. Live two-issue English Gemini request returned three cited sections. Chrome with an isolated notebook and mocked generation passed policy, product, company save and report insertion checks. HTML and Word export and team HTTP boundaries passed tests. No live TLS proxy or external deployment test. See TEAM_PREVIEW.md.
+- Rollback by stopping the new services, disabling automatic refresh and reverting these source changes to 5e6ff4b. Preserve runtime files, including new snapshots and reports. Export AI items before reverting because earlier clients may not recognize them.
+
+## Public hosting refresh
+Scope covers the public builder, runtime and calendar plus the isolated workspace-preview output on gh-pages. Added the reviewed Federal Register 2026-25447 listing as an unverified lead. Verified October Census snapshots, excluded both local keys, passed validation and 356 tests. Restore the previous preview folder from 5f800dd for rollback. Visitor data remains browser-local.

@@ -119,6 +119,9 @@ class Handler(BaseHTTPRequestHandler):
             if method=='GET' and path=='/api/dashboard/summary':
                 from .dashboard import summary
                 return self.send(summary(db_path(),params))
+            if path=='/api/supply-chain/policy-review' and method=='GET':
+                latest=max((ROOT/'runtime/policy_review').glob('*.json'),default=None)
+                return self.send(json.loads(latest.read_text(encoding='utf8')) if latest else {'items':[]})
             if method=='GET' and path.startswith('/api/supply-chain/'):
                 from . import supply_chain_data as sc
                 if path=='/api/supply-chain/investigation':

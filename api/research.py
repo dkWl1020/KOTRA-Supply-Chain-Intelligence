@@ -64,6 +64,9 @@ def snapshot_item(facility_db, core_db, kind, entity_id):
     from .workspace_data import facility, issuer, open_readonly
     from ingest.company_public_explorer import detail
     urls=[]
+    if kind=='ai':
+        from .gemini import snapshot
+        return snapshot(entity_id)
     if kind=='comparison':
         from .phase12_economy import series
         code,metric,year,*selected=entity_id.split('|')
@@ -176,6 +179,9 @@ def edit_item(path, item_id, data):
 
 def saved_detail(kind, snap):
     """Summarize only the stored record, without consulting today's catalog."""
+    if kind == 'ai':
+        return ('AI inference · Verify sources' if snap['language']=='en' else 'AI 추론 · 원문 확인 필요') + '\n' + '\n'.join(
+            part['heading']+' · '+part['text']+'\n'+part['issue']+' '+part['sources'][0]['url'] for part in snap['sections'])
     if kind == 'facility':
         address = ', '.join(filter(None, (snap.get(k) for k in ('street','city','state','postal'))))
         codes = ', '.join(map(str, snap.get('industry_codes') or []))
@@ -237,6 +243,7 @@ def create_report(path, data):
                 body+='\n\n보고 사업 분류\n'+str(snap.get('profile',{}).get('sic_description') or '미확인')
                 for candidate in snap.get('business',[])[:1]:
                     body+='\n\n공시 사업 원문 발췌 (추출 검토 중)\n'+candidate['excerpt'][:1800]
+            if row['kind']=='ai':body+='\n\n'+saved_detail('ai',snap)
             if row['kind']=='sc_issue':
                 if snap.get('summary'):
                     body+='\n\n핵심 요약\n'+snap['summary']
